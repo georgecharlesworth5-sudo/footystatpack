@@ -5291,3 +5291,95 @@ nba|Houston Rockets|Philadelphia 76ers|29/11/2026|points|away|Over,2026-11-28,29
 nba|Houston Rockets|Philadelphia 76ers|29/11/2026|rebounds|p:VJ Edgecombe|Over,2026-11-28,29/11/2026,NBA,NBA,Houston Rockets,Philadelphia 76ers,nba,rebounds,p:VJ Edgecombe,Philadelphia 76ers,Over,2.5,0.927,VJ Edgecombe - Over 2.5 Rebounds (if plays),pending,,,,0,
 nba|Houston Rockets|Philadelphia 76ers|29/11/2026|points|p:Tyrese Maxey|Over,2026-11-28,29/11/2026,NBA,NBA,Houston Rockets,Philadelphia 76ers,nba,points,p:Tyrese Maxey,Philadelphia 76ers,Over,14.5,0.914,Tyrese Maxey - Over 14.5 Points (if plays),pending,,,,0,
 nba|Houston Rockets|Philadelphia 76ers|29/11/2026|points|p:Kevin Durant|Over,2026-11-28,29/11/2026,NBA,NBA,Houston Rockets,Philadelphia 76ers,nba,points,p:Kevin Durant,Houston Rockets,Over,14.5,0.895,Kevin Durant - Over 14.5 Points (if plays),pending,,,,0,
+football|Betis|Vallecano|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Betis,Vallecano,football,cards,match,,Over,2.5,0.876,Betis v Vallecano - Over 2.5 Cards,pending,,,,1,v2
+football|Crystal Palace|Hull|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Crystal Palace,Hull,football,cards,away,Hull,Over,0.5,0.926,Hull - Over 0.5 Cards,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,cards,away,Alaves,Over,0.5,0.925,Alaves - Over 0.5 Cards,pending,,,,1,v2
+football|Celta|Villarreal|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Celta,Villarreal,football,cards,away,Villarreal,Over,0.5,0.921,Villarreal - Over 0.5 Cards,pending,,,,1,v2
+football|Hearts|Celtic|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SC0,Scottish Premiership,Hearts,Celtic,football,cards,away,Celtic,Over,0.5,0.92,Celtic - Over 0.5 Cards,pending,,,,1,v2
+football|Elche|Ath Madrid|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Elche,Ath Madrid,football,cards,away,Ath Madrid,Over,0.5,0.92,Ath Madrid - Over 0.5 Cards,pending,,,,1,v2
+football|Fulham|Bournemouth|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Fulham,Bournemouth,football,cards,away,Bournemouth,Over,0.5,0.917,Bournemouth - Over 0.5 Cards,pending,,,,1,v2
+football|Sunderland|Tottenham|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Sunderland,Tottenham,football,cards,away,Tottenham,Over,0.5,0.917,Tottenham - Over 0.5 Cards,pending,,,,1,v2
+football|Valencia|Osasuna|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Valencia,Osasuna,football,cards,match,,Over,2.5,0.864,Valencia v Osasuna - Over 2.5 Cards,pending,,,,1,v2
+football|Malaga|Ath Bilbao|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Malaga,Ath Bilbao,football,cards,away,Ath Bilbao,Over,0.5,0.916,Ath Bilbao - Over 0.5 Cards,pending,,,,1,v2
+football|Espanol|Getafe|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Espanol,Getafe,football,cards,home,Espanol,Over,0.5,0.915,Espanol - Over 0.5 Cards,pending,,,,1,v2
+football|Auxerre|Marseille|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,F1,Ligue 1,Auxerre,Marseille,football,cards,away,Marseille,Over,0.5,0.912,Marseille - Over 0.5 Cards,pending,,,,1,v2
+football|Betis|Vallecano|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Betis,Vallecano,football,cards,home,Betis,Over,0.5,0.903,Betis - Over 0.5 Cards,pending,,,,1,v2
+football|Sociedad|Sevilla|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Sociedad,Sevilla,football,cards,home,Sociedad,Over,0.5,0.903,Sociedad - Over 0.5 Cards,pending,,,,1,v2
+football|Arsenal|Man City|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Arsenal,Man City,football,cards,away,Man City,Over,0.5,0.901,Man City - Over 0.5 Cards,pending,,,,1,v2
+football|La Coruna|Barcelona|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,La Coruna,Barcelona,football,cards,away,Barcelona,Over,0.5,0.901,Barcelona - Over 0.5 Cards,pending,,,,1,v2
+football|Malaga|Ath Bilbao|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Malaga,Ath Bilbao,football,cards,home,Malaga,Over,0.5,0.899,Malaga - Over 0.5 Cards,pending,,,,1,v2
+football|Brighton|Newcastle|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Brighton,Newcastle,football,cards,away,Newcastle,Over,0.5,0.898,Newcastle - Over 0.5 Cards,pending,,,,1,v2
+football|Toulouse|Rennes|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,F1,Ligue 1,Toulouse,Rennes,football,cards,away,Rennes,Over,0.5,0.896,Rennes - Over 0.5 Cards,pending,,,,1,v2
+football|Elche|Ath Madrid|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Elche,Ath Madrid,football,cards,home,Elche,Over,0.5,0.895,Elche - Over 0.5 Cards,pending,,,,1,v2
+football|La Coruna|Barcelona|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,La Coruna,Barcelona,football,cards,home,La Coruna,Over,0.5,0.894,La Coruna - Over 0.5 Cards,pending,,,,1,v2
+football|Elche|Ath Madrid|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Elche,Ath Madrid,football,cards,match,,Over,2.5,0.84,Elche v Ath Madrid - Over 2.5 Cards,pending,,,,1,v2
+football|Malaga|Ath Bilbao|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Malaga,Ath Bilbao,football,cards,match,,Over,2.5,0.84,Malaga v Ath Bilbao - Over 2.5 Cards,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,cards,match,,Over,2.5,0.84,Real Madrid v Alaves - Over 2.5 Cards,pending,,,,1,v2
+football|Valencia|Osasuna|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Valencia,Osasuna,football,cards,home,Valencia,Over,0.5,0.893,Valencia - Over 0.5 Cards,pending,,,,1,v2
+football|Lyon|Monaco|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,F1,Ligue 1,Lyon,Monaco,football,cards,away,Monaco,Over,0.5,0.892,Monaco - Over 0.5 Cards,pending,,,,1,v2
+football|Toulouse|Rennes|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Toulouse,Rennes,football,cards,home,Toulouse,Over,0.5,0.89,Toulouse - Over 0.5 Cards,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,cards,home,Real Madrid,Over,0.5,0.889,Real Madrid - Over 0.5 Cards,pending,,,,1,v2
+football|Hoffenheim|Augsburg|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Hoffenheim,Augsburg,football,goals,home,Hoffenheim,Over,0.5,0.888,Hoffenheim - Over 0.5 Goals,pending,,,,1,v2
+football|Celta|Villarreal|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Celta,Villarreal,football,cards,match,,Over,2.5,0.831,Celta v Villarreal - Over 2.5 Cards,pending,,,,1,v2
+football|Levante|Santander|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,goals,home,Levante,Over,0.5,0.885,Levante - Over 0.5 Goals,pending,,,,1,v2
+football|Celta|Villarreal|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Celta,Villarreal,football,cards,home,Celta,Over,0.5,0.883,Celta - Over 0.5 Cards,pending,,,,1,v2
+football|Everton|Liverpool|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E0,Premier League,Everton,Liverpool,football,cards,home,Everton,Over,0.5,0.879,Everton - Over 0.5 Cards,pending,,,,1,v2
+football|Everton|Liverpool|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E0,Premier League,Everton,Liverpool,football,cards,away,Liverpool,Over,0.5,0.879,Liverpool - Over 0.5 Cards,pending,,,,1,v2
+football|Dortmund|Leverkusen|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Dortmund,Leverkusen,football,cards,home,Dortmund,Over,0.5,0.878,Dortmund - Over 0.5 Cards,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,cards,away,Cardiff,Over,0.5,0.877,Cardiff - Over 0.5 Cards,pending,,,,1,v2
+football|Sunderland|Tottenham|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E0,Premier League,Sunderland,Tottenham,football,cards,home,Sunderland,Over,0.5,0.875,Sunderland - Over 0.5 Cards,pending,,,,1,v2
+football|Hoffenheim|Augsburg|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,D1,Bundesliga,Hoffenheim,Augsburg,football,cards,away,Augsburg,Over,0.5,0.874,Augsburg - Over 0.5 Cards,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,goals,home,Real Madrid,Over,0.5,0.868,Real Madrid - Over 0.5 Goals,pending,,,,1,v2
+football|Freiburg|RB Leipzig|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,D1,Bundesliga,Freiburg,RB Leipzig,football,cards,away,RB Leipzig,Over,0.5,0.86,RB Leipzig - Over 0.5 Cards,pending,,,,1,v2
+football|Fulham|Bournemouth|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E0,Premier League,Fulham,Bournemouth,football,cards,home,Fulham,Over,0.5,0.857,Fulham - Over 0.5 Cards,pending,,,,1,v2
+football|Dortmund|Leverkusen|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Dortmund,Leverkusen,football,goals,home,Dortmund,Over,0.5,0.858,Dortmund - Over 0.5 Goals,pending,,,,1,v2
+football|Hoffenheim|Augsburg|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Hoffenheim,Augsburg,football,cards,home,Hoffenheim,Over,0.5,0.852,Hoffenheim - Over 0.5 Cards,pending,,,,1,v2
+football|Hoffenheim|Augsburg|29/11/2026|goals|match|Over,2026-11-29,29/11/2026,D1,Bundesliga,Hoffenheim,Augsburg,football,goals,match,,Over,1.5,0.887,Hoffenheim v Augsburg - Over 1.5 Goals,pending,,,,1,v2
+football|Freiburg|RB Leipzig|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Freiburg,RB Leipzig,football,goals,home,Freiburg,Over,0.5,0.848,Freiburg - Over 0.5 Goals,pending,,,,1,v2
+football|Auxerre|Marseille|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Auxerre,Marseille,football,cards,home,Auxerre,Over,0.5,0.846,Auxerre - Over 0.5 Cards,pending,,,,1,v2
+football|Dortmund|Leverkusen|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,D1,Bundesliga,Dortmund,Leverkusen,football,cards,away,Leverkusen,Over,0.5,0.842,Leverkusen - Over 0.5 Cards,pending,,,,1,v2
+football|Toulouse|Rennes|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Toulouse,Rennes,football,goals,home,Toulouse,Over,0.5,0.842,Toulouse - Over 0.5 Goals,pending,,,,1,v2
+football|Brighton|Newcastle|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E0,Premier League,Brighton,Newcastle,football,cards,home,Brighton,Over,0.5,0.839,Brighton - Over 0.5 Cards,pending,,,,1,v2
+football|Dortmund|Leverkusen|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Dortmund,Leverkusen,football,corners,home,Dortmund,Over,2.5,0.86,Dortmund - Over 2.5 Corners,pending,,,,1,v2
+football|Valencia|Osasuna|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Valencia,Osasuna,football,corners,home,Valencia,Over,2.5,0.859,Valencia - Over 2.5 Corners,pending,,,,1,v2
+football|Crystal Palace|Hull|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E0,Premier League,Crystal Palace,Hull,football,cards,home,Crystal Palace,Over,0.5,0.83,Crystal Palace - Over 0.5 Cards,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,cards,home,Swansea,Over,0.5,0.83,Swansea - Over 0.5 Cards,pending,,,,1,v2
+football|Lyon|Monaco|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Lyon,Monaco,football,goals,home,Lyon,Over,0.5,0.831,Lyon - Over 0.5 Goals,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,goals,home,Swansea,Over,0.5,0.826,Swansea - Over 0.5 Goals,pending,,,,1,v2
+football|Lyon|Monaco|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Lyon,Monaco,football,cards,home,Lyon,Over,0.5,0.825,Lyon - Over 0.5 Cards,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|corners|away|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,corners,away,Cardiff,Over,2.5,0.848,Cardiff - Over 2.5 Corners,pending,,,,1,v2
+football|Hearts|Celtic|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SC0,Scottish Premiership,Hearts,Celtic,football,cards,home,Hearts,Over,0.5,0.823,Hearts - Over 0.5 Cards,pending,,,,1,v2
+football|Betis|Vallecano|29/11/2026|goals|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Betis,Vallecano,football,goals,home,Betis,Over,0.5,0.821,Betis - Over 0.5 Goals,pending,,,,1,v2
+football|Levante|Santander|29/11/2026|goals|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,goals,match,,Over,1.5,0.855,Levante v Santander - Over 1.5 Goals,pending,,,,1,v2
+football|Toulouse|Rennes|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Toulouse,Rennes,football,corners,home,Toulouse,Over,2.5,0.842,Toulouse - Over 2.5 Corners,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,corners,home,Swansea,Over,2.5,0.841,Swansea - Over 2.5 Corners,pending,,,,1,v2
+football|Brighton|Newcastle|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,E0,Premier League,Brighton,Newcastle,football,corners,home,Brighton,Over,2.5,0.84,Brighton - Over 2.5 Corners,pending,,,,1,v2
+football|Lyon|Monaco|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,F1,Ligue 1,Lyon,Monaco,football,corners,home,Lyon,Over,2.5,0.84,Lyon - Over 2.5 Corners,pending,,,,1,v2
+football|Swansea|Cardiff|29/11/2026|corners|match|Over,2026-11-29,29/11/2026,E1,Championship,Swansea,Cardiff,football,corners,match,,Over,7.5,0.81,Swansea v Cardiff - Over 7.5 Corners,pending,,,,1,v2
+football|Levante|Santander|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,corners,home,Levante,Over,3.5,0.8,Levante - Over 3.5 Corners,pending,,,,1,v2
+football|Espanol|Getafe|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Espanol,Getafe,football,cards,match,,Over,3.5,0.804,Espanol v Getafe - Over 3.5 Cards,pending,,,,1,v2
+football|Espanol|Getafe|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Espanol,Getafe,football,cards,away,Getafe,Over,1.5,0.836,Getafe - Over 1.5 Cards,pending,,,,1,v2
+football|Hoffenheim|Augsburg|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Hoffenheim,Augsburg,football,corners,home,Hoffenheim,Over,3.5,0.777,Hoffenheim - Over 3.5 Corners,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,corners,home,Real Madrid,Over,3.5,0.764,Real Madrid - Over 3.5 Corners,pending,,,,1,v2
+football|Levante|Santander|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,cards,match,,Over,3.5,0.777,Levante v Santander - Over 3.5 Cards,pending,,,,1,v2
+football|Crystal Palace|Hull|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,E0,Premier League,Crystal Palace,Hull,football,corners,home,Crystal Palace,Over,3.5,0.76,Crystal Palace - Over 3.5 Corners,pending,,,,1,v2
+football|Real Madrid|Alaves|29/11/2026|team_win|home|Real Madrid,2026-11-29,29/11/2026,SP1,La Liga,Real Madrid,Alaves,football,team_win,home,Real Madrid,Real Madrid,,0.758,Real Madrid to win,pending,,,,1,v2
+football|Fulham|Bournemouth|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,E0,Premier League,Fulham,Bournemouth,football,corners,home,Fulham,Over,3.5,0.753,Fulham - Over 3.5 Corners,pending,,,,1,v2
+football|Elche|Ath Madrid|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Elche,Ath Madrid,football,corners,home,Elche,Over,2.5,0.838,Elche - Over 2.5 Corners,pending,,,,0,v2
+football|Freiburg|RB Leipzig|29/11/2026|goals|match|Over,2026-11-29,29/11/2026,D1,Bundesliga,Freiburg,RB Leipzig,football,goals,match,,Over,1.5,0.85,Freiburg v RB Leipzig - Over 1.5 Goals,pending,,,,0,v2
+football|Sociedad|Sevilla|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Sociedad,Sevilla,football,corners,home,Sociedad,Over,2.5,0.837,Sociedad - Over 2.5 Corners,pending,,,,0,v2
+football|Malaga|Ath Bilbao|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Malaga,Ath Bilbao,football,corners,home,Malaga,Over,2.5,0.835,Malaga - Over 2.5 Corners,pending,,,,0,v2
+football|Hearts|Celtic|29/11/2026|corners|away|Over,2026-11-29,29/11/2026,SC0,Scottish Premiership,Hearts,Celtic,football,corners,away,Celtic,Over,2.5,0.833,Celtic - Over 2.5 Corners,pending,,,,0,v2
+football|Dortmund|Leverkusen|29/11/2026|goals|match|Over,2026-11-29,29/11/2026,D1,Bundesliga,Dortmund,Leverkusen,football,goals,match,,Over,1.5,0.845,Dortmund v Leverkusen - Over 1.5 Goals,pending,,,,0,v2
+football|Espanol|Getafe|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Espanol,Getafe,football,corners,home,Espanol,Over,2.5,0.832,Espanol - Over 2.5 Corners,pending,,,,0,v2
+football|Arsenal|Man City|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,E0,Premier League,Arsenal,Man City,football,corners,home,Arsenal,Over,2.5,0.83,Arsenal - Over 2.5 Corners,pending,,,,0,v2
+football|Freiburg|RB Leipzig|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,D1,Bundesliga,Freiburg,RB Leipzig,football,corners,home,Freiburg,Over,2.5,0.827,Freiburg - Over 2.5 Corners,pending,,,,0,v2
+football|Hearts|Celtic|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SC0,Scottish Premiership,Hearts,Celtic,football,corners,home,Hearts,Over,2.5,0.824,Hearts - Over 2.5 Corners,pending,,,,0,v2
+football|Toulouse|Rennes|29/11/2026|goals|match|Over,2026-11-29,29/11/2026,F1,Ligue 1,Toulouse,Rennes,football,goals,match,,Over,1.5,0.837,Toulouse v Rennes - Over 1.5 Goals,pending,,,,0,v2
+football|Betis|Vallecano|29/11/2026|corners|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Betis,Vallecano,football,corners,home,Betis,Over,3.5,0.75,Betis - Over 3.5 Corners,pending,,,,0,v2
+football|Sociedad|Sevilla|29/11/2026|cards|match|Over,2026-11-29,29/11/2026,SP1,La Liga,Sociedad,Sevilla,football,cards,match,,Over,3.5,0.759,Sociedad v Sevilla - Over 3.5 Cards,pending,,,,0,v2
+football|Sociedad|Sevilla|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Sociedad,Sevilla,football,cards,away,Sevilla,Over,1.5,0.797,Sevilla - Over 1.5 Cards,pending,,,,0,v2
+football|Betis|Vallecano|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Betis,Vallecano,football,cards,away,Vallecano,Over,1.5,0.783,Vallecano - Over 1.5 Cards,pending,,,,0,v2
+football|Valencia|Osasuna|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Valencia,Osasuna,football,cards,away,Osasuna,Over,1.5,0.774,Osasuna - Over 1.5 Cards,pending,,,,0,v2
+football|Levante|Santander|29/11/2026|cards|home|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,cards,home,Levante,Over,1.5,0.76,Levante - Over 1.5 Cards,pending,,,,0,v2
+football|Levante|Santander|29/11/2026|cards|away|Over,2026-11-29,29/11/2026,SP1,La Liga,Levante,Santander,football,cards,away,Santander,Over,1.5,0.757,Santander - Over 1.5 Cards,pending,,,,0,v2
