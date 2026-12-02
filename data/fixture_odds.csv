@@ -1,91 +1,42 @@
 Div,League,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgOver25,AvgUnder25
-D1,Bundesliga,27/11/2026,19:30,Werder Bremen,M'gladbach,1.65,4.21,4.5,1.52,2.45
-D1,Bundesliga,28/11/2026,14:30,FC Koln,Elversberg,1.98,3.72,3.4,1.58,2.29
-D1,Bundesliga,28/11/2026,14:30,Hamburg,Bayern Munich,9.28,6.46,1.25,1.29,3.43
-D1,Bundesliga,28/11/2026,14:30,Mainz,Union Berlin,1.49,4.52,5.7,1.53,2.41
-D1,Bundesliga,28/11/2026,14:30,Paderborn,Schalke 04,2.51,3.4,2.67,1.75,2.01
-D1,Bundesliga,28/11/2026,17:30,Stuttgart,Ein Frankfurt,1.8,4.38,3.54,1.26,3.67
-D1,Bundesliga,29/11/2026,14:30,Freiburg,RB Leipzig,2.66,3.76,2.34,1.46,2.62
-D1,Bundesliga,29/11/2026,16:30,Hoffenheim,Augsburg,1.7,4.42,3.93,1.29,3.41
-D1,Bundesliga,29/11/2026,18:30,Dortmund,Leverkusen,2.09,3.87,3,1.45,2.64
-E0,Premier League,27/11/2026,20:00,Nott'm Forest,Chelsea,2.41,3.34,2.88,1.86,1.87
-E0,Premier League,28/11/2026,15:00,Leeds,Coventry,1.46,4.44,6.36,1.65,2.16
-E0,Premier League,28/11/2026,15:00,Man United,Brentford,2.09,3.7,3.17,1.54,2.37
-E0,Premier League,28/11/2026,17:30,Ipswich,Aston Villa,3.49,3.77,1.96,1.53,2.4
-E0,Premier League,29/11/2026,12:00,Everton,Liverpool,4.33,3.78,1.76,1.64,2.17
-E0,Premier League,29/11/2026,14:05,Brighton,Newcastle,1.56,4.4,5.15,1.51,2.46
-E0,Premier League,29/11/2026,14:05,Crystal Palace,Hull,1.87,3.69,3.85,1.71,2.06
-E0,Premier League,29/11/2026,14:05,Fulham,Bournemouth,2.73,3.42,2.46,1.73,2.02
-E0,Premier League,29/11/2026,14:05,Sunderland,Tottenham,3.62,3.36,2.04,1.93,1.81
-E0,Premier League,29/11/2026,16:30,Arsenal,Man City,1.97,3.65,3.55,1.71,2.07
-E1,Championship,27/11/2026,20:00,Southampton,Middlesbrough,2.97,3.65,2.19,1.55,2.34
-E1,Championship,28/11/2026,12:30,Blackburn,Charlton,2.02,3.43,3.52,1.94,1.8
-E1,Championship,28/11/2026,12:30,Lincoln,Wolves,5.63,4.09,1.54,1.75,2
-E1,Championship,28/11/2026,12:30,Preston,Norwich,4.48,4.01,1.68,1.56,2.34
-E1,Championship,28/11/2026,15:00,Birmingham,Bolton,1.52,4.35,5.51,1.55,2.35
-E1,Championship,28/11/2026,15:00,Derby,Watford,2.2,3.33,3.19,1.93,1.81
-E1,Championship,28/11/2026,15:00,Millwall,Burnley,2.11,3.56,3.2,1.65,2.15
-E1,Championship,28/11/2026,15:00,QPR,Sheffield United,2,3.53,3.49,1.79,1.96
-E1,Championship,28/11/2026,15:00,West Brom,Bristol City,1.65,3.83,4.93,1.83,1.9
-E1,Championship,28/11/2026,15:00,West Ham,Stoke,1.64,4.11,4.66,1.68,2.12
-E1,Championship,28/11/2026,15:00,Wrexham,Portsmouth,2.1,3.23,3.51,2.23,1.61
-E1,Championship,29/11/2026,12:00,Swansea,Cardiff,2.04,3.77,3.16,1.46,2.59
-E2,League One,26/11/2026,20:00,Doncaster,Huddersfield,4.08,4.01,1.72,1.54,2.36
-E2,League One,28/11/2026,12:30,Milton Keynes Dons,Notts County,1.89,3.66,3.66,1.71,2.04
-E2,League One,28/11/2026,12:30,Peterboro,Cambridge,2.23,3.62,2.84,1.56,2.3
-E2,League One,28/11/2026,15:00,AFC Wimbledon,Barnsley,2.71,3.63,2.31,1.53,2.37
-E2,League One,28/11/2026,15:00,Bromley,Burton,2.24,3.49,2.91,1.74,1.99
-E2,League One,28/11/2026,15:00,Leicester,Mansfield,1.49,4.48,5.42,1.45,2.59
-E2,League One,28/11/2026,15:00,Luton,Oxford,1.73,3.9,4.14,1.57,2.27
-E2,League One,28/11/2026,15:00,Sheffield Weds,Reading,2.28,3.59,2.79,1.65,2.13
-E2,League One,28/11/2026,15:00,Stevenage,Blackpool,1.85,3.63,3.82,1.76,1.97
-E2,League One,28/11/2026,15:00,Stockport,Leyton Orient,1.38,4.86,6.8,1.47,2.55
-E2,League One,28/11/2026,15:00,Wigan,Plymouth,2.52,3.43,2.59,1.67,2.11
-E2,League One,28/11/2026,15:00,Wycombe,Bradford,2.18,3.41,3.1,1.8,1.93
-E3,League Two,28/11/2026,12:30,Bristol Rvs,Tranmere,1.93,3.41,3.7,1.86,1.85
-E3,League Two,28/11/2026,12:30,Exeter,Crawley Town,1.84,3.5,3.97,1.87,1.84
-E3,League Two,28/11/2026,15:00,Colchester,York,2.88,3.48,2.23,1.64,2.14
-E3,League Two,28/11/2026,15:00,Crewe,Grimsby,3.11,3.56,2.08,1.64,2.14
-E3,League Two,28/11/2026,15:00,Fleetwood Town,Accrington,2.05,3.37,3.38,1.87,1.83
-E3,League Two,28/11/2026,15:00,Port Vale,Newport County,1.9,3.37,3.87,1.99,1.74
-E3,League Two,28/11/2026,15:00,Rochdale,Barnet,3.81,3.76,1.81,1.55,2.3
-E3,League Two,28/11/2026,15:00,Rotherham,Oldham,2.65,3.29,2.49,1.84,1.86
-E3,League Two,28/11/2026,15:00,Salford,Gillingham,1.46,4.35,5.96,1.64,2.14
-E3,League Two,28/11/2026,15:00,Shrewsbury,Cheltenham,1.86,3.37,4.07,1.98,1.75
-E3,League Two,28/11/2026,15:00,Swindon,Chesterfield,3.79,3.78,1.81,1.56,2.29
-E3,League Two,28/11/2026,15:00,Walsall,Northampton,2.36,3.34,2.79,1.8,1.92
-F1,Ligue 1,27/11/2026,19:45,Brest,Paris FC,3.3,3.36,2.15,1.86,1.88
-F1,Ligue 1,28/11/2026,16:15,Angers,Lens,4.57,3.97,1.68,1.67,2.12
-F1,Ligue 1,28/11/2026,19:45,Le Havre,Strasbourg,3.08,3.5,2.18,1.67,2.12
-F1,Ligue 1,28/11/2026,19:45,Le Mans,Lille,3.62,3.34,2.03,2.03,1.73
-F1,Ligue 1,28/11/2026,19:45,Nice,Troyes,1.67,3.96,4.69,1.63,2.19
-F1,Ligue 1,28/11/2026,19:45,Paris SG,Lorient,1.2,6.54,12.25,1.42,2.72
-F1,Ligue 1,29/11/2026,14:00,Auxerre,Marseille,3.53,3.74,1.93,1.59,2.27
-F1,Ligue 1,29/11/2026,16:15,Toulouse,Rennes,2.51,3.53,2.58,1.65,2.16
-F1,Ligue 1,29/11/2026,19:45,Lyon,Monaco,2.35,3.31,2.93,1.9,1.83
-I1,Serie A,27/11/2026,19:45,Venezia,Bologna,3.01,3.19,2.4,2.07,1.71
-I1,Serie A,28/11/2026,14:00,Frosinone,Parma,1.47,4.97,5.51,1.37,2.96
-I1,Serie A,28/11/2026,17:00,Torino,Lazio,3.38,3.37,2.13,1.84,1.9
-I1,Serie A,28/11/2026,19:45,Inter,Genoa,1.3,5.49,9.06,1.52,2.44
-I1,Serie A,29/11/2026,11:30,Udinese,Fiorentina,3.04,3.52,2.21,1.68,2.11
-I1,Serie A,29/11/2026,14:00,Sassuolo,Napoli,4.58,4.18,1.65,1.54,2.38
-I1,Serie A,29/11/2026,17:00,Roma,Monza,1.19,7.13,12.03,1.33,3.2
-I1,Serie A,29/11/2026,19:45,Como,Juventus,1.95,3.53,3.69,1.77,1.97
-I1,Serie A,30/11/2026,17:30,Lecce,Atalanta,3.85,3.79,1.84,1.6,2.25
-I1,Serie A,30/11/2026,19:45,Cagliari,Milan,4.74,3.76,1.7,1.82,1.92
-SC0,Scottish Premiership,28/11/2026,15:00,Aberdeen,Dundee,1.85,3.74,3.73,1.61,2.21
-SC0,Scottish Premiership,28/11/2026,15:00,Dundee United,St Johnstone,1.65,4.13,4.39,1.48,2.52
-SC0,Scottish Premiership,28/11/2026,15:00,Rangers,Falkirk,1.23,6.32,9.88,1.35,3.07
-SC0,Scottish Premiership,28/11/2026,15:00,St Mirren,Kilmarnock,2.16,3.51,3.06,1.6,2.23
-SC0,Scottish Premiership,28/11/2026,17:45,Motherwell,Hibernian,2.57,3.46,2.5,1.67,2.11
-SC0,Scottish Premiership,29/11/2026,15:00,Hearts,Celtic,3.48,3.85,1.88,1.46,2.57
-SP1,La Liga,27/11/2026,20:00,Levante,Santander,2,3.94,3.24,1.39,2.86
-SP1,La Liga,28/11/2026,13:00,Betis,Vallecano,1.58,4.26,5.02,1.54,2.39
-SP1,La Liga,28/11/2026,15:15,Malaga,Ath Bilbao,4.59,3.76,1.72,1.8,1.94
-SP1,La Liga,28/11/2026,17:30,Elche,Ath Madrid,6.2,4.68,1.45,1.53,2.4
-SP1,La Liga,28/11/2026,20:00,Real Madrid,Alaves,1.12,9.19,17.16,1.3,3.4
-SP1,La Liga,29/11/2026,13:00,Valencia,Osasuna,2.13,3.22,3.49,2.21,1.62
-SP1,La Liga,29/11/2026,15:15,La Coruna,Barcelona,9.8,7.12,1.21,1.23,3.91
-SP1,La Liga,29/11/2026,17:30,Celta,Villarreal,2.7,3.45,2.46,1.73,2.03
-SP1,La Liga,29/11/2026,20:00,Sociedad,Sevilla,2.12,3.49,3.2,1.75,1.98
-SP1,La Liga,30/11/2026,20:00,Espanol,Getafe,2.06,3.13,3.82,2.41,1.52
+E0,Premier League,01/12/2026,20:00,Coventry,Ipswich,2.39,3.47,2.82,1.68,2.12
+E0,Premier League,02/12/2026,19:30,Chelsea,Crystal Palace,1.55,4.33,5.07,1.47,2.58
+E0,Premier League,02/12/2026,19:30,Hull,Nott'm Forest,3.8,3.48,1.93,1.88,1.85
+E0,Premier League,02/12/2026,19:30,Liverpool,Sunderland,1.3,5.51,9.25,1.55,2.37
+E0,Premier League,02/12/2026,19:30,Man City,Leeds,1.63,4.14,4.75,1.56,2.34
+E0,Premier League,02/12/2026,20:15,Aston Villa,Everton,1.95,3.64,3.59,1.68,2.1
+E0,Premier League,02/12/2026,20:15,Bournemouth,Brighton,2.13,3.53,3.14,1.67,2.13
+E0,Premier League,02/12/2026,20:15,Brentford,Arsenal,3.76,3.59,1.91,1.76,2
+E0,Premier League,02/12/2026,20:15,Newcastle,Man United,2.26,3.8,2.77,1.45,2.62
+E0,Premier League,03/12/2026,20:00,Tottenham,Fulham,1.71,3.79,4.5,1.73,2.03
+E2,League One,01/12/2026,19:00,Leyton Orient,Peterboro,2.05,3.72,3.13,1.56,2.31
+E2,League One,01/12/2026,19:45,Barnsley,Wycombe,2.8,3.76,2.23,1.48,2.5
+E2,League One,01/12/2026,19:45,Blackpool,Luton,5.03,4.39,1.55,1.48,2.51
+E2,League One,01/12/2026,19:45,Bradford,Milton Keynes Dons,2.05,3.49,3.35,1.78,1.95
+E2,League One,01/12/2026,19:45,Burton,Wigan,2.9,3.38,2.31,1.81,1.93
+E2,League One,01/12/2026,19:45,Cambridge,Leicester,3.59,3.64,1.92,1.68,2.08
+E2,League One,01/12/2026,19:45,Huddersfield,Stevenage,1.49,4,6.54,2,1.74
+E2,League One,01/12/2026,19:45,Mansfield,Stockport,4.05,3.91,1.75,1.56,2.32
+E2,League One,01/12/2026,19:45,Notts County,AFC Wimbledon,1.78,3.5,4.47,2.04,1.71
+E2,League One,01/12/2026,19:45,Oxford,Sheffield Weds,2.1,3.56,3.16,1.61,2.21
+E2,League One,01/12/2026,19:45,Plymouth,Bromley,1.43,4.58,6.52,1.61,2.21
+E2,League One,01/12/2026,20:00,Reading,Doncaster,1.5,4.47,5.47,1.48,2.5
+E3,League Two,01/12/2026,19:45,Accrington,Crewe,2.03,3.35,3.44,1.91,1.81
+E3,League Two,01/12/2026,19:45,Barnet,Rotherham,1.64,4.01,4.55,1.58,2.26
+E3,League Two,01/12/2026,19:45,Cheltenham,Rochdale,2.14,3.47,3.09,1.7,2.05
+E3,League Two,01/12/2026,19:45,Chesterfield,Exeter,1.53,4.1,5.52,1.76,1.96
+E3,League Two,01/12/2026,19:45,Crawley Town,Port Vale,3.49,3.46,2,1.78,1.94
+E3,League Two,01/12/2026,19:45,Gillingham,Swindon,1.95,3.55,3.52,1.69,2.07
+E3,League Two,01/12/2026,19:45,Grimsby,Colchester,1.57,4.18,4.95,1.53,2.36
+E3,League Two,01/12/2026,19:45,Newport County,Walsall,2.29,3.49,2.8,1.7,2.04
+E3,League Two,01/12/2026,19:45,Northampton,Fleetwood Town,3.17,3.28,2.18,1.98,1.75
+E3,League Two,01/12/2026,19:45,Oldham,Bristol Rvs,2.44,3.38,2.68,1.8,1.92
+E3,League Two,01/12/2026,19:45,York,Shrewsbury,1.81,3.66,3.96,1.74,1.99
+SC0,Scottish Premiership,02/12/2026,19:45,Dundee,Celtic,7.96,5.41,1.31,1.41,2.75
+SC0,Scottish Premiership,02/12/2026,19:45,Falkirk,Motherwell,2.28,3.58,2.79,1.61,2.22
+SC0,Scottish Premiership,02/12/2026,19:45,Hearts,Aberdeen,1.56,4.32,4.97,1.53,2.4
+SC0,Scottish Premiership,02/12/2026,19:45,Kilmarnock,Hibernian,3.21,3.59,2.06,1.6,2.24
+SC0,Scottish Premiership,02/12/2026,19:45,Rangers,Dundee United,1.22,6.56,9.28,1.25,3.66
+SC0,Scottish Premiership,02/12/2026,19:45,St Johnstone,St Mirren,1.96,3.68,3.43,1.62,2.19
+SP1,La Liga,02/12/2026,18:00,Sociedad,Real Madrid,5.81,5.19,1.43,1.3,3.38
+SP1,La Liga,02/12/2026,20:30,Barcelona,Ath Madrid,1.38,5.43,6.24,1.26,3.65
