@@ -5752,3 +5752,44 @@ nfl|Los Angeles Rams|Kansas City Chiefs|04/12/2026|rushing_yards|home|Over,2026-
 football|Tottenham|Fulham|03/12/2026|cards|away|Over,2026-12-03,03/12/2026,E0,Premier League,Tottenham,Fulham,football,cards,away,Fulham,Over,0.5,0.891,Fulham - Over 0.5 Cards,pending,,,,1,v2
 football|Tottenham|Fulham|03/12/2026|corners|match|Over,2026-12-03,03/12/2026,E0,Premier League,Tottenham,Fulham,football,corners,match,,Over,7.5,0.815,Tottenham v Fulham - Over 7.5 Corners,pending,,,,1,v2
 football|Tottenham|Fulham|03/12/2026|corners|home|Over,2026-12-03,03/12/2026,E0,Premier League,Tottenham,Fulham,football,corners,home,Tottenham,Over,3.5,0.791,Tottenham - Over 3.5 Corners,pending,,,,1,v2
+football|Sheffield United|West Ham|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,E1,Championship,Sheffield United,West Ham,football,cards,away,West Ham,Over,0.5,0.927,West Ham - Over 0.5 Cards,pending,,,,1,v2
+football|Paris FC|Le Mans|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Paris FC,Le Mans,football,cards,away,Le Mans,Over,0.5,0.908,Le Mans - Over 0.5 Cards,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,goals,home,Bayern Munich,Over,0.5,0.921,Bayern Munich - Over 0.5 Goals,pending,,,,1,v2
+football|Lens|Le Havre|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lens,Le Havre,football,cards,away,Le Havre,Over,0.5,0.896,Le Havre - Over 0.5 Cards,pending,,,,1,v2
+football|Troyes|Lyon|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Troyes,Lyon,football,cards,home,Troyes,Over,0.5,0.892,Troyes - Over 0.5 Cards,pending,,,,1,v2
+football|Marseille|Nice|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Marseille,Nice,football,cards,away,Nice,Over,0.5,0.884,Nice - Over 0.5 Cards,pending,,,,1,v2
+football|Troyes|Lyon|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Troyes,Lyon,football,cards,away,Lyon,Over,0.5,0.884,Lyon - Over 0.5 Cards,pending,,,,1,v2
+football|Paris FC|Le Mans|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Paris FC,Le Mans,football,cards,home,Paris FC,Over,0.5,0.881,Paris FC - Over 0.5 Cards,pending,,,,1,v2
+football|Rennes|Brest|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Rennes,Brest,football,cards,away,Brest,Over,0.5,0.877,Brest - Over 0.5 Cards,pending,,,,1,v2
+football|Marseille|Nice|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Marseille,Nice,football,cards,home,Marseille,Over,0.5,0.871,Marseille - Over 0.5 Cards,pending,,,,1,v2
+football|Lille|Auxerre|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lille,Auxerre,football,cards,away,Auxerre,Over,0.5,0.868,Auxerre - Over 0.5 Cards,pending,,,,1,v2
+football|Monaco|Angers|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Monaco,Angers,football,cards,away,Angers,Over,0.5,0.868,Angers - Over 0.5 Cards,pending,,,,1,v2
+football|Toulouse|Paris SG|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Toulouse,Paris SG,football,cards,home,Toulouse,Over,0.5,0.865,Toulouse - Over 0.5 Cards,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,corners,home,Bayern Munich,Over,3.5,0.848,Bayern Munich - Over 3.5 Corners,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|goals|match|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,goals,match,,Over,1.5,0.885,Bayern Munich v Paderborn - Over 1.5 Goals,pending,,,,1,v2
+football|Strasbourg|Lorient|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Strasbourg,Lorient,football,cards,away,Lorient,Over,0.5,0.849,Lorient - Over 0.5 Cards,pending,,,,1,v2
+football|Lens|Le Havre|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lens,Le Havre,football,cards,home,Lens,Over,0.5,0.845,Lens - Over 0.5 Cards,pending,,,,1,v2
+football|Paris FC|Le Mans|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Paris FC,Le Mans,football,goals,home,Paris FC,Over,0.5,0.859,Paris FC - Over 0.5 Goals,pending,,,,1,v2
+football|Toulouse|Paris SG|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,F1,Ligue 1,Toulouse,Paris SG,football,cards,away,Paris SG,Over,0.5,0.845,Paris SG - Over 0.5 Cards,pending,,,,1,v2
+football|Sheffield United|West Ham|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,E1,Championship,Sheffield United,West Ham,football,cards,home,Sheffield United,Over,0.5,0.841,Sheffield United - Over 0.5 Cards,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|cards|away|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,cards,away,Paderborn,Over,0.5,0.834,Paderborn - Over 0.5 Cards,pending,,,,1,v2
+football|Lille|Auxerre|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lille,Auxerre,football,corners,home,Lille,Over,2.5,0.866,Lille - Over 2.5 Corners,pending,,,,1,v2
+football|Sheffield United|West Ham|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,E1,Championship,Sheffield United,West Ham,football,corners,home,Sheffield United,Over,2.5,0.864,Sheffield United - Over 2.5 Corners,pending,,,,1,v2
+football|Monaco|Angers|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Monaco,Angers,football,goals,home,Monaco,Over,0.5,0.843,Monaco - Over 0.5 Goals,pending,,,,1,v2
+football|Lille|Auxerre|04/12/2026|cards|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lille,Auxerre,football,cards,home,Lille,Over,0.5,0.826,Lille - Over 0.5 Cards,pending,,,,1,v2
+football|Lens|Le Havre|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lens,Le Havre,football,goals,home,Lens,Over,0.5,0.835,Lens - Over 0.5 Goals,pending,,,,1,v2
+football|Marseille|Nice|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Marseille,Nice,football,goals,home,Marseille,Over,0.5,0.829,Marseille - Over 0.5 Goals,pending,,,,1,v2
+football|Rennes|Brest|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Rennes,Brest,football,corners,home,Rennes,Over,3.5,0.8,Rennes - Over 3.5 Corners,pending,,,,1,v2
+football|Lille|Auxerre|04/12/2026|goals|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lille,Auxerre,football,goals,home,Lille,Over,0.5,0.823,Lille - Over 0.5 Goals,pending,,,,1,v2
+football|Strasbourg|Lorient|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Strasbourg,Lorient,football,corners,home,Strasbourg,Over,2.5,0.842,Strasbourg - Over 2.5 Corners,pending,,,,1,v2
+football|Lens|Le Havre|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Lens,Le Havre,football,corners,home,Lens,Over,3.5,0.77,Lens - Over 3.5 Corners,pending,,,,1,v2
+football|Troyes|Lyon|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Troyes,Lyon,football,corners,home,Troyes,Over,3.5,0.766,Troyes - Over 3.5 Corners,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|team_win|home|Bayern Munich,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,team_win,home,Bayern Munich,Bayern Munich,,0.78,Bayern Munich to win,pending,,,,1,v2
+football|Bayern Munich|Paderborn|04/12/2026|second_half_goals|match|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,second_half_goals,match,,Over,0.5,0.882,Bayern Munich v Paderborn - Over 0.5 2nd-Half Goals,pending,,,,0,v2
+football|Paris FC|Le Mans|04/12/2026|goals|match|Over,2026-12-04,04/12/2026,F1,Ligue 1,Paris FC,Le Mans,football,goals,match,,Over,1.5,0.84,Paris FC v Le Mans - Over 1.5 Goals,pending,,,,0,v2
+football|Monaco|Angers|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Monaco,Angers,football,corners,home,Monaco,Over,2.5,0.834,Monaco - Over 2.5 Corners,pending,,,,0,v2
+football|Marseille|Nice|04/12/2026|goals|match|Over,2026-12-04,04/12/2026,F1,Ligue 1,Marseille,Nice,football,goals,match,,Over,1.5,0.832,Marseille v Nice - Over 1.5 Goals,pending,,,,0,v2
+football|Marseille|Nice|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Marseille,Nice,football,corners,home,Marseille,Over,2.5,0.826,Marseille - Over 2.5 Corners,pending,,,,0,v2
+football|Paris FC|Le Mans|04/12/2026|corners|home|Over,2026-12-04,04/12/2026,F1,Ligue 1,Paris FC,Le Mans,football,corners,home,Paris FC,Over,2.5,0.823,Paris FC - Over 2.5 Corners,pending,,,,0,v2
+football|Bayern Munich|Paderborn|04/12/2026|corners|match|Over,2026-12-04,04/12/2026,D1,Bundesliga,Bayern Munich,Paderborn,football,corners,match,,Over,7.5,0.808,Bayern Munich v Paderborn - Over 7.5 Corners,pending,,,,0,v2
+football|Sheffield United|West Ham|04/12/2026|corners|match|Over,2026-12-04,04/12/2026,E1,Championship,Sheffield United,West Ham,football,corners,match,,Over,7.5,0.803,Sheffield United v West Ham - Over 7.5 Corners,pending,,,,0,v2
