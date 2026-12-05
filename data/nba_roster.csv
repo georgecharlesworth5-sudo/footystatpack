@@ -236,10 +236,10 @@ athlete_id,player,team_id,team
 5105977,Rasheer Fleming,21,Phoenix Suns
 4278585,Collin Gillespie,21,Phoenix Suns
 4278402,Jordan Goodwin,21,Phoenix Suns
-4437244,Jalen Green,21,Phoenix Suns
 4601023,Oso Ighodaro,21,Phoenix Suns
 3913174,Luke Kennard,21,Phoenix Suns
 5203685,Khaman Maluach,21,Phoenix Suns
+3907497,Dejounte Murray,21,Phoenix Suns
 5041953,Koa Peat,21,Phoenix Suns
 4066268,Duop Reath,21,Phoenix Suns
 4592714,Pat Spencer,21,Phoenix Suns
@@ -390,6 +390,7 @@ athlete_id,player,team_id,team
 4397136,Saddiq Bey,3,New Orleans Pelicans
 4712862,Malik Dia,3,New Orleans Pelicans
 5144091,Jeremiah Fears,3,New Orleans Pelicans
+4437244,Jalen Green,3,New Orleans Pelicans
 5170947,AJ Johnson,3,New Orleans Pelicans
 4277813,Herbert Jones,3,New Orleans Pelicans
 3442,DeAndre Jordan,3,New Orleans Pelicans
@@ -398,7 +399,6 @@ athlete_id,player,team_id,team
 4576086,Bryce McGowens,3,New Orleans Pelicans
 5061589,Yves Missi,3,New Orleans Pelicans
 4397688,Trey Murphy III,3,New Orleans Pelicans
-3907497,Dejounte Murray,3,New Orleans Pelicans
 4703115,Jaron Pierre Jr.,3,New Orleans Pelicans
 4277956,Jordan Poole,3,New Orleans Pelicans
 4869780,Derik Queen,3,New Orleans Pelicans
