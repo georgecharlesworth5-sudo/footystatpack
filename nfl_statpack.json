@@ -2510,8 +2510,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.268,
-            "away_win": 0.732
+            "home_win": 0.267,
+            "away_win": 0.733
           },
           "total_over_under": [
             {
@@ -2533,9 +2533,9 @@
               "expected": 50.5
             },
             {
-              "line": 53.5,
-              "over": 0.509,
-              "under": 0.491,
+              "line": 54.5,
+              "over": 0.503,
+              "under": 0.497,
               "expected": 50.5
             }
           ],
@@ -2857,8 +2857,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.51,
-            "away_win": 0.49
+            "home_win": 0.517,
+            "away_win": 0.483
           },
           "total_over_under": [
             {
@@ -2868,9 +2868,9 @@
               "expected": 49.1
             },
             {
-              "line": 43.5,
-              "over": 0.49,
-              "under": 0.51,
+              "line": 42.5,
+              "over": 0.516,
+              "under": 0.484,
               "expected": 49.1
             },
             {
@@ -3204,14 +3204,20 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.306,
-            "away_win": 0.694
+            "home_win": 0.307,
+            "away_win": 0.693
           },
           "total_over_under": [
             {
+              "line": 39.5,
+              "over": 0.486,
+              "under": 0.514,
+              "expected": 44.0
+            },
+            {
               "line": 40.5,
-              "over": 0.55,
-              "under": 0.45,
+              "over": 0.598,
+              "under": 0.402,
               "expected": 44.0
             },
             {
@@ -3545,8 +3551,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.426,
-            "away_win": 0.574
+            "home_win": 0.417,
+            "away_win": 0.583
           },
           "total_over_under": [
             {
@@ -3556,15 +3562,9 @@
               "expected": 43.2
             },
             {
-              "line": 43.5,
-              "over": 0.499,
-              "under": 0.501,
-              "expected": 43.2
-            },
-            {
               "line": 44.5,
-              "over": 0.463,
-              "under": 0.537,
+              "over": 0.49,
+              "under": 0.51,
               "expected": 43.2
             },
             {
@@ -3892,8 +3892,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.354,
-            "away_win": 0.646
+            "home_win": 0.342,
+            "away_win": 0.658
           },
           "total_over_under": [
             {
@@ -3909,9 +3909,9 @@
               "expected": 50.4
             },
             {
-              "line": 46.5,
-              "over": 0.49,
-              "under": 0.51,
+              "line": 47.5,
+              "over": 0.505,
+              "under": 0.495,
               "expected": 50.4
             },
             {
@@ -4239,8 +4239,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.722,
-            "away_win": 0.278
+            "home_win": 0.717,
+            "away_win": 0.283
           },
           "total_over_under": [
             {
@@ -4251,8 +4251,8 @@
             },
             {
               "line": 41.5,
-              "over": 0.501,
-              "under": 0.499,
+              "over": 0.505,
+              "under": 0.495,
               "expected": 43.4
             },
             {
@@ -4586,8 +4586,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.351,
-            "away_win": 0.649
+            "home_win": 0.348,
+            "away_win": 0.652
           },
           "total_over_under": [
             {
@@ -4597,9 +4597,9 @@
               "expected": 51.3
             },
             {
-              "line": 42.5,
-              "over": 0.516,
-              "under": 0.484,
+              "line": 41.5,
+              "over": 0.508,
+              "under": 0.492,
               "expected": 51.3
             },
             {
@@ -4933,14 +4933,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.384,
-            "away_win": 0.616
+            "home_win": 0.371,
+            "away_win": 0.629
           },
           "total_over_under": [
             {
-              "line": 37.5,
-              "over": 0.514,
-              "under": 0.486,
+              "line": 38.5,
+              "over": 0.492,
+              "under": 0.508,
               "expected": 43.9
             },
             {
@@ -5280,14 +5280,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.805,
-            "away_win": 0.195
+            "home_win": 0.812,
+            "away_win": 0.188
           },
           "total_over_under": [
             {
               "line": 36.5,
-              "over": 0.492,
-              "under": 0.508,
+              "over": 0.522,
+              "under": 0.478,
               "expected": 40.6
             },
             {
@@ -5627,8 +5627,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.65,
-            "away_win": 0.35
+            "home_win": 0.647,
+            "away_win": 0.353
           },
           "total_over_under": [
             {
@@ -5639,8 +5639,8 @@
             },
             {
               "line": 44.5,
-              "over": 0.462,
-              "under": 0.538,
+              "over": 0.468,
+              "under": 0.532,
               "expected": 42.0
             },
             {
@@ -5968,8 +5968,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.254,
-            "away_win": 0.746
+            "home_win": 0.261,
+            "away_win": 0.739
           },
           "total_over_under": [
             {
@@ -5980,8 +5980,8 @@
             },
             {
               "line": 44.5,
-              "over": 0.515,
-              "under": 0.485,
+              "over": 0.524,
+              "under": 0.476,
               "expected": 46.2
             },
             {
@@ -6309,14 +6309,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.476,
-            "away_win": 0.524
+            "home_win": 0.477,
+            "away_win": 0.523
           },
           "total_over_under": [
             {
               "line": 36.5,
-              "over": 0.505,
-              "under": 0.495,
+              "over": 0.503,
+              "under": 0.497,
               "expected": 42.8
             },
             {
@@ -6656,8 +6656,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.669,
-            "away_win": 0.331
+            "home_win": 0.677,
+            "away_win": 0.323
           },
           "total_over_under": [
             {
@@ -6679,9 +6679,9 @@
               "expected": 51.5
             },
             {
-              "line": 52.5,
-              "over": 0.492,
-              "under": 0.508,
+              "line": 51.5,
+              "over": 0.505,
+              "under": 0.495,
               "expected": 51.5
             }
           ],
@@ -7003,16 +7003,10 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.41,
-            "away_win": 0.59
+            "home_win": 0.529,
+            "away_win": 0.471
           },
           "total_over_under": [
-            {
-              "line": 38.5,
-              "over": 0.515,
-              "under": 0.485,
-              "expected": 40.4
-            },
             {
               "line": 40.5,
               "over": 0.497,
@@ -7238,7 +7232,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -7350,20 +7343,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.484,
-            "away_win": 0.516
+            "home_win": 0.428,
+            "away_win": 0.572
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.673,
               "under": 0.327,
-              "expected": 46.8
-            },
-            {
-              "line": 43.5,
-              "over": 0.512,
-              "under": 0.488,
               "expected": 46.8
             },
             {
@@ -7585,7 +7572,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "rushing": {
@@ -7697,8 +7683,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.668,
-            "away_win": 0.332
+            "home_win": 0.619,
+            "away_win": 0.381
           },
           "total_over_under": [
             {
@@ -7709,8 +7695,8 @@
             },
             {
               "line": 44.5,
-              "over": 0.534,
-              "under": 0.466,
+              "over": 0.58,
+              "under": 0.42,
               "expected": 47.4
             },
             {
@@ -7926,7 +7912,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -8056,8 +8041,8 @@
             },
             {
               "line": 48.5,
-              "over": 0.405,
-              "under": 0.595,
+              "over": 0.317,
+              "under": 0.683,
               "expected": 41.8
             }
           ],
@@ -8267,7 +8252,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "rushing": {
@@ -8379,14 +8363,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.58,
-            "away_win": 0.42
+            "home_win": 0.645,
+            "away_win": 0.355
           },
           "total_over_under": [
             {
               "line": 40.5,
-              "over": 0.511,
-              "under": 0.489,
+              "over": 0.521,
+              "under": 0.479,
               "expected": 41.3
             },
             {
@@ -8608,7 +8592,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "passing": {
@@ -8720,8 +8703,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.838,
-            "away_win": 0.162
+            "home_win": 0.821,
+            "away_win": 0.179
           },
           "total_over_under": [
             {
@@ -8740,12 +8723,6 @@
               "line": 48.5,
               "over": 0.715,
               "under": 0.285,
-              "expected": 56.5
-            },
-            {
-              "line": 55.5,
-              "over": 0.499,
-              "under": 0.501,
               "expected": 56.5
             }
           ],
@@ -8955,7 +8932,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "passing": {
@@ -9067,8 +9043,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.174,
-            "away_win": 0.826
+            "home_win": 0.24,
+            "away_win": 0.76
           },
           "total_over_under": [
             {
@@ -9079,8 +9055,8 @@
             },
             {
               "line": 44.5,
-              "over": 0.496,
-              "under": 0.504,
+              "over": 0.492,
+              "under": 0.508,
               "expected": 44.2
             },
             {
@@ -9296,7 +9272,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -9408,20 +9383,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.405,
-            "away_win": 0.595
+            "home_win": 0.422,
+            "away_win": 0.578
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.625,
               "under": 0.375,
-              "expected": 45.0
-            },
-            {
-              "line": 42.5,
-              "over": 0.5,
-              "under": 0.5,
               "expected": 45.0
             },
             {
@@ -9643,7 +9612,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "passing": {
@@ -9755,20 +9723,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.601,
-            "away_win": 0.399
+            "home_win": 0.578,
+            "away_win": 0.422
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.598,
               "under": 0.402,
-              "expected": 44.0
-            },
-            {
-              "line": 42.5,
-              "over": 0.5,
-              "under": 0.5,
               "expected": 44.0
             },
             {
@@ -9990,7 +9952,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "rushing": {
@@ -10102,8 +10063,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.422,
-            "away_win": 0.578
+            "home_win": 0.402,
+            "away_win": 0.598
           },
           "total_over_under": [
             {
@@ -10116,12 +10077,6 @@
               "line": 44.5,
               "over": 0.563,
               "under": 0.437,
-              "expected": 46.8
-            },
-            {
-              "line": 46.5,
-              "over": 0.5,
-              "under": 0.5,
               "expected": 46.8
             },
             {
@@ -10337,7 +10292,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -10449,20 +10403,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.599,
-            "away_win": 0.401
+            "home_win": 0.602,
+            "away_win": 0.398
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.638,
               "under": 0.362,
-              "expected": 45.5
-            },
-            {
-              "line": 42.5,
-              "over": 0.52,
-              "under": 0.48,
               "expected": 45.5
             },
             {
@@ -10684,7 +10632,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "passing": {
@@ -10796,20 +10743,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.661,
-            "away_win": 0.339
+            "home_win": 0.591,
+            "away_win": 0.409
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.514,
               "under": 0.486,
-              "expected": 41.0
-            },
-            {
-              "line": 42.5,
-              "over": 0.488,
-              "under": 0.512,
               "expected": 41.0
             },
             {
@@ -11031,7 +10972,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -11143,8 +11083,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.571,
-            "away_win": 0.429
+            "home_win": 0.485,
+            "away_win": 0.515
           },
           "total_over_under": [
             {
@@ -11157,12 +11097,6 @@
               "line": 44.5,
               "over": 0.536,
               "under": 0.464,
-              "expected": 45.8
-            },
-            {
-              "line": 46.5,
-              "over": 0.489,
-              "under": 0.511,
               "expected": 45.8
             },
             {
@@ -11378,7 +11312,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "receiving": {
@@ -11490,8 +11423,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.333,
-            "away_win": 0.667
+            "home_win": 0.244,
+            "away_win": 0.756
           },
           "total_over_under": [
             {
@@ -11504,12 +11437,6 @@
               "line": 44.5,
               "over": 0.494,
               "under": 0.506,
-              "expected": 44.3
-            },
-            {
-              "line": 46.5,
-              "over": 0.501,
-              "under": 0.499,
               "expected": 44.3
             },
             {
@@ -11725,7 +11652,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "passing": {
@@ -11837,20 +11763,14 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.709,
-            "away_win": 0.291
+            "home_win": 0.691,
+            "away_win": 0.309
           },
           "total_over_under": [
             {
               "line": 40.5,
               "over": 0.556,
               "under": 0.444,
-              "expected": 42.5
-            },
-            {
-              "line": 42.5,
-              "over": 0.5,
-              "under": 0.5,
               "expected": 42.5
             },
             {
@@ -12072,7 +11992,6 @@
           ]
         }
       },
-      "market_blended": true,
       "season_stat_leaders": {
         "home": {
           "rushing": {
@@ -34716,6 +34635,221 @@
       }
     }
   },
-  "best_bets": [],
-  "shadow_picks": []
+  "best_bets": [
+    {
+      "sport": "nfl",
+      "home_team": "Denver Broncos",
+      "away_team": "Miami Dolphins",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "21:05",
+      "metric": "moneyline",
+      "scope": "home",
+      "team": "Denver Broncos",
+      "direction": "Denver Broncos",
+      "line": null,
+      "confidence": 0.84,
+      "label": "Denver Broncos to win",
+      "raw_confidence": 0.812
+    }
+  ],
+  "shadow_picks": [
+    {
+      "sport": "nfl",
+      "home_team": "Chicago Bears",
+      "away_team": "Jacksonville Jaguars",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "passing_yards",
+      "scope": "away",
+      "team": "Jacksonville Jaguars",
+      "direction": "Over",
+      "line": 199.5,
+      "confidence": 0.85,
+      "label": "Jacksonville Jaguars - Over 199.5 Passing Yards",
+      "started": true,
+      "raw_confidence": 0.975
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Chargers",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "rushing_yards",
+      "scope": "home",
+      "team": "Tampa Bay Buccaneers",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.838,
+      "label": "Tampa Bay Buccaneers - Over 99.5 Rushing Yards",
+      "started": true,
+      "raw_confidence": 0.967
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Detroit Lions",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "rushing_yards",
+      "scope": "away",
+      "team": "Detroit Lions",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.836,
+      "label": "Detroit Lions - Over 99.5 Rushing Yards",
+      "started": true,
+      "raw_confidence": 0.965
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Chargers",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "rushing_yards",
+      "scope": "away",
+      "team": "Los Angeles Chargers",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.836,
+      "label": "Los Angeles Chargers - Over 99.5 Rushing Yards",
+      "started": true,
+      "raw_confidence": 0.965
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Carolina Panthers",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "21:25",
+      "metric": "rushing_yards",
+      "scope": "away",
+      "team": "Carolina Panthers",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.836,
+      "label": "Carolina Panthers - Over 99.5 Rushing Yards",
+      "raw_confidence": 0.965
+    },
+    {
+      "sport": "nfl",
+      "home_team": "New England Patriots",
+      "away_team": "Buffalo Bills",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "21:25",
+      "metric": "rushing_yards",
+      "scope": "away",
+      "team": "Buffalo Bills",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.836,
+      "label": "Buffalo Bills - Over 99.5 Rushing Yards",
+      "raw_confidence": 0.965
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Detroit Lions",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "passing_tds",
+      "scope": "away",
+      "team": "Detroit Lions",
+      "direction": "Over",
+      "line": 0.5,
+      "confidence": 0.804,
+      "label": "Detroit Lions - Over 0.5 Passing TDs",
+      "started": true,
+      "raw_confidence": 0.887
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Detroit Lions",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "passing_yards",
+      "scope": "away",
+      "team": "Detroit Lions",
+      "direction": "Over",
+      "line": 199.5,
+      "confidence": 0.797,
+      "label": "Detroit Lions - Over 199.5 Passing Yards",
+      "started": true,
+      "raw_confidence": 0.922
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Cleveland Browns",
+      "away_team": "Cincinnati Bengals",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "passing_yards",
+      "scope": "home",
+      "team": "Cleveland Browns",
+      "direction": "Over",
+      "line": 199.5,
+      "confidence": 0.784,
+      "label": "Cleveland Browns - Over 199.5 Passing Yards",
+      "started": true,
+      "raw_confidence": 0.909
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Detroit Lions",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "rushing_yards",
+      "scope": "home",
+      "team": "Atlanta Falcons",
+      "direction": "Over",
+      "line": 99.5,
+      "confidence": 0.775,
+      "label": "Atlanta Falcons - Over 99.5 Rushing Yards",
+      "started": true,
+      "raw_confidence": 0.904
+    },
+    {
+      "sport": "nfl",
+      "home_team": "Tennessee Titans",
+      "away_team": "Washington Commanders",
+      "league_name": "NFL",
+      "league_code": "NFL",
+      "date": "06/12/2026",
+      "time": "18:00",
+      "metric": "passing_yards",
+      "scope": "away",
+      "team": "Washington Commanders",
+      "direction": "Over",
+      "line": 199.5,
+      "confidence": 0.769,
+      "label": "Washington Commanders - Over 199.5 Passing Yards",
+      "started": true,
+      "raw_confidence": 0.894
+    }
+  ]
 }
