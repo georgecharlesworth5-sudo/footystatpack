@@ -88571,3 +88571,266 @@ date,time,course,region,code,rtype,going,class,ran,horse,jockey,trainer,age,draw
 2026-12-07,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Corduroy,Jack Doughty,Steph Hollinshead,3,4,8-13,151.0,8
 2026-12-07,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Forever Perfect,K Shoemark,R Menzies,3,7,9-3,9.5,9
 2026-12-07,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Marveling,Alexandra Egan,H J Evans,3,10,8-10,51.0,10
+2026-12-08,11:30,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,4,Generous Risk,Jack Kennedy,G Elliott,6,,11-5,1.57,1
+2026-12-08,11:30,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,4,Tip Of The Wings,Sam Ewing,G Elliott,5,,11-5,13.0,2
+2026-12-08,11:30,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,4,Begorra Man,Keith Donoghue,G P Cromwell,6,,11-5,4.33,3
+2026-12-08,11:30,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,4,Bokamsin,Mike O'Connor,H De Bromhead,6,,11-5,7.5,4
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Apache Tribe,Jack Kennedy,G Elliott,6,,11-12,2.2,1
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Built By Ballymore,Mark Walsh,M Brassil,8,,11-12,26.0,2
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,You Proof,Paul Townend,W P Mullins,6,,11-12,3.0,3
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Kalypso'chance,Sam Ewing,G Elliott,6,,11-12,17.0,4
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Hens Tooth,Sean O'Keeffe,W P Mullins,8,,11-12,51.0,5
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Melbourne Shamrock,Donagh Meyler,E Mullins,7,,11-12,23.0,6
+2026-12-08,12:00,Punchestown,ire,chase,Novice,Good to Yielding (Yielding in places),,7,Espresso Milan,Danny Mullins,W P Mullins,6,,11-12,5.5,0
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Ash Hobbs,Jordan Gainford,H De Bromhead,5,,11-4,3.0,1
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Moonverrin,Ricky Doyle,M Hassett,5,,10-11,4.5,2
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Wicked Pleasure,Mike O'Connor,H De Bromhead,5,,10-11,3.75,3
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Dedudefromhouston,Sean Flanagan,C Bowe,5,,10-11,13.0,4
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Born Believing,J J Slevin,C O'Connell,5,,10-11,8.0,5
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Look At You,Philip Byrnes,John F O'Neill,4,,10-11,67.0,6
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Becca Sommers,Cian Quirke,D H Kelly,5,,10-11,201.0,7
+2026-12-08,12:30,Punchestown,ire,hurdle,Listed,Good to Yielding (Yielding in places ),1,8,Brosna Queen,Danny Mullins,S G Carey,6,,10-11,8.0,0
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Cool Companion,Jack Kennedy,G Elliott,4,,11-12,2.38,1
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Jetanna,Eoghan Finegan,Ciaran Murphy,5,,11-12,34.0,2
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Lultimatom,Paul Townend,W P Mullins,5,,11-12,2.1,3
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Irragh,James Smith,G Elliott,4,,11-12,151.0,4
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Tamara Jane,Eoin Staples,J Fogarty,6,,11-5,15.0,5
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Banada Breeze,Conor Stone-Walsh,Mrs D Foster,4,,11-5,41.0,6
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Easily Distracted,Simon Torrens,P T Foley,5,,11-5,19.0,7
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Dooks,Sam Ewing,G Elliott,4,,11-12,151.0,8
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Blueys Unicorse,Gavin Brouder,D M Christie,8,,11-12,251.0,9
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,West To Capri,J J Slevin,P A Fahy,5,,11-12,101.0,10
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Devonshire Bridge,Phillip Enright,J & T Kiely,6,,11-5,151.0,11
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,No Loose Ends,Tiernan Power Roche,P J Rothwell,5,,11-12,251.0,12
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Dusty Mills,Cian Quirke,Bernard Crowley,6,,11-12,201.0,13
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Port Mor,Donagh Meyler,E Griffin,6,,11-12,126.0,0
+2026-12-08,13:00,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,15,Porthill,Daniel King,W P Mullins,8,,11-12,6.0,0
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Mehmar,Miss Amy Collier,Jack Jones,6,9,11-5,1.91,1
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,The Ormer Gatherer,Miss Jenny Caras,Miss H C Knight,7,4,10-9,9.0,2
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Drish Samphire,Mr Eireann Cagney,L A Mullaney,4,8,11-1,26.0,3
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Vitalline,Mr Louis Burke,Kieran Burke,8,1,10-11,41.0,4
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Tam Lin,Mr Jack Loughnane,M Appleby,4,7,10-13,5.5,5
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Homer Stokes,Miss Alice Keighley,T D Barron,8,12,10-13,41.0,6
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Amaysmont,Miss Lauren Frost,K Frost,9,3,11-0,34.0,7
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Al Suil Eile,Miss Stephanie Dorey,D Shaw,10,10,10-10,15.0,8
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,The New Bay Pearl,Miss Sienna Punter,S Whitaker,4,5,10-11,26.0,9
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Wrist Art,Mr Alexander Woodford,James Owen,9,2,10-10,41.0,10
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Gwen's Girl,Mr Thomas Easterby,M Walford,3,14,10-12,41.0,11
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Front Gunner,Mr Shay Halton,I Furtado,5,13,11-2,5.5,12
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Scheffler,Mr Jack Lander,Adrian Nicholls,3,11,11-0,34.0,13
+2026-12-08,13:25,Southwell,uk,flat,Handicap,Standard,6,14,Taskheer,Mr Hezekiah March,Jamie & Josh Moore,8,6,10-10,23.0,14
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Majolique,Paul Townend,W P Mullins,4,,11-5,1.91,1
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Ebony King,Cian Quirke,A Slattery,5,,11-12,5.5,2
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Lyrical Park,Sean Flanagan,Gerard O'Leary,5,,11-9,41.0,3
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Blake,Donagh Meyler,N Meade,5,,11-12,2.62,4
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Solsbury Hill,Charlie O'Dwyer,C O'Dwyer,7,,11-12,201.0,5
+2026-12-08,13:30,Punchestown,ire,hurdle,Conditions/Class,Good to Yielding (Yielding in places ),,6,Pink Sheet Pony,Patrick M O'Brien,J G Carr,4,,10-10,251.0,6
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Cayman Tai,Ben Pollard,R Hannon,4,1,9-8,2.38,1
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Managing Director,P J McDonald,G R Oldroyd,4,3,9-9,3.75,2
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Opal Storm,Faye McManoman,B Rothwell,6,2,9-3,17.0,3
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Solar Invincible,Billy Loughnane,R A Teal,3,8,9-7,7.0,4
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Noelies Dream,K Shoemark,Dylan Cunha,3,7,9-6,11.0,5
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Komorkis,Sean Kirrane,L A Mullaney,4,6,9-3,41.0,6
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Truly Glamorous,Gina Mangan,C Mason,3,4,9-9,7.0,7
+2026-12-08,13:55,Southwell,uk,flat,Handicap,Standard,5,8,Blue Deveron,Joanna Mason,D Shaw,3,5,9-6,81.0,8
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,She Was The One,Daniel King,D Hogan,4,,11-5,2.25,1
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Payslip,Keith Donoghue,G P Cromwell,5,,11-5,8.0,2
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Dawn Cassidy,Brian Hayes,W P Mullins,4,,11-5,2.88,3
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Dunleer Crystal,Jack Kennedy,G Elliott,5,,11-12,5.0,4
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Thats It Now,Phillip Enright,P Byrne,4,,11-12,151.0,5
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Cant Stopthe Clock,Conor Stone-Walsh,Edward F Power,5,,11-5,201.0,6
+2026-12-08,14:05,Punchestown,ire,hurdle,Maiden,Good to Yielding (Yielding in places ),,7,Kilbunny Crossbite,Danny Mullins,Richard J O'Hara,4,,11-5,41.0,7
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Shengai Enki,Isabelle Ryder,F Brennan,7,,11-6,7.5,1
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Mutley Crew,Harry Kimber,M Comley,10,,11-6,15.0,2
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,County Champs,Freddie Gordon,C Gordon,7,,11-7,3.75,3
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Brave Jen,Tom Cannon,Cynthia Woods,8,,11-2,51.0,4
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,No Rematch,Miss Imogen Mathias,S Drinkwater,12,,10-9,13.0,5
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Hillwalk,C O'Farrell,N P Mulholland,6,,11-11,1.91,6
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Lightonthewing,C P O'Shea,Mrs S Gardner,11,,11-7,17.0,0
+2026-12-08,14:17,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,8,Walkinthecotswolds,James Best,H Dickin,7,,11-3,34.0,0
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Cavalry Call,Billy Loughnane,P Morris,5,5,9-4,4.0,1
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Electric Bass,K Shoemark,R A Teal,4,10,9-6,6.0,2
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Highfield Comrade,Jason Hart,J & S Quinn,4,3,9-4,11.0,3
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Masego,Cieren Fallon,A W Carroll,4,6,9-7,4.33,4
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Little Tiger,H Crouch,W Stone,6,13,9-4,9.0,5
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Tiberio Force,Barry McHugh,S Whitaker,7,7,9-5,41.0,6
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Lawmans Blis,Joanna Mason,Jessica Macey,8,2,9-7,23.0,7
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Mazza,P Mulrennan,C Grant,5,8,9-8,21.0,8
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Fighting Poet,Callum Hutchinson,R T Phillips,8,11,9-3,41.0,9
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Moon Over The Sea,Darragh O'Sullivan,A W Carroll,7,9,9-13,5.5,10
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Millbuie,William Pyle,Ewan Whillans,5,1,9-2,51.0,11
+2026-12-08,14:30,Southwell,uk,flat,Handicap,Standard,6,12,Educate,Aiden Brookes,Micky Hammond,5,4,9-9,17.0,12
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Lummi Island,Eoin Staples,Michael Roche,8,,11-1,10.0,1
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Welcome Aboard,Simon Torrens,A A Howard,6,,11-6,4.0,2
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Jacenry,Carl Millar,William Harvey,7,,11-1,17.0,3
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Aine's Lad,James Smith,M J Smith,7,,12-0,11.0,4
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Miss Bella Vista,Patrick M O'Brien,D A McLoughlin,5,,10-0,17.0,5
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Pacy Macie,Mr B J Walsh,B J Walsh,5,,10-11,23.0,6
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Bridge View Star,Philip Byrnes,W J O'Doherty,6,,11-7,9.5,7
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Imperial Tune,Alan Casey,L Casey,10,,10-7,51.0,8
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Trixaboutmaisie,Alan O'Sullivan,C Bowe,5,,10-11,9.0,9
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Westandtogether,Conor Stone-Walsh,Mrs D Foster,6,,11-8,13.0,10
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Gatehouse Boy,Ross Sugrue,P J Rothwell,6,,11-8,26.0,11
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Kalsman,Mr E P Powell,L Lennon,8,,11-9,51.0,12
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Allroadsleadtorome,Alex Harvey,J C McConnell,5,,11-1,10.0,13
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Beeverstown Boy,Paddy Cody,M A Cahill,6,,11-12,9.5,14
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Solar Generation,Phillip Enright,M M McNiff,5,,11-5,41.0,0
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Orinoco Walk,Brian Barry,R Dunne,8,,10-8,19.0,0
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Lost Features,Philip Donovan,D Collins,6,,10-9,11.0,0
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Hurricane Bailey,Paddy Hanlon,E Sheehy,7,,11-3,101.0,0
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Sights Unseen,Alix Balfe,D A McLoughlin,7,,11-12,21.0,0
+2026-12-08,14:40,Punchestown,ire,hurdle,Handicap,Good to Yielding (Yielding in places ),,20,Esticky End,Dylan Robinson,Tom McGuinness,8,,11-1,81.0,0
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,Hello Fortune,Tom Cannon,N J Gifford,6,,11-11,4.0,1
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,My Own Lovely Lee,Ben Jones,P Hobbs & J White,6,,12-0,3.5,2
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,Tom Taggle,Adam Wedge,Mrs C Williams,6,,11-1,7.0,3
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,Atlantic Power,Harry Kimber,Mrs R Ford,6,,10-9,11.0,4
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,Good For You,C Gethings,Mrs J Williams,5,,11-4,5.0,5
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,Storming Nelson,Lucy Gardner,Mrs S Gardner,7,,11-4,7.5,6
+2026-12-08,14:52,Fontwell,uk,chase,Handicap,Good to Soft,5,7,My Boy Christy,R P McLernon,F Brennan,6,,11-6,15.0,0
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,The Anthony Gover,Billy Loughnane,Dr R Newland,3,8,9-3,6.5,1
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Stardancer,H Crouch,C G Cox,4,9,9-8,5.5,2
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Suddenly I See,Jason Hart,C Johnston,3,2,9-7,13.0,3
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Talis Evolvere,S M Levey,R Hannon,6,10,9-8,5.0,4
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Cavallo Pazzo,Shane Gray,D Bourke,7,3,9-4,8.5,5
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Hitched,K Shoemark,D M Simcock,6,4,9-5,8.5,6
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Chalk Mountain,Alfie Redman,Zoe Hawkins,6,1,9-11,12.0,7
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Stanage,Joanna Mason,M & D Easterby,5,5,9-8,6.5,8
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Priapos,P J McDonald,Phillip Makin,4,7,9-12,19.0,9
+2026-12-08,15:05,Southwell,uk,flat,Handicap,Standard,4,10,Swift Salian,William Pyle,T D Barron,5,6,8-13,41.0,10
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Ballinaboola Gold,Alan O'Sullivan,R Donohoe,5,,10-3,7.5,1
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Toor Moon,Ethan O'Sullivan,Ms M Flynn,9,,10-0,17.0,2
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Smackwater Jack,Conor Stone-Walsh,Mrs D Foster,12,,12-0,26.0,3
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Wolfhill,Harry Sexton,D H Kelly,8,,11-9,15.0,4
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Stay Hopeful,Phillip Enright,C Collins,6,,10-5,8.0,5
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Lady Felicia,Simon Torrens,A A Howard,5,,11-7,8.5,6
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Katie's Casper,P J O'Hanlon,D A McLoughlin,7,,10-2,41.0,7
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Westin Pimpernel,Josh Williamson,G Elliott,4,,10-11,7.5,8
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Burning Like Fire,Eoin Staples,D Hogan,4,,11-13,21.0,9
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Magic Hands Noel,Alex Harvey,G Keane,5,,10-4,5.5,10
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Plain Or Battered,Ross Sugrue,P J Rothwell,9,,11-4,23.0,11
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Annilogs Flame,Brian Barry,R Dunne,6,,10-9,51.0,12
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Mellem,Thomas O'Connor,M Fahey,7,,10-13,13.0,13
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Tea In The Park,Ricky Doyle,Eamon Courtney,6,,11-1,26.0,14
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,The Ducks Walk,Ella Herbison,N Dooly,8,,11-6,8.0,0
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Gethegoodtimesroll,Sean O'Keeffe,P Maher,8,,10-10,51.0,0
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Cosmo Renfro,Keith Donoghue,G P Cromwell,9,,11-5,17.0,0
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Blackwater Soldier,Jordan Gainford,David Barry,9,,10-11,13.0,0
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Senorita Diana,Sam Ewing,P A Fahy,4,,10-5,34.0,0
+2026-12-08,15:15,Punchestown,ire,hurdle,Handicap,Yielding,,20,Imbolc,Daniel King,E Sheehy,8,,10-0,81.0,0
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Exactly Right,Harriet Tucker,N P Mulholland,4,,12-0,7.0,1
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,This Sway,Sean Clarke,M Comley,5,,11-9,6.5,2
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,I'm Wide Awake,Sean Houlihan,Mrs S Gardner,6,,11-13,7.5,3
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Master Dunraven,C O'Farrell,N P Mulholland,6,,10-8,8.5,4
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Lake's Aventurine,James Best,H Dickin,7,,10-5,51.0,5
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Kotari,Caoilin Quinn,Jamie & Josh Moore,7,,11-2,6.0,6
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Chosen Hero,J J Burke,James Owen,8,,11-0,4.5,7
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Flimsy Nosebag,Tom Cannon,N J Gifford,6,,11-7,13.0,8
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Ironed Out,Adam Wedge,Mrs C Williams,6,,11-1,34.0,9
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Pacman,Harry Kimber,H Brown,5,,10-7,12.0,10
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Tommy Dillion,Tabitha Worsley,R Rowe,10,,10-10,17.0,11
+2026-12-08,15:27,Fontwell,uk,hurdle,Handicap,Good to Soft (Good in places),5,12,Clear Storm,Jack Tudor,N P Mulholland,5,,11-9,11.0,12
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Good Magic Moment,Cam Hardie,R A Fahey,2,5,9-7,2.0,1
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Carry You Home,William Carver,J A Osborne,2,4,9-2,2.62,2
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,White Rose Warrior,Pierre-Louis Jamin,Craig Lidster,2,8,9-2,29.0,3
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Southbound Again,Rhys Clutterbuck,Jamie & Josh Moore,2,3,9-5,19.0,4
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Sarfraj,H Crouch,J G Portman,2,7,9-2,9.0,5
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Totality,C Lee,M G Rimell,2,2,9-2,9.5,6
+2026-12-08,15:40,Southwell,uk,flat,Novice,Standard,4,7,Rosewood Boy,Tyler Heard,Mrs C A Dunnett,2,6,9-2,101.0,7
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Ebury Street,Callum Hutchinson,A M Balding,2,5,9-2,6.5,1
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Askara,K Shoemark,E Walker,2,1,9-7,3.75,2
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Another Festival,William Pyle,Craig Lidster,2,3,8-13,101.0,3
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Fawaz,Billy Loughnane,J Butler,2,7,9-4,5.0,4
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Jr's Dream,Ryan Sexton,Miss J A Camacho,2,6,9-7,51.0,5
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Marquis de Sade,Cieren Fallon,Charlie Clover,2,4,9-4,4.5,6
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Pintatthepike,K Stott,D O'Meara,2,8,9-7,3.5,7
+2026-12-08,16:15,Southwell,uk,flat,Novice,Standard,4,8,Annayalla,Cam Hardie,Ollie Pears,2,2,8-13,151.0,8
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Cosmic Clarets,K T O'Neill,S Dixon,3,6,9-8,3.75,1
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,A Lott Of Kane,Joey Haynes,C Banham,3,2,9-9,2.38,2
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Red Walls,Ben Ffrench-Davis,L Williamson,8,7,8-9,67.0,3
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Act Of Violence,Myla Coppins,A W Carroll,5,10,9-7,8.0,4
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Candy Warhol,Christian Howarth,S Dixon,7,4,8-12,13.0,5
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Sweet Desire,Charles Bishop,Steph Hollinshead,4,1,9-3,10.0,6
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Porfin,Connor Planas,P S McEntee,8,9,8-9,34.0,7
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,So Grateful,Finlay Bassett,M & D Easterby,8,5,8-10,11.0,8
+2026-12-08,16:30,Wolverhampton,uk,flat,Handicap,Standard,6,9,Double Eagle,J F Egan,M Wigham,3,8,9-1,41.0,9
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Mister Moet,K T O'Neill,S Dixon,3,2,8-10,6.0,1
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Luna Beaux,Finley Marsh,A Wintle,3,5,9-1,6.0,2
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Nad Alshiba Snow,Jack Dace,M Murphy,4,3,8-9,19.0,3
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Mr Tony,Molly Gunn,A W Carroll,3,4,9-8,9.5,4
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Alafdhal,Callum Shepherd,P S McEntee,8,10,8-10,6.5,5
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Punchbowl Flyer,Alexandra Egan,J G M O'Shea,9,1,9-6,5.5,6
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Savannah Smiles,Joe Leavy,G Harris,6,6,9-7,13.0,7
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Midnight Call,Charles Bishop,A W Carroll,5,8,9-9,5.0,8
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,In Denial,Hope Regan,D M Loughnane,3,7,8-13,12.0,9
+2026-12-08,17:00,Wolverhampton,uk,flat,Handicap,Standard,6,10,Independent Angel,Ben Ffrench-Davis,L Williamson,3,9,8-9,126.0,10
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Bacha,Billy Loughnane,G Boughey,2,7,9-5,2.25,1
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,True Charm,S M Levey,Lemos Souza,2,2,9-4,4.0,2
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Wedyan,C Lee,J Tate,2,8,9-9,3.75,3
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Enamored,Cieren Fallon,E A L Dunlop,2,1,9-6,11.0,4
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Green Star,R P Downey,P D Evans,2,4,9-9,26.0,5
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Cloud Summit,Grace McEntee,G Boughey,2,3,9-3,26.0,6
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Tango Hotel,Callum Rodriguez,T Culhane & S Barclay,2,6,9-4,29.0,7
+2026-12-08,17:15,Southwell,uk,flat,Nursery,Standard,5,8,Jolly Good Fellows,Jack Doughty,Dr R Newland,2,5,9-1,51.0,8
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Mayo County,Ryan Sexton,Miss J A Camacho,5,5,9-1,13.0,1
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Big Apple Jack,Joanna Mason,M & D Easterby,4,11,9-8,7.5,2
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Staniel Cay,Kieren Fox,Charlie Pike,3,12,9-4,5.5,3
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Saeculamation,Tyler Heard,J Mackie,3,2,8-4,41.0,4
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Blackjack,H Crouch,A D Brown,9,6,9-3,11.0,5
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Alshimali,William Carson,A W Carroll,5,8,9-0,34.0,6
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Rye,Billy Loughnane,A W Carroll,4,9,9-6,6.0,7
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Night Mission,K Stott,M Appleby,3,4,9-9,5.0,8
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Lorr's Girl,Aiden Brookes,H Palmer,5,13,8-4,12.0,9
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Simba's Pride,Sean Kirrane,M Dods,3,7,9-6,8.0,10
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Iconic Times,Jason Watson,C Wallis,4,1,9-8,15.0,11
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Kilfrush Blue,J P Sullivan,Mrs R Carr,3,10,8-8,81.0,12
+2026-12-08,17:45,Southwell,uk,flat,Handicap,Standard,6,13,Holbache,Tom Kiely-Marshall,Miss J A Camacho,8,3,9-9,19.0,13
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Undercover Affair,T Eaves,P D Evans,2,4,9-6,13.0,1
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Cornichon,Kaiya Fraser,R Varian,2,2,9-0,1.83,2
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Divine Whisper,Jack Callan,G Boughey,2,6,9-11,9.0,3
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Anchiano,George Wood,J Candlish,2,5,9-6,13.0,4
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Bill The Bull,R Havlin,Adam Kirby,2,1,9-6,9.5,5
+2026-12-08,18:00,Wolverhampton,uk,flat,Nursery,Standard,4,6,Jaijai,Joe Leavy,R Hannon,2,3,9-4,5.0,6
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Javelot,Luke Catton,M Botti,2,3,9-7,5.0,1
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Palms Oasis,Ross Coakley,R Varian,2,9,9-9,4.5,2
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Diamond Blue Point,Jack Callan,G Boughey,2,10,9-7,17.0,3
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Laylaty,K T O'Neill,G Harris,2,2,9-9,34.0,4
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Printing Money,A Mullen,Dylan Cunha,2,6,9-6,3.0,5
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,First Mate,Charles Bishop,Eve Johnson Houghton,2,12,9-7,13.0,6
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Wild Terrain,Joe Leavy,Mrs N S Evans,2,4,9-4,151.0,7
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Artemis Star,Lewis Edmunds,W Muir & C Grassick,2,5,9-7,5.0,8
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Jeepers Fortune,T Eaves,P D Evans,2,11,9-5,67.0,9
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Chief Minister,Oliver Carmichael,Eve Johnson Houghton,2,8,9-3,19.0,10
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,You're Sensational,R Havlin,J & T Gosden,2,7,9-5,29.0,11
+2026-12-08,18:30,Wolverhampton,uk,flat,Nursery,Standard,5,12,Marhaba Ya Tayib,Paddy Bradley,Adam Kirby,2,1,9-6,81.0,12
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Jamie Sommers,Laura Pearson,D Loughnane,3,1,9-3,5.0,1
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Ridger,Harry Vigors,Ollie Sangster,3,11,9-2,2.75,2
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Hallandale Beach,K T O'Neill,S Dixon,3,2,9-9,34.0,3
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Try Storm Cat,Lewis Edmunds,Jessica Macey,3,9,9-2,11.0,4
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Comprador,Ethan Tindall,A Brittain,3,12,9-2,11.0,5
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Mo Anam Chara,A Mullen,G A Harker,3,4,9-9,6.0,6
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Flyta,Jonny Peate,D M Loughnane,3,3,9-7,29.0,7
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Skewsby,Finlay Bassett,M & D Easterby,3,7,9-5,23.0,8
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Kinnalargy,Mark Winn,D O'Meara,3,8,9-9,6.0,9
+2026-12-08,19:00,Wolverhampton,uk,flat,Handicap,Standard,5,10,Piscean Star,Christian Howarth,S Dixon,3,5,9-2,26.0,10
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Studious,Paddy Bradley,D M Loughnane,4,1,10-0,6.0,1
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Kitaro Kich,Callum Shepherd,George Baker,6,7,9-13,8.0,2
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Newfangled,Harry Davies,J G Portman,5,3,9-7,9.0,3
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Paladin,Alistair Rawlinson,K Frost,5,11,9-11,15.0,4
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Ernie's Valentine,Alexandra Egan,R Burdon,7,2,9-2,3.75,5
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,The Hare Rail,Joe Leavy,R A Teal,4,8,9-12,5.5,6
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Mr Nugget,Rowan Scott,D M Simcock,5,6,9-12,9.0,7
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,He's A Gentleman,Harry Vigors,H Palmer,7,5,9-8,15.0,8
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Phone Tag,Oliver Stammers,K Frost,5,4,9-13,11.0,9
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Youarenotforgiven,Charles Bishop,A W Carroll,8,12,10-0,101.0,10
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Napolian,George Wood,J Candlish,3,13,9-4,29.0,11
+2026-12-08,19:30,Wolverhampton,uk,flat,Handicap,Standard,5,12,Cosmos Raj,Mark Winn,D O'Meara,8,10,10-0,29.0,12
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Sir Yoshi,D Nolan,G A Harker,4,10,9-10,6.0,1
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Ruby's Profit,Harry Davies,J Insole,4,1,9-3,5.0,2
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Sports Coach,Ethan Tindall,A Brittain,5,3,8-10,3.25,3
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Forager,Paddy Bradley,S Pearce,4,5,9-7,11.0,4
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Secret Mistral,Myla Coppins,A W Carroll,6,2,9-0,29.0,5
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Alligator Alley,Lewis Edmunds,Mrs R Carr,9,4,9-3,7.5,6
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Alondra,K T O'Neill,S Dixon,4,6,8-12,9.0,7
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Moe's Legacy,Charles Bishop,R Harris,5,7,9-1,19.0,8
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Rosenpur,George Wood,J Candlish,6,9,9-5,26.0,9
+2026-12-08,20:00,Wolverhampton,uk,flat,Handicap,Standard,4,10,Lipsink,Alistair Rawlinson,M Appleby,9,8,9-7,23.0,10
