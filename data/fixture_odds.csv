@@ -1,70 +1,14 @@
 Div,League,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgOver25,AvgUnder25
-D1,Bundesliga,04/12/2026,19:30,Bayern Munich,Paderborn,1.15,8.94,12.66,1.17,4.77
-D1,Bundesliga,05/12/2026,14:30,Augsburg,FC Koln,2,3.9,3.21,1.42,2.74
-D1,Bundesliga,05/12/2026,14:30,Freiburg,Hoffenheim,1.82,3.93,3.78,1.5,2.51
-D1,Bundesliga,05/12/2026,14:30,Leverkusen,M'gladbach,1.29,6.13,7.95,1.29,3.45
-D1,Bundesliga,05/12/2026,14:30,RB Leipzig,Mainz,1.51,4.77,5.08,1.3,3.37
-D1,Bundesliga,05/12/2026,14:30,Union Berlin,Hamburg,2.42,3.37,2.79,1.79,1.96
-D1,Bundesliga,05/12/2026,17:30,Ein Frankfurt,Werder Bremen,2.04,3.87,3.12,1.41,2.8
-D1,Bundesliga,06/12/2026,14:30,Schalke 04,Dortmund,4.8,4.19,1.61,1.54,2.37
-D1,Bundesliga,06/12/2026,16:30,Elversberg,Stuttgart,3.5,4.2,1.84,1.35,3.09
-E0,Premier League,05/12/2026,12:30,Chelsea,Liverpool,3.26,3.79,2.03,1.48,2.56
-E0,Premier League,05/12/2026,15:00,Aston Villa,Crystal Palace,1.67,4.09,4.58,1.55,2.36
-E0,Premier League,05/12/2026,15:00,Bournemouth,Hull,1.38,4.92,7.28,1.59,2.25
-E0,Premier League,05/12/2026,15:00,Leeds,Ipswich,1.44,4.62,6.57,1.67,2.12
-E0,Premier League,05/12/2026,15:00,Man United,Coventry,1.52,4.53,5.48,1.45,2.63
-E0,Premier League,05/12/2026,17:30,Nott'm Forest,Brighton,2.86,3.38,2.39,1.82,1.92
-E0,Premier League,05/12/2026,20:00,Brentford,Man City,3.28,3.87,2,1.5,2.48
-E0,Premier League,06/12/2026,14:00,Everton,Fulham,2.31,3.31,3.02,1.89,1.85
-E0,Premier League,06/12/2026,14:00,Newcastle,Sunderland,1.76,3.74,4.35,1.78,1.96
-E0,Premier League,06/12/2026,16:30,Tottenham,Arsenal,3.83,3.46,1.94,1.84,1.89
-E1,Championship,04/12/2026,20:00,Sheffield United,West Ham,2.94,3.33,2.35,1.88,1.85
-E1,Championship,05/12/2026,12:30,Bolton,Blackburn,2.31,3.56,2.84,1.67,2.12
-E1,Championship,05/12/2026,12:30,Bristol City,Swansea,2.63,3.38,2.56,1.86,1.87
-E1,Championship,05/12/2026,12:30,Middlesbrough,Derby,1.23,6.2,10.27,1.42,2.73
-E1,Championship,05/12/2026,12:30,Watford,Millwall,2.89,3.43,2.32,1.79,1.96
-E1,Championship,05/12/2026,15:00,Cardiff,Lincoln,1.72,4.16,4.07,1.47,2.57
-E1,Championship,05/12/2026,15:00,Charlton,Birmingham,3.87,3.52,1.9,1.9,1.84
-E1,Championship,05/12/2026,15:00,Norwich,Wrexham,1.76,3.75,4.26,1.76,1.98
-E1,Championship,05/12/2026,15:00,Portsmouth,West Brom,3.13,3.26,2.26,2.08,1.7
-E1,Championship,05/12/2026,15:00,Stoke,QPR,2.5,3.04,2.93,2.1,1.68
-E1,Championship,05/12/2026,15:00,Wolves,Southampton,1.81,3.78,3.97,1.71,2.05
-E1,Championship,06/12/2026,12:00,Burnley,Preston,1.67,3.97,4.55,1.62,2.21
-E2,League One,05/12/2026,15:00,Peterboro,Oxford,2.75,3.61,2.3,1.54,2.36
-E3,League Two,05/12/2026,15:00,Tranmere,Salford,2.99,3.44,2.19,1.75,1.98
-E3,League Two,05/12/2026,15:00,Walsall,Crawley Town,1.55,4.22,4.99,1.53,2.37
-F1,Ligue 1,04/12/2026,19:45,Toulouse,Paris SG,6.41,5.06,1.4,1.39,2.88
-F1,Ligue 1,05/12/2026,16:15,Lille,Auxerre,1.45,4.33,6.65,1.79,1.95
-F1,Ligue 1,05/12/2026,19:45,Lens,Le Havre,1.31,5.43,8.13,1.44,2.67
-F1,Ligue 1,05/12/2026,19:45,Monaco,Angers,1.25,5.95,9.97,1.48,2.56
-F1,Ligue 1,05/12/2026,19:45,Paris FC,Le Mans,1.44,4.61,6.31,1.58,2.28
-F1,Ligue 1,05/12/2026,19:45,Strasbourg,Lorient,2.03,3.36,3.58,1.97,1.77
-F1,Ligue 1,06/12/2026,14:00,Troyes,Lyon,3.67,3.55,1.94,1.8,1.93
-F1,Ligue 1,06/12/2026,16:15,Rennes,Brest,2,3.61,3.41,1.63,2.2
-F1,Ligue 1,06/12/2026,19:45,Marseille,Nice,1.96,3.78,3.39,1.49,2.51
-I1,Serie A,04/12/2026,19:45,Bologna,Roma,4.55,3.7,1.75,1.81,1.94
-I1,Serie A,05/12/2026,14:00,Monza,Como,7.02,4.92,1.39,1.49,2.53
-I1,Serie A,05/12/2026,17:00,Frosinone,Inter,5.16,5.04,1.49,1.24,3.86
-I1,Serie A,05/12/2026,19:45,Napoli,Lecce,1.33,5.28,8.08,1.55,2.36
-I1,Serie A,06/12/2026,11:30,Genoa,Torino,2.23,3.11,3.41,2.22,1.62
-I1,Serie A,06/12/2026,14:00,Lazio,Atalanta,1.97,3.83,3.37,1.46,2.61
-I1,Serie A,06/12/2026,17:00,Juventus,Udinese,1.42,4.49,7.11,1.77,1.98
-I1,Serie A,06/12/2026,19:45,Milan,Parma,1.21,6.55,12.38,1.52,2.42
-I1,Serie A,07/12/2026,17:30,Venezia,Sassuolo,2.17,3.44,3.16,1.73,2.03
-I1,Serie A,07/12/2026,19:45,Fiorentina,Cagliari,1.65,3.96,4.85,1.68,2.1
-SC0,Scottish Premiership,05/12/2026,15:00,Aberdeen,Dundee United,2.21,3.66,2.84,1.53,2.39
-SC0,Scottish Premiership,05/12/2026,15:00,Celtic,St Johnstone,1.18,7.18,11.34,1.28,3.43
-SC0,Scottish Premiership,05/12/2026,15:00,Dundee,Falkirk,2.69,3.45,2.41,1.72,2.03
-SC0,Scottish Premiership,05/12/2026,15:00,Motherwell,Kilmarnock,1.82,3.86,3.73,1.52,2.42
-SC0,Scottish Premiership,05/12/2026,17:30,St Mirren,Hearts,4.26,4.12,1.68,1.49,2.5
-SC0,Scottish Premiership,07/12/2026,20:00,Hibernian,Rangers,4.56,4.04,1.63,1.57,2.3
-SP1,La Liga,04/12/2026,20:00,Alaves,Espanol,1.93,3.38,3.98,2.12,1.68
-SP1,La Liga,05/12/2026,13:00,Santander,La Coruna,2.3,3.71,2.77,1.49,2.5
-SP1,La Liga,05/12/2026,15:15,Vallecano,Levante,1.77,3.77,4.26,1.7,2.07
-SP1,La Liga,05/12/2026,17:30,Villarreal,Sociedad,1.77,4.18,3.83,1.38,2.91
-SP1,La Liga,05/12/2026,20:00,Barcelona,Celta,1.15,8.47,13.31,1.22,3.98
-SP1,La Liga,06/12/2026,13:00,Osasuna,Elche,2.01,3.41,3.63,2.06,1.71
-SP1,La Liga,06/12/2026,15:15,Ath Bilbao,Real Madrid,5.03,4.51,1.54,1.46,2.6
-SP1,La Liga,06/12/2026,17:30,Getafe,Valencia,2.44,2.9,3.16,2.65,1.44
-SP1,La Liga,06/12/2026,20:00,Ath Madrid,Betis,1.6,4.31,4.77,1.5,2.48
-SP1,La Liga,07/12/2026,20:00,Sevilla,Malaga,1.42,4.51,6.98,1.75,2.01
+E1,Championship,08/12/2026,19:45,Blackburn,Norwich,3.3,3.62,2.05,1.64,2.18
+E1,Championship,08/12/2026,19:45,Millwall,Sheffield United,2.46,3.33,2.79,1.9,1.84
+E1,Championship,08/12/2026,19:45,QPR,Wolves,3.19,3.43,2.16,1.78,1.97
+E1,Championship,08/12/2026,19:45,Swansea,Bolton,1.59,4.2,4.94,1.62,2.23
+E1,Championship,08/12/2026,19:45,West Brom,Cardiff,1.6,4.29,4.82,1.48,2.55
+E1,Championship,08/12/2026,19:45,Wrexham,Charlton,1.74,3.61,4.66,1.97,1.77
+E1,Championship,08/12/2026,20:00,Birmingham,Watford,1.43,4.57,6.61,1.63,2.19
+E1,Championship,08/12/2026,20:00,West Ham,Middlesbrough,2.23,3.49,2.99,1.67,2.13
+E1,Championship,09/12/2026,19:45,Derby,Bristol City,2.49,3.32,2.73,1.92,1.82
+E1,Championship,09/12/2026,19:45,Lincoln,Stoke,3.08,3.24,2.3,2.05,1.72
+E1,Championship,09/12/2026,19:45,Preston,Portsmouth,2.93,3.2,2.41,2.08,1.7
+E1,Championship,09/12/2026,20:00,Southampton,Burnley,1.64,4.24,4.52,1.49,2.5
+E2,League One,10/12/2026,20:00,Leicester,Sheffield Weds,1.68,4.09,4.23,1.49,2.49
