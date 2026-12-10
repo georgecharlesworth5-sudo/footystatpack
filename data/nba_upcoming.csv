@@ -1,6 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401937079,09/12/2026,00:00,2026-12-09 00:00,1,Atlanta Hawks,2,Boston Celtics,2
-401937080,09/12/2026,02:30,2026-12-09 02:30,29,Memphis Grizzlies,24,San Antonio Spurs,2
 401937107,11/12/2026,00:00,2026-12-11 00:00,30,Charlotte Hornets,18,New York Knicks,2
 401937108,11/12/2026,00:00,2026-12-11 00:00,19,Orlando Magic,4,Chicago Bulls,2
 401937109,11/12/2026,00:00,2026-12-11 00:00,27,Washington Wizards,11,Indiana Pacers,2
@@ -14,4 +12,17 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401937115,11/12/2026,03:00,2026-12-11 03:00,13,Los Angeles Lakers,26,Utah Jazz,2
 401937116,11/12/2026,03:00,2026-12-11 03:00,23,Sacramento Kings,16,Minnesota Timberwolves,2
 401937117,11/12/2026,03:30,2026-12-11 03:30,12,LA Clippers,10,Houston Rockets,2
-401909456,12/12/2026,01:00,2026-12-12 01:00,-1,TBD,-2,TBD,2
+401909456,12/12/2026,01:00,2026-12-12 01:00,2,Boston Celtics,24,San Antonio Spurs,2
+401910090,12/12/2026,22:00,2026-12-12 22:00,29,Memphis Grizzlies,15,Milwaukee Bucks,2
+401910091,13/12/2026,00:00,2026-12-13 00:00,27,Washington Wizards,30,Charlotte Hornets,2
+401910092,13/12/2026,00:30,2026-12-13 00:30,20,Philadelphia 76ers,19,Orlando Magic,2
+401910093,13/12/2026,01:00,2026-12-13 01:00,5,Cleveland Cavaliers,9,Golden State Warriors,2
+401910094,13/12/2026,01:30,2026-12-13 01:30,14,Miami Heat,18,New York Knicks,2
+401910095,13/12/2026,02:00,2026-12-13 02:00,21,Phoenix Suns,16,Minnesota Timberwolves,2
+401910096,13/12/2026,02:30,2026-12-13 02:30,26,Utah Jazz,7,Denver Nuggets,2
+401910097,13/12/2026,03:00,2026-12-13 03:00,22,Portland Trail Blazers,1,Atlanta Hawks,2
+401910098,13/12/2026,20:00,2026-12-13 20:00,17,Brooklyn Nets,2,Boston Celtics,2
+401910099,13/12/2026,20:30,2026-12-13 20:30,25,Oklahoma City Thunder,28,Toronto Raptors,2
+401910100,13/12/2026,22:00,2026-12-13 22:00,11,Indiana Pacers,8,Detroit Pistons,2
+401910101,13/12/2026,23:00,2026-12-13 23:00,4,Chicago Bulls,10,Houston Rockets,2
+401910102,14/12/2026,00:00,2026-12-14 00:00,24,San Antonio Spurs,12,LA Clippers,2

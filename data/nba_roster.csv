@@ -333,7 +333,6 @@ athlete_id,player,team_id,team
 5105839,Brice Sensabaugh,26,Utah Jazz
 4432174,Cam Thomas,26,Utah Jazz
 4278129,Deandre Ayton,27,Washington Wizards
-4432187,Reece Beekman,27,Washington Wizards
 4845374,Bub Carrington,27,Washington Wizards
 4432907,Justin Champagnie,27,Washington Wizards
 5104155,Bilal Coulibaly,27,Washington Wizards
@@ -347,6 +346,7 @@ athlete_id,player,team_id,team
 5105841,Felix Okpara,27,Washington Wizards
 5144126,Will Riley,27,Washington Wizards
 5160992,Alex Sarr,27,Washington Wizards
+5106708,John Ukomadu,27,Washington Wizards
 4997537,Tristan Vukcevic,27,Washington Wizards
 4606840,Jamir Watkins,27,Washington Wizards
 4277905,Trae Young,27,Washington Wizards
@@ -447,7 +447,6 @@ athlete_id,player,team_id,team
 3992,James Harden,5,Cleveland Cavaliers
 2995706,Mario Hezonja,5,Cleveland Cavaliers
 4066757,Sam Merrill,5,Cleveland Cavaliers
-5177362,Riley Minix,5,Cleveland Cavaliers
 3908809,Donovan Mitchell,5,Cleveland Cavaliers
 4432158,Evan Mobley,5,Cleveland Cavaliers
 4702134,Norchad Omier,5,Cleveland Cavaliers
