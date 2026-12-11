@@ -6272,3 +6272,35 @@ nba|Boston Celtics|San Antonio Spurs|12/12/2026|points|away|Over,2026-12-11,12/1
 nba|Boston Celtics|San Antonio Spurs|12/12/2026|points|p:Jayson Tatum|Over,2026-12-11,12/12/2026,NBA,NBA,Boston Celtics,San Antonio Spurs,nba,points,p:Jayson Tatum,Boston Celtics,Over,14.5,0.914,Jayson Tatum - Over 14.5 Points (if plays),pending,,,,0,
 nba|Boston Celtics|San Antonio Spurs|12/12/2026|points|p:Victor Wembanyama|Over,2026-12-11,12/12/2026,NBA,NBA,Boston Celtics,San Antonio Spurs,nba,points,p:Victor Wembanyama,San Antonio Spurs,Over,19.5,0.874,Victor Wembanyama - Over 19.5 Points (if plays),pending,,,,0,
 nba|Boston Celtics|San Antonio Spurs|12/12/2026|points|p:Stephon Castle|Over,2026-12-11,12/12/2026,NBA,NBA,Boston Celtics,San Antonio Spurs,nba,points,p:Stephon Castle,San Antonio Spurs,Over,9.5,0.852,Stephon Castle - Over 9.5 Points (if plays),pending,,,,0,
+football|Lorient|Lille|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Lorient,Lille,football,cards,away,Lille,Over,0.5,0.922,Lille - Over 0.5 Cards,pending,,,,1,v2
+football|Le Havre|Le Mans|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Le Havre,Le Mans,football,cards,away,Le Mans,Over,0.5,0.912,Le Mans - Over 0.5 Cards,pending,,,,1,v2
+football|Auxerre|Toulouse|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Auxerre,Toulouse,football,cards,away,Toulouse,Over,0.5,0.895,Toulouse - Over 0.5 Cards,pending,,,,1,v2
+football|Lyon|Marseille|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Lyon,Marseille,football,cards,away,Marseille,Over,0.5,0.892,Marseille - Over 0.5 Cards,pending,,,,1,v2
+football|Hamburg|Schalke 04|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,D1,Bundesliga,Hamburg,Schalke 04,football,cards,away,Schalke 04,Over,0.5,0.888,Schalke 04 - Over 0.5 Cards,pending,,,,1,v2
+football|Rennes|Monaco|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Rennes,Monaco,football,cards,away,Monaco,Over,0.5,0.887,Monaco - Over 0.5 Cards,pending,,,,1,v2
+football|Angers|Strasbourg|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Angers,Strasbourg,football,cards,away,Strasbourg,Over,0.5,0.879,Strasbourg - Over 0.5 Cards,pending,,,,1,v2
+football|Nice|Lens|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Nice,Lens,football,cards,away,Lens,Over,0.5,0.87,Lens - Over 0.5 Cards,pending,,,,1,v2
+football|Le Havre|Le Mans|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Le Havre,Le Mans,football,cards,home,Le Havre,Over,0.5,0.866,Le Havre - Over 0.5 Cards,pending,,,,1,v2
+football|Paris SG|Paris FC|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Paris SG,Paris FC,football,cards,away,Paris FC,Over,0.5,0.86,Paris FC - Over 0.5 Cards,pending,,,,1,v2
+football|Bolton|Wrexham|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,E1,Championship,Bolton,Wrexham,football,cards,away,Wrexham,Over,0.5,0.859,Wrexham - Over 0.5 Cards,pending,,,,1,v2
+football|Brest|Troyes|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Brest,Troyes,football,cards,home,Brest,Over,0.5,0.859,Brest - Over 0.5 Cards,pending,,,,1,v2
+football|Lyon|Marseille|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Lyon,Marseille,football,cards,home,Lyon,Over,0.5,0.851,Lyon - Over 0.5 Cards,pending,,,,1,v2
+football|Nice|Lens|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Nice,Lens,football,cards,home,Nice,Over,0.5,0.85,Nice - Over 0.5 Cards,pending,,,,1,v2
+football|Brest|Troyes|11/12/2026|cards|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Brest,Troyes,football,cards,away,Troyes,Over,0.5,0.839,Troyes - Over 0.5 Cards,pending,,,,1,v2
+football|Bolton|Wrexham|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,E1,Championship,Bolton,Wrexham,football,cards,home,Bolton,Over,0.5,0.836,Bolton - Over 0.5 Cards,pending,,,,1,v2
+football|Auxerre|Toulouse|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Auxerre,Toulouse,football,cards,home,Auxerre,Over,0.5,0.836,Auxerre - Over 0.5 Cards,pending,,,,1,v2
+football|Hamburg|Schalke 04|11/12/2026|goals|home|Over,2026-12-11,11/12/2026,D1,Bundesliga,Hamburg,Schalke 04,football,goals,home,Hamburg,Over,0.5,0.849,Hamburg - Over 0.5 Goals,pending,,,,1,v2
+football|Hamburg|Schalke 04|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,D1,Bundesliga,Hamburg,Schalke 04,football,cards,home,Hamburg,Over,0.5,0.832,Hamburg - Over 0.5 Cards,pending,,,,1,v2
+football|Lorient|Lille|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Lorient,Lille,football,cards,home,Lorient,Over,0.5,0.832,Lorient - Over 0.5 Cards,pending,,,,1,v2
+football|Angers|Strasbourg|11/12/2026|cards|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Angers,Strasbourg,football,cards,home,Angers,Over,0.5,0.828,Angers - Over 0.5 Cards,pending,,,,1,v2
+football|Auxerre|Toulouse|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Auxerre,Toulouse,football,corners,home,Auxerre,Over,2.5,0.853,Auxerre - Over 2.5 Corners,pending,,,,1,v2
+football|Brest|Troyes|11/12/2026|goals|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Brest,Troyes,football,goals,home,Brest,Over,0.5,0.83,Brest - Over 0.5 Goals,pending,,,,1,v2
+football|Paris SG|Paris FC|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Paris SG,Paris FC,football,corners,home,Paris SG,Over,3.5,0.796,Paris SG - Over 3.5 Corners,pending,,,,1,v2
+football|Rennes|Monaco|11/12/2026|goals|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Rennes,Monaco,football,goals,home,Rennes,Over,0.5,0.824,Rennes - Over 0.5 Goals,pending,,,,1,v2
+football|Nice|Lens|11/12/2026|corners|away|Over,2026-12-11,11/12/2026,F1,Ligue 1,Nice,Lens,football,corners,away,Lens,Over,2.5,0.836,Lens - Over 2.5 Corners,pending,,,,1,v2
+football|Hamburg|Schalke 04|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,D1,Bundesliga,Hamburg,Schalke 04,football,corners,home,Hamburg,Over,2.5,0.835,Hamburg - Over 2.5 Corners,pending,,,,1,v2
+football|Rennes|Monaco|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Rennes,Monaco,football,corners,home,Rennes,Over,2.5,0.833,Rennes - Over 2.5 Corners,pending,,,,1,v2
+football|Bolton|Wrexham|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,E1,Championship,Bolton,Wrexham,football,corners,home,Bolton,Over,3.5,0.765,Bolton - Over 3.5 Corners,pending,,,,1,v2
+football|Hamburg|Schalke 04|11/12/2026|goals|match|Over,2026-12-11,11/12/2026,D1,Bundesliga,Hamburg,Schalke 04,football,goals,match,,Over,1.5,0.842,Hamburg v Schalke 04 - Over 1.5 Goals,pending,,,,0,v2
+football|Le Havre|Le Mans|11/12/2026|corners|home|Over,2026-12-11,11/12/2026,F1,Ligue 1,Le Havre,Le Mans,football,corners,home,Le Havre,Over,2.5,0.83,Le Havre - Over 2.5 Corners,pending,,,,0,v2
+football|Nice|Lens|11/12/2026|goals|match|Over,2026-12-11,11/12/2026,F1,Ligue 1,Nice,Lens,football,goals,match,,Over,1.5,0.828,Nice v Lens - Over 1.5 Goals,pending,,,,0,v2
