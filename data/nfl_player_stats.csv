@@ -18642,7 +18642,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,1,2026_01_NYJ_TEN,TEN,Jacob Martin,0.0,0.0,0.0
 2026,1,2026_01_SF_LA,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,1,2026_01_DAL_NYG,NYG,Elijah Campbell,0.0,0.0,0.0
-2026,1,2026_01_MIA_LV,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,1,2026_01_MIA_LV,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,1,2026_01_BUF_HOU,HOU,Tremon Smith,0.0,0.0,0.0
 2026,1,2026_01_MIA_LV,MIA,Zach Sieler,0.0,0.0,0.0
 2026,1,2026_01_WAS_PHI,WAS,Frankie Luvu,0.0,0.0,0.0
@@ -18742,7 +18742,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,1,2026_01_MIA_LV,LV,Matt Gay,0.0,0.0,0.0
 2026,1,2026_01_GB_MIN,MIN,Andrew Van Ginkel,0.0,0.0,0.0
 2026,1,2026_01_GB_MIN,MIN,Blake Cashman,0.0,0.0,0.0
-2026,1,2026_01_CHI_CAR,CAR,Mike Jackson,0.0,0.0,0.0
+2026,1,2026_01_CHI_CAR,CAR,Michael Jackson,0.0,0.0,0.0
 2026,1,2026_01_WAS_PHI,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,1,2026_01_ATL_PIT,ATL,Jake Bailey,0.0,0.0,0.0
 2026,1,2026_01_ATL_PIT,PIT,Cole Holcomb,0.0,0.0,0.0
@@ -19766,7 +19766,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,2,2026_02_MIA_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,2,2026_02_NYG_LA,LA,Poona Ford,0.0,0.0,0.0
 2026,2,2026_02_NYG_LA,NYG,Elijah Campbell,0.0,0.0,0.0
-2026,2,2026_02_LV_LAC,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,2,2026_02_LV_LAC,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,2,2026_02_CIN_HOU,HOU,Tremon Smith,0.0,0.0,0.0
 2026,2,2026_02_MIA_SF,MIA,Zach Sieler,0.0,0.0,0.0
 2026,2,2026_02_MIN_CHI,CHI,Kentavius Street,0.0,0.0,0.0
@@ -19859,7 +19859,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,2,2026_02_LV_LAC,LV,Matt Gay,0.0,0.0,0.0
 2026,2,2026_02_MIN_CHI,MIN,Andrew Van Ginkel,0.0,0.0,0.0
 2026,2,2026_02_MIN_CHI,MIN,Blake Cashman,0.0,0.0,0.0
-2026,2,2026_02_CAR_ATL,CAR,Mike Jackson,0.0,0.0,0.0
+2026,2,2026_02_CAR_ATL,CAR,Michael Jackson,0.0,0.0,0.0
 2026,2,2026_02_WAS_DAL,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,2,2026_02_CAR_ATL,ATL,Jake Bailey,0.0,0.0,0.0
 2026,2,2026_02_PIT_NE,PIT,Cole Holcomb,0.0,0.0,0.0
@@ -20877,7 +20877,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,3,2026_03_LA_DEN,LA,Poona Ford,0.0,0.0,0.0
 2026,3,2026_03_TEN_NYG,NYG,Elijah Campbell,0.0,0.0,0.0
 2026,3,2026_03_LAC_BUF,LAC,Marquez Valdes-Scantling,0.0,0.0,0.0
-2026,3,2026_03_LV_NO,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,3,2026_03_LV_NO,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,3,2026_03_HOU_IND,HOU,Tremon Smith,0.0,0.0,0.0
 2026,3,2026_03_KC_MIA,MIA,Zach Sieler,0.0,0.0,0.0
 2026,3,2026_03_SEA_WAS,WAS,Daron Payne,0.0,0.0,0.0
@@ -20968,7 +20968,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,3,2026_03_LV_NO,LV,Matt Gay,0.0,0.0,0.0
 2026,3,2026_03_MIN_TB,MIN,Andrew Van Ginkel,0.0,0.0,0.0
 2026,3,2026_03_MIN_TB,MIN,Blake Cashman,0.0,0.0,0.0
-2026,3,2026_03_CAR_CLE,CAR,Mike Jackson,0.0,0.0,0.0
+2026,3,2026_03_CAR_CLE,CAR,Michael Jackson,0.0,0.0,0.0
 2026,3,2026_03_SEA_WAS,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,3,2026_03_ATL_GB,ATL,Jake Bailey,0.0,0.0,0.0
 2026,3,2026_03_CIN_PIT,PIT,Cole Holcomb,0.0,0.0,0.0
@@ -21988,7 +21988,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,4,2026_04_DEN_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,4,2026_04_LA_PHI,LA,Poona Ford,0.0,0.0,0.0
 2026,4,2026_04_LAC_SEA,LAC,Marquez Valdes-Scantling,0.0,0.0,0.0
-2026,4,2026_04_KC_LV,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,4,2026_04_KC_LV,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,4,2026_04_DAL_HOU,HOU,Tremon Smith,0.0,0.0,0.0
 2026,4,2026_04_MIA_MIN,MIA,Zach Sieler,0.0,0.0,0.0
 2026,4,2026_04_IND_WAS,WAS,Frankie Luvu,0.0,0.0,0.0
@@ -23081,7 +23081,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,5,2026_05_SF_SEA,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,5,2026_05_BUF_LA,LA,Poona Ford,0.0,0.0,0.0
 2026,5,2026_05_DEN_LAC,LAC,Marquez Valdes-Scantling,0.0,0.0,22.0
-2026,5,2026_05_LV_NE,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,5,2026_05_LV_NE,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,5,2026_05_HOU_TEN,HOU,Tremon Smith,0.0,0.0,0.0
 2026,5,2026_05_CIN_MIA,MIA,Zach Sieler,0.0,0.0,0.0
 2026,5,2026_05_NYG_WAS,WAS,Frankie Luvu,0.0,0.0,0.0
@@ -24140,7 +24140,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,6,2026_06_WAS_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,6,2026_06_ARI_LA,LA,Poona Ford,0.0,0.0,0.0
 2026,6,2026_06_NO_NYG,NYG,Elijah Campbell,0.0,0.0,0.0
-2026,6,2026_06_BUF_LV,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,6,2026_06_BUF_LV,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,6,2026_06_HOU_JAX,HOU,Tremon Smith,0.0,0.0,0.0
 2026,6,2026_06_WAS_SF,WAS,Frankie Luvu,0.0,0.0,0.0
 2026,6,2026_06_CHI_ATL,CHI,Kentavius Street,0.0,0.0,0.0
@@ -26064,7 +26064,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,8,2026_08_LAC_LA,LAC,J.K. Scott,0.0,0.0,0.0
 2026,8,2026_08_TEN_CIN,TEN,Jacob Martin,0.0,0.0,0.0
 2026,8,2026_08_MIN_DET,DET,Tyler Conklin,0.0,0.0,7.0
-2026,8,2026_08_LV_NYJ,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,8,2026_08_LV_NYJ,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,8,2026_08_CLE_PIT,PIT,DeShon Elliott,0.0,0.0,0.0
 2026,8,2026_08_NE_MIA,MIA,Zach Sieler,0.0,0.0,0.0
 2026,8,2026_08_PHI_WAS,WAS,Frankie Luvu,0.0,0.0,0.0
@@ -27053,7 +27053,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,9,2026_09_LV_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,9,2026_09_NYG_PHI,NYG,Elijah Campbell,0.0,0.0,0.0
 2026,9,2026_09_DET_MIA,DET,Tyler Conklin,0.0,0.0,0.0
-2026,9,2026_09_LV_SF,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,9,2026_09_LV_SF,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,9,2026_09_HOU_LAC,HOU,Tremon Smith,0.0,0.0,0.0
 2026,9,2026_09_DET_MIA,MIA,Zach Sieler,0.0,0.0,0.0
 2026,9,2026_09_LA_WAS,WAS,Frankie Luvu,0.0,0.0,0.0
@@ -28079,7 +28079,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,10,2026_10_JAX_TEN,TEN,Jacob Martin,0.0,0.0,0.0
 2026,10,2026_10_SF_DAL,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,10,2026_10_WAS_NYG,NYG,Elijah Campbell,0.0,0.0,0.0
-2026,10,2026_10_SEA_LV,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,10,2026_10_SEA_LV,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,10,2026_10_HOU_CLE,HOU,Tremon Smith,0.0,0.0,0.0
 2026,10,2026_10_WAS_NYG,WAS,Frankie Luvu,0.0,0.0,0.0
 2026,10,2026_10_SEA_LV,SEA,Uchenna Nwosu,0.0,0.0,0.0
@@ -29055,7 +29055,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,11,2026_11_MIN_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,11,2026_11_JAX_NYG,NYG,Elijah Campbell,0.0,0.0,0.0
 2026,11,2026_11_TB_DET,DET,Tyler Conklin,0.0,0.0,18.0
-2026,11,2026_11_LV_DEN,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,11,2026_11_LV_DEN,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,11,2026_11_IND_HOU,HOU,Tremon Smith,0.0,0.0,0.0
 2026,11,2026_11_CIN_WAS,WAS,Frankie Luvu,0.0,0.0,0.0
 2026,11,2026_11_LV_DEN,DEN,Courtland Sutton,0.0,0.0,0.0
@@ -29121,7 +29121,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,11,2026_11_LV_DEN,LV,Matt Gay,0.0,0.0,0.0
 2026,11,2026_11_MIN_SF,MIN,Andrew Van Ginkel,0.0,0.0,0.0
 2026,11,2026_11_MIN_SF,MIN,Blake Cashman,0.0,0.0,0.0
-2026,11,2026_11_BAL_CAR,CAR,Mike Jackson,0.0,0.0,0.0
+2026,11,2026_11_BAL_CAR,CAR,Michael Jackson,0.0,0.0,0.0
 2026,11,2026_11_CIN_WAS,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,11,2026_11_PIT_PHI,PIT,Cole Holcomb,0.0,0.0,0.0
 2026,11,2026_11_NO_CHI,NO,Kaden Elliss,0.0,0.0,0.0
@@ -29969,7 +29969,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,12,2026_12_TEN_JAX,TEN,Jacob Martin,0.0,0.0,0.0
 2026,12,2026_12_SEA_SF,SF,Eddy Pineiro,0.0,0.0,0.0
 2026,12,2026_12_CHI_DET,DET,Tyler Conklin,0.0,0.0,9.0
-2026,12,2026_12_LV_CLE,LV,Foley Fatukasi,0.0,0.0,0.0
+2026,12,2026_12_LV_CLE,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,12,2026_12_BAL_HOU,HOU,Tremon Smith,0.0,0.0,0.0
 2026,12,2026_12_WAS_ARI,WAS,Frankie Luvu,0.0,0.0,0.0
 2026,12,2026_12_DEN_PIT,DEN,Courtland Sutton,0.0,0.0,4.0
@@ -30052,7 +30052,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,12,2026_12_KC_BUF,KC,Drue Tranquill,0.0,0.0,0.0
 2026,12,2026_12_LV_CLE,LV,Matt Gay,0.0,0.0,0.0
 2026,12,2026_12_ATL_MIN,MIN,Andrew Van Ginkel,0.0,0.0,0.0
-2026,12,2026_12_CAR_TB,CAR,Mike Jackson,0.0,0.0,0.0
+2026,12,2026_12_CAR_TB,CAR,Michael Jackson,0.0,0.0,0.0
 2026,12,2026_12_WAS_ARI,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,12,2026_12_ATL_MIN,ATL,Jake Bailey,0.0,0.0,0.0
 2026,12,2026_12_NO_CIN,NO,Kaden Elliss,0.0,0.0,0.0
@@ -31127,7 +31127,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,13,2026_13_WAS_TEN,TEN,Tony Pollard,0.0,105.0,2.0
 2026,13,2026_13_KC_LA,KC,Drue Tranquill,0.0,0.0,0.0
 2026,13,2026_13_MIA_DEN,DEN,Jarrett Stidham,14.0,-2.0,0.0
-2026,13,2026_13_CAR_MIN,CAR,Mike Jackson,0.0,0.0,0.0
+2026,13,2026_13_CAR_MIN,CAR,Michael Jackson,0.0,0.0,0.0
 2026,13,2026_13_WAS_TEN,WAS,Charles Omenihu,0.0,0.0,0.0
 2026,13,2026_13_DET_ATL,ATL,Jake Bailey,0.0,0.0,0.0
 2026,13,2026_13_GB_NO,NO,Kaden Elliss,0.0,0.0,0.0
@@ -31894,3 +31894,71 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,13,2026_13_PHI_ARI,ARI,Riley Wilson III,0.0,0.0,0.0
 2026,13,2026_13_BUF_NE,NE,Gabe Jacas,0.0,0.0,0.0
 2026,13,2026_13_CAR_MIN,MIN,Brett Thorson,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Kirk Cousins,266.0,-1.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Harrison Smith,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,DaQuan Jones,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Kyle Van Noy,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Hunter Henry,0.0,0.0,43.0
+2026,14,2026_14_MIN_NE,NE,Kevin Byard,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Aaron Jones,0.0,34.0,33.0
+2026,14,2026_14_MIN_NE,MIN,Eric Wilson,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Mack Hollins,0.0,0.0,14.0
+2026,14,2026_14_MIN_NE,NE,Robert Spillane,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Carlton Davis III,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Mitch Wishnowsky,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,T.J. Hockenson,0.0,0.0,48.0
+2026,14,2026_14_MIN_NE,MIN,Byron Murphy,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Blake Cashman,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Dre'Mont Jones,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,James Pierre,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Cody White,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Reggie Gilliam,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Justin Jefferson,0.0,0.0,83.0
+2026,14,2026_14_MIN_NE,MIN,Blake Brandel,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Josh Metellus,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,DeeJay Dallas,0.0,0.0,12.0
+2026,14,2026_14_MIN_NE,MIN,Will Fries,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Christian Elliss,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Rhamondre Stevenson,0.0,34.0,1.0
+2026,14,2026_14_MIN_NE,NE,Milton Williams,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Brenden Schooler,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Marcus Jones,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Theo Jackson,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Mike Brown,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jordan Mason,0.0,38.0,2.0
+2026,14,2026_14_MIN_NE,NE,Romeo Doubs,0.0,0.0,54.0
+2026,14,2026_14_MIN_NE,NE,Tommy DeVito,163.0,3.0,0.0
+2026,14,2026_14_MIN_NE,NE,Cameron Latu,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jay Ward,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,DeMario Douglas,0.0,0.0,51.0
+2026,14,2026_14_MIN_NE,NE,Cory Durden,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jalen Redmond,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Ivan Pace Jr.,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jordan Addison,0.0,0.0,60.0
+2026,14,2026_14_MIN_NE,NE,Christian Gonzalez,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Leonard Taylor III,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Will Reichard,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Levi Drake Rodriguez,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Charles Woods,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Dallas Turner,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Tai Felton,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Joshua Farmer,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Tyrion Ingram-Dawkins,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Andy Borregales,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Jaylen Reed,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Zemaiah Vaughn,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Ben Yurosek,0.0,0.0,28.0
+2026,14,2026_14_MIN_NE,NE,Corey Kiner,0.0,11.0,0.0
+2026,14,2026_14_MIN_NE,NE,Efton Chism III,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Lan Larison,0.0,6.0,0.0
+2026,14,2026_14_MIN_NE,NE,Elijah Ponder,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Elijah Williams,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Craig Woodson,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Domonique Orange,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Charles Demmings,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Namdi Obiazor,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jacob Thomas,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Erick Hunter,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Jake Golday,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,NE,Gabe Jacas,0.0,0.0,0.0
+2026,14,2026_14_MIN_NE,MIN,Brett Thorson,0.0,0.0,0.0
