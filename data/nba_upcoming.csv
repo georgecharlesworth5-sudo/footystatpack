@@ -1,5 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401909456,12/12/2026,01:00,2026-12-12 01:00,2,Boston Celtics,24,San Antonio Spurs,2
 401910090,12/12/2026,22:00,2026-12-12 22:00,29,Memphis Grizzlies,15,Milwaukee Bucks,2
 401910091,13/12/2026,00:00,2026-12-13 00:00,27,Washington Wizards,30,Charlotte Hornets,2
 401910092,13/12/2026,00:30,2026-12-13 00:30,20,Philadelphia 76ers,19,Orlando Magic,2
@@ -26,3 +25,16 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910113,15/12/2026,02:00,2026-12-15 02:00,26,Utah Jazz,16,Minnesota Timberwolves,2
 401910114,15/12/2026,03:00,2026-12-15 03:00,13,Los Angeles Lakers,3,New Orleans Pelicans,2
 401910115,16/12/2026,01:00,2026-12-16 01:00,5,Cleveland Cavaliers,24,San Antonio Spurs,2
+401910116,16/12/2026,04:00,2026-12-16 04:00,22,Portland Trail Blazers,7,Denver Nuggets,2
+401910117,17/12/2026,00:00,2026-12-17 00:00,2,Boston Celtics,27,Washington Wizards,2
+401910118,17/12/2026,00:00,2026-12-17 00:00,30,Charlotte Hornets,12,LA Clippers,2
+401910119,17/12/2026,00:00,2026-12-17 00:00,8,Detroit Pistons,21,Phoenix Suns,2
+401910120,17/12/2026,00:00,2026-12-17 00:00,11,Indiana Pacers,9,Golden State Warriors,2
+401910121,17/12/2026,00:00,2026-12-17 00:00,19,Orlando Magic,5,Cleveland Cavaliers,2
+401910122,17/12/2026,00:30,2026-12-17 00:30,17,Brooklyn Nets,6,Dallas Mavericks,2
+401910123,17/12/2026,00:30,2026-12-17 00:30,28,Toronto Raptors,24,San Antonio Spurs,2
+401910124,17/12/2026,01:00,2026-12-17 01:00,4,Chicago Bulls,26,Utah Jazz,2
+401910125,17/12/2026,01:00,2026-12-17 01:00,29,Memphis Grizzlies,14,Miami Heat,2
+401910126,17/12/2026,01:00,2026-12-17 01:00,3,New Orleans Pelicans,18,New York Knicks,2
+401910127,17/12/2026,01:00,2026-12-17 01:00,25,Oklahoma City Thunder,23,Sacramento Kings,2
+401910128,17/12/2026,01:30,2026-12-17 01:30,10,Houston Rockets,15,Milwaukee Bucks,2

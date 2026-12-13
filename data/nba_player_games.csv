@@ -29192,7 +29192,7 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401909850,2026-10-23,2027,2,5112087,Jaylen Wells,29,Memphis Grizzlies,25.0,17,4,3,4
 401909850,2026-10-23,2027,2,5175737,Yaxel Lendeborg,9,Golden State Warriors,37.0,18,13,6,1
 401909851,2026-10-23,2027,2,3448,Brook Lopez,12,LA Clippers,20.0,22,4,0,2
-401909851,2026-10-23,2027,2,2991139,Kris Dunn,12,LA Clippers,34.0,7,5,5,1
+401909851,2026-10-23,2027,2,2991139,Kris Dunn,12,LA Clippers,34.0,7,4,5,1
 401909851,2026-10-23,2027,2,3155535,Kevon Looney,13,Los Angeles Lakers,5.0,0,1,0,0
 401909851,2026-10-23,2027,2,3907498,Matisse Thybulle,13,Los Angeles Lakers,24.0,13,1,2,3
 401909851,2026-10-23,2027,2,3936099,Derrick Jones Jr.,12,LA Clippers,35.0,16,4,1,3
@@ -34882,7 +34882,7 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401910048,2026-11-28,2027,2,3133603,Kelly Oubre Jr.,11,Indiana Pacers,37.0,19,4,0,2
 401910048,2026-11-28,2027,2,3149673,Pascal Siakam,11,Indiana Pacers,30.0,14,5,4,1
 401910048,2026-11-28,2027,2,4017837,Ivica Zubac,11,Indiana Pacers,34.0,14,16,4,0
-401910048,2026-11-28,2027,2,4278067,Nic Claxton,4,Chicago Bulls,18.0,7,2,1,0
+401910048,2026-11-28,2027,2,4278067,Nic Claxton,4,Chicago Bulls,18.0,7,1,1,0
 401910048,2026-11-28,2027,2,4278355,Obi Toppin,11,Indiana Pacers,22.0,15,2,0,3
 401910048,2026-11-28,2027,2,4395626,Tre Jones,4,Chicago Bulls,36.0,19,2,8,0
 401910048,2026-11-28,2027,2,4395712,Andrew Nembhard,11,Indiana Pacers,38.0,9,1,9,0
@@ -36172,7 +36172,7 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401937109,2026-12-10,2027,2,4065731,Jay Huff,11,Indiana Pacers,16.0,13,5,1,3
 401937109,2026-12-10,2027,2,4277905,Trae Young,27,Washington Wizards,33.0,26,5,12,5
 401937109,2026-12-10,2027,2,4278355,Obi Toppin,11,Indiana Pacers,20.0,9,5,0,1
-401937109,2026-12-10,2027,2,4395712,Andrew Nembhard,11,Indiana Pacers,28.0,4,3,4,0
+401937109,2026-12-10,2027,2,4395712,Andrew Nembhard,11,Indiana Pacers,28.0,4,4,4,0
 401937109,2026-12-10,2027,2,4396909,Aaron Nesmith,11,Indiana Pacers,33.0,10,6,4,2
 401937109,2026-12-10,2027,2,4396993,Tyrese Haliburton,11,Indiana Pacers,26.0,14,2,8,2
 401937109,2026-12-10,2027,2,4398207,Jalen Slawson,11,Indiana Pacers,9.0,3,0,2,1
@@ -36407,3 +36407,22 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401938765,2026-12-10,2027,2,5081727,Sidy Cissoko,22,Portland Trail Blazers,27.0,14,2,3,4
 401938765,2026-12-10,2027,2,5105565,Donovan Clingan,22,Portland Trail Blazers,27.0,6,10,3,0
 401938765,2026-12-10,2027,2,5211175,Zaccharie Risacher,6,Dallas Mavericks,15.0,3,1,1,1
+401909456,2026-12-11,2027,2,4251,Paul George,2,Boston Celtics,37.0,22,6,5,4
+401909456,2026-12-11,2027,2,6578,Harrison Barnes,24,San Antonio Spurs,14.0,0,2,0,0
+401909456,2026-12-11,2027,2,3078576,Derrick White,2,Boston Celtics,36.0,19,4,2,4
+401909456,2026-12-11,2027,2,3134916,Jordan McLaughlin,24,San Antonio Spurs,6.0,0,1,0,0
+401909456,2026-12-11,2027,2,4065648,Jayson Tatum,2,Boston Celtics,41.0,14,18,7,0
+401909456,2026-12-11,2027,2,4065804,Sam Hauser,2,Boston Celtics,13.0,2,3,0,0
+401909456,2026-12-11,2027,2,4066259,De'Aaron Fox,24,San Antonio Spurs,20.0,3,5,5,1
+401909456,2026-12-11,2027,2,4066354,Payton Pritchard,2,Boston Celtics,27.0,7,1,2,1
+401909456,2026-12-11,2027,2,4351852,Mitchell Robinson,2,Boston Celtics,26.0,6,6,0,0
+401909456,2026-12-11,2027,2,4395630,Devin Vassell,24,San Antonio Spurs,32.0,13,6,3,3
+401909456,2026-12-11,2027,2,4397424,Neemias Queta,2,Boston Celtics,22.0,7,5,3,1
+401909456,2026-12-11,2027,2,4592479,Julian Champagnie,24,San Antonio Spurs,30.0,5,5,3,1
+401909456,2026-12-11,2027,2,4593841,Baylor Scheierman,2,Boston Celtics,28.0,14,10,2,4
+401909456,2026-12-11,2027,2,4683689,Jordan Walsh,2,Boston Celtics,9.0,3,0,1,1
+401909456,2026-12-11,2027,2,4845367,Stephon Castle,24,San Antonio Spurs,36.0,15,5,5,3
+401909456,2026-12-11,2027,2,5037871,Dylan Harper,24,San Antonio Spurs,32.0,11,4,7,0
+401909456,2026-12-11,2027,2,5061568,Carter Bryant,24,San Antonio Spurs,22.0,7,3,0,1
+401909456,2026-12-11,2027,2,5104157,Victor Wembanyama,24,San Antonio Spurs,39.0,30,14,1,2
+401909456,2026-12-11,2027,2,5105809,Tarris Reed Jr.,24,San Antonio Spurs,9.0,0,2,0,0
