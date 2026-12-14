@@ -1,12 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401910090,12/12/2026,22:00,2026-12-12 22:00,29,Memphis Grizzlies,15,Milwaukee Bucks,2
-401910091,13/12/2026,00:00,2026-12-13 00:00,27,Washington Wizards,30,Charlotte Hornets,2
-401910092,13/12/2026,00:30,2026-12-13 00:30,20,Philadelphia 76ers,19,Orlando Magic,2
-401910093,13/12/2026,01:00,2026-12-13 01:00,5,Cleveland Cavaliers,9,Golden State Warriors,2
-401910094,13/12/2026,01:30,2026-12-13 01:30,14,Miami Heat,18,New York Knicks,2
-401910095,13/12/2026,02:00,2026-12-13 02:00,21,Phoenix Suns,16,Minnesota Timberwolves,2
-401910096,13/12/2026,02:30,2026-12-13 02:30,26,Utah Jazz,7,Denver Nuggets,2
-401910097,13/12/2026,03:00,2026-12-13 03:00,22,Portland Trail Blazers,1,Atlanta Hawks,2
 401910098,13/12/2026,20:00,2026-12-13 20:00,17,Brooklyn Nets,2,Boston Celtics,2
 401910099,13/12/2026,20:30,2026-12-13 20:30,25,Oklahoma City Thunder,28,Toronto Raptors,2
 401910100,13/12/2026,22:00,2026-12-13 22:00,11,Indiana Pacers,8,Detroit Pistons,2
@@ -38,3 +30,6 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910126,17/12/2026,01:00,2026-12-17 01:00,3,New Orleans Pelicans,18,New York Knicks,2
 401910127,17/12/2026,01:00,2026-12-17 01:00,25,Oklahoma City Thunder,23,Sacramento Kings,2
 401910128,17/12/2026,01:30,2026-12-17 01:30,10,Houston Rockets,15,Milwaukee Bucks,2
+401910129,17/12/2026,02:30,2026-12-17 02:30,16,Minnesota Timberwolves,13,Los Angeles Lakers,2
+401910130,18/12/2026,00:00,2026-12-18 00:00,11,Indiana Pacers,22,Portland Trail Blazers,2
+401910131,18/12/2026,00:00,2026-12-18 00:00,20,Philadelphia 76ers,6,Dallas Mavericks,2
