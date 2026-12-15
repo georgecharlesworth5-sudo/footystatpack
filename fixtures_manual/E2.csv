@@ -34,7 +34,7 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 35	3	29/08/2026 14:00	Edgeley Park	Stockport County	Wycombe Wanderers	5 - 1
 27	3	30/08/2026 13:00	The Cherry Red Records Stadium	AFC Wimbledon	Wigan Athletic	1 - 0
 30	3	30/08/2026 14:00	One Call Stadium	Mansfield Town	Luton Town	5 - 2
-60	3	04/11/2026 19:45	The Kassam Stadium	Oxford United	Reading	
+60	3	04/11/2026 19:45	The Kassam Stadium	Oxford United	Reading	2 - 0
 37	4	01/09/2026 18:45	Mbanq Valley Parade	Bradford City	Cambridge United	1 - 2
 38	4	01/09/2026 18:45	Copperjax Community Stadium	Bromley	Leyton Orient	0 - 5
 40	4	01/09/2026 18:45	Club Doncaster Sports Village	Doncaster Rovers	Notts County	1 - 1
@@ -83,150 +83,150 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 82	7	19/09/2026 14:00	Select Car Leasing Stadium	Reading	Notts County	2 - 0
 83	7	19/09/2026 14:00	Hillsborough	Sheffield Wednesday	Stockport County	0 - 0
 84	7	19/09/2026 14:00	The Brick Community Stadium	Wigan Athletic	Wycombe Wanderers	0 - 1
-85	8	26/09/2026 14:00	Mbanq Valley Parade	Bradford City	Barnsley	
-86	8	26/09/2026 14:00	Cledara Abbey Stadium	Cambridge United	AFC Wimbledon	
-90	8	26/09/2026 14:00	One Call Stadium	Mansfield Town	Leyton Orient	
-91	8	26/09/2026 14:00	Stadium MK	MK Dons	Bromley	
-92	8	26/09/2026 14:00	Meadow Lane	Notts County	Blackpool	
-93	8	26/09/2026 14:00	Home Park	Plymouth Argyle	Burton Albion	
-94	8	26/09/2026 14:00	SPORTA Arena	Stevenage	Sheffield Wednesday	
-95	8	26/09/2026 14:00	Edgeley Park	Stockport County	Peterborough United	
-96	8	26/09/2026 14:00	Adams Park	Wycombe Wanderers	Reading	
-89	8	27/10/2026 19:45	King Power Stadium	Leicester City	Wigan Athletic	
-88	8	03/11/2026 19:45	Accu Stadium	Huddersfield Town	Luton Town	
+86	8	26/09/2026 14:00	Cledara Abbey Stadium	Cambridge United	AFC Wimbledon	1 - 1
+93	8	26/09/2026 14:00	Home Park	Plymouth Argyle	Burton Albion	0 - 1
+95	8	26/09/2026 14:00	Edgeley Park	Stockport County	Peterborough United	1 - 0
+96	8	26/09/2026 14:00	Adams Park	Wycombe Wanderers	Reading	2 - 2
+89	8	27/10/2026 19:45	King Power Stadium	Leicester City	Wigan Athletic	3 - 0
+91	8	27/10/2026 19:45	Stadium MK	MK Dons	Bromley	4 - 1
+88	8	03/11/2026 19:45	Accu Stadium	Huddersfield Town	Luton Town	1 - 1
+85	8	24/11/2026 19:45	Mbanq Valley Parade	Bradford City	Barnsley	3 - 0
+94	8	24/11/2026 19:45	SPORTA Arena	Stevenage	Sheffield Wednesday	0 - 0
 87	8	15/12/2026 19:45	Club Doncaster Sports Village	Doncaster Rovers	Oxford United	
-97	9	03/10/2026 14:00	The Cherry Red Records Stadium	AFC Wimbledon	Stevenage	
-98	9	03/10/2026 14:00	Oakwell	Barnsley	MK Dons	
-99	9	03/10/2026 14:00	Bloomfield Road	Blackpool	Leicester City	
-100	9	03/10/2026 14:00	Copperjax Community Stadium	Bromley	Wycombe Wanderers	
-101	9	03/10/2026 14:00	Pirelli Stadium	Burton Albion	Huddersfield Town	
-102	9	03/10/2026 14:00	BetWright Stadium	Leyton Orient	Plymouth Argyle	
-103	9	03/10/2026 14:00	Kenilworth Road	Luton Town	Doncaster Rovers	
-105	9	03/10/2026 14:00	Weston Homes Stadium	Peterborough United	Notts County	
-106	9	03/10/2026 14:00	Select Car Leasing Stadium	Reading	Bradford City	
-107	9	03/10/2026 14:00	Hillsborough	Sheffield Wednesday	Cambridge United	
-108	9	03/10/2026 14:00	The Brick Community Stadium	Wigan Athletic	Mansfield Town	
-104	9	27/10/2026 19:45	The Kassam Stadium	Oxford United	Stockport County	
-116	10	10/10/2026 11:30	Meadow Lane	Notts County	Oxford United	
-117	10	10/10/2026 11:30	Home Park	Plymouth Argyle	AFC Wimbledon	
-109	10	10/10/2026 14:00	Mbanq Valley Parade	Bradford City	Leyton Orient	
-110	10	10/10/2026 14:00	Cledara Abbey Stadium	Cambridge United	Blackpool	
-111	10	10/10/2026 14:00	Club Doncaster Sports Village	Doncaster Rovers	Burton Albion	
-112	10	10/10/2026 14:00	Accu Stadium	Huddersfield Town	Sheffield Wednesday	
-113	10	10/10/2026 14:00	King Power Stadium	Leicester City	Peterborough United	
-114	10	10/10/2026 14:00	One Call Stadium	Mansfield Town	Bromley	
-115	10	10/10/2026 14:00	Stadium MK	MK Dons	Reading	
-118	10	10/10/2026 14:00	SPORTA Arena	Stevenage	Wigan Athletic	
-119	10	10/10/2026 14:00	Edgeley Park	Stockport County	Barnsley	
-120	10	10/10/2026 14:00	Adams Park	Wycombe Wanderers	Luton Town	
-125	11	15/10/2026 19:00	One Call Stadium	Mansfield Town	Oxford United	
-126	11	17/10/2026 11:30	Stadium MK	MK Dons	Luton Town	
-127	11	17/10/2026 11:30	Weston Homes Stadium	Peterborough United	Burton Albion	
-121	11	17/10/2026 14:00	Oakwell	Barnsley	Cambridge United	
-122	11	17/10/2026 14:00	Mbanq Valley Parade	Bradford City	Stevenage	
-123	11	17/10/2026 14:00	King Power Stadium	Leicester City	Doncaster Rovers	
-124	11	17/10/2026 14:00	BetWright Stadium	Leyton Orient	Blackpool	
-128	11	17/10/2026 14:00	Home Park	Plymouth Argyle	Huddersfield Town	
-129	11	17/10/2026 14:00	Hillsborough	Sheffield Wednesday	AFC Wimbledon	
-130	11	17/10/2026 14:00	Edgeley Park	Stockport County	Bromley	
-131	11	17/10/2026 14:00	The Brick Community Stadium	Wigan Athletic	Reading	
-132	11	17/10/2026 14:00	Adams Park	Wycombe Wanderers	Notts County	
-133	12	20/10/2026 18:45	The Cherry Red Records Stadium	AFC Wimbledon	Mansfield Town	
-134	12	20/10/2026 18:45	Bloomfield Road	Blackpool	MK Dons	
-135	12	20/10/2026 18:45	Copperjax Community Stadium	Bromley	Leicester City	
-136	12	20/10/2026 18:45	Pirelli Stadium	Burton Albion	Bradford City	
-137	12	20/10/2026 18:45	Cledara Abbey Stadium	Cambridge United	Wycombe Wanderers	
-138	12	20/10/2026 18:45	Club Doncaster Sports Village	Doncaster Rovers	Stockport County	
-139	12	20/10/2026 18:45	Accu Stadium	Huddersfield Town	Peterborough United	
-140	12	20/10/2026 18:45	Kenilworth Road	Luton Town	Barnsley	
-141	12	20/10/2026 18:45	Meadow Lane	Notts County	Sheffield Wednesday	
-142	12	20/10/2026 18:45	The Kassam Stadium	Oxford United	Wigan Athletic	
-143	12	20/10/2026 18:45	SPORTA Arena	Stevenage	Plymouth Argyle	
-144	12	21/10/2026 19:00	Select Car Leasing Stadium	Reading	Leyton Orient	
-151	13	24/10/2026 11:30	Accu Stadium	Huddersfield Town	Wigan Athletic	
-152	13	24/10/2026 11:30	Kenilworth Road	Luton Town	Leicester City	
-145	13	24/10/2026 14:00	The Cherry Red Records Stadium	AFC Wimbledon	Wycombe Wanderers	
-146	13	24/10/2026 14:00	Bloomfield Road	Blackpool	Mansfield Town	
-147	13	24/10/2026 14:00	Copperjax Community Stadium	Bromley	Peterborough United	
-148	13	24/10/2026 14:00	Pirelli Stadium	Burton Albion	Leyton Orient	
-149	13	24/10/2026 14:00	Cledara Abbey Stadium	Cambridge United	Plymouth Argyle	
-150	13	24/10/2026 14:00	Club Doncaster Sports Village	Doncaster Rovers	Sheffield Wednesday	
-153	13	24/10/2026 14:00	Meadow Lane	Notts County	Stockport County	
-154	13	24/10/2026 14:00	The Kassam Stadium	Oxford United	Bradford City	
-155	13	24/10/2026 14:00	Select Car Leasing Stadium	Reading	Barnsley	
-156	13	24/10/2026 14:00	SPORTA Arena	Stevenage	MK Dons	
-158	14	31/10/2026 12:30	Mbanq Valley Parade	Bradford City	Huddersfield Town	
-160	14	31/10/2026 12:30	BetWright Stadium	Leyton Orient	Cambridge United	
-164	14	31/10/2026 12:30	Home Park	Plymouth Argyle	Reading	
-157	14	31/10/2026 15:00	Oakwell	Barnsley	Oxford United	
-159	14	31/10/2026 15:00	King Power Stadium	Leicester City	Stevenage	
-161	14	31/10/2026 15:00	One Call Stadium	Mansfield Town	Notts County	
-162	14	31/10/2026 15:00	Stadium MK	MK Dons	Doncaster Rovers	
-163	14	31/10/2026 15:00	Weston Homes Stadium	Peterborough United	Luton Town	
-165	14	31/10/2026 15:00	Edgeley Park	Stockport County	AFC Wimbledon	
-166	14	31/10/2026 15:00	The Brick Community Stadium	Wigan Athletic	Bromley	
-167	14	31/10/2026 15:00	Adams Park	Wycombe Wanderers	Burton Albion	
-168	14	01/11/2026 14:00	Hillsborough	Sheffield Wednesday	Blackpool	
-169	15	14/11/2026 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Blackpool	
+90	8	22/12/2026 19:45	One Call Stadium	Mansfield Town	Leyton Orient	
+92	8	12/01/2027 19:45	Meadow Lane	Notts County	Blackpool	
+101	9	03/10/2026 14:00	Pirelli Stadium	Burton Albion	Huddersfield Town	1 - 3
+102	9	03/10/2026 14:00	BetWright Stadium	Leyton Orient	Plymouth Argyle	0 - 2
+106	9	03/10/2026 14:00	Select Car Leasing Stadium	Reading	Bradford City	1 - 1
+103	9	27/10/2026 19:45	Kenilworth Road	Luton Town	Doncaster Rovers	3 - 1
+104	9	27/10/2026 19:45	The Kassam Stadium	Oxford United	Stockport County	1 - 0
+107	9	27/10/2026 19:45	Hillsborough	Sheffield Wednesday	Cambridge United	1 - 1
+108	9	03/11/2026 19:45	The Brick Community Stadium	Wigan Athletic	Mansfield Town	0 - 0
+99	9	24/11/2026 19:45	Bloomfield Road	Blackpool	Leicester City	1 - 1
+100	9	24/11/2026 19:45	Copperjax Community Stadium	Bromley	Wycombe Wanderers	1 - 1
+98	9	15/12/2026 19:45	Oakwell	Barnsley	MK Dons	
+105	9	15/12/2026 19:45	Weston Homes Stadium	Peterborough United	Notts County	
+97	9	26/01/2027 19:45	The Cherry Red Records Stadium	AFC Wimbledon	Stevenage	
+116	10	10/10/2026 11:30	Meadow Lane	Notts County	Oxford United	1 - 2
+117	10	10/10/2026 11:30	Home Park	Plymouth Argyle	AFC Wimbledon	2 - 1
+109	10	10/10/2026 14:00	Mbanq Valley Parade	Bradford City	Leyton Orient	0 - 0
+111	10	10/10/2026 14:00	Club Doncaster Sports Village	Doncaster Rovers	Burton Albion	1 - 0
+112	10	10/10/2026 14:00	Accu Stadium	Huddersfield Town	Sheffield Wednesday	2 - 2
+113	10	10/10/2026 14:00	King Power Stadium	Leicester City	Peterborough United	1 - 3
+114	10	10/10/2026 14:00	One Call Stadium	Mansfield Town	Bromley	2 - 1
+115	10	10/10/2026 14:00	Stadium MK	MK Dons	Reading	1 - 5
+118	10	10/10/2026 14:00	SPORTA Arena	Stevenage	Wigan Athletic	1 - 0
+119	10	10/10/2026 14:00	Edgeley Park	Stockport County	Barnsley	3 - 1
+120	10	10/10/2026 14:00	Adams Park	Wycombe Wanderers	Luton Town	1 - 4
+110	10	10/10/2026 14:15	Cledara Abbey Stadium	Cambridge United	Blackpool	1 - 0
+125	11	15/10/2026 19:00	One Call Stadium	Mansfield Town	Oxford United	1 - 1
+126	11	17/10/2026 11:30	Stadium MK	MK Dons	Luton Town	2 - 1
+127	11	17/10/2026 11:30	Weston Homes Stadium	Peterborough United	Burton Albion	2 - 2
+121	11	17/10/2026 14:00	Oakwell	Barnsley	Cambridge United	1 - 2
+122	11	17/10/2026 14:00	Mbanq Valley Parade	Bradford City	Stevenage	2 - 0
+123	11	17/10/2026 14:00	King Power Stadium	Leicester City	Doncaster Rovers	2 - 1
+124	11	17/10/2026 14:00	BetWright Stadium	Leyton Orient	Blackpool	2 - 0
+128	11	17/10/2026 14:00	Home Park	Plymouth Argyle	Huddersfield Town	0 - 2
+129	11	17/10/2026 14:00	Hillsborough	Sheffield Wednesday	AFC Wimbledon	5 - 0
+130	11	17/10/2026 14:00	Edgeley Park	Stockport County	Bromley	1 - 0
+131	11	17/10/2026 14:00	The Brick Community Stadium	Wigan Athletic	Reading	1 - 0
+132	11	17/10/2026 14:00	Adams Park	Wycombe Wanderers	Notts County	2 - 0
+133	12	20/10/2026 18:45	The Cherry Red Records Stadium	AFC Wimbledon	Mansfield Town	0 - 3
+134	12	20/10/2026 18:45	Bloomfield Road	Blackpool	MK Dons	2 - 0
+135	12	20/10/2026 18:45	Copperjax Community Stadium	Bromley	Leicester City	0 - 4
+136	12	20/10/2026 18:45	Pirelli Stadium	Burton Albion	Bradford City	0 - 0
+137	12	20/10/2026 18:45	Cledara Abbey Stadium	Cambridge United	Wycombe Wanderers	2 - 2
+138	12	20/10/2026 18:45	Club Doncaster Sports Village	Doncaster Rovers	Stockport County	0 - 2
+139	12	20/10/2026 18:45	Accu Stadium	Huddersfield Town	Peterborough United	4 - 1
+140	12	20/10/2026 18:45	Kenilworth Road	Luton Town	Barnsley	2 - 1
+141	12	20/10/2026 18:45	Meadow Lane	Notts County	Sheffield Wednesday	2 - 0
+142	12	20/10/2026 18:45	The Kassam Stadium	Oxford United	Wigan Athletic	2 - 1
+143	12	20/10/2026 18:45	SPORTA Arena	Stevenage	Plymouth Argyle	3 - 0
+144	12	21/10/2026 19:00	Select Car Leasing Stadium	Reading	Leyton Orient	1 - 0
+151	13	24/10/2026 11:30	Accu Stadium	Huddersfield Town	Wigan Athletic	2 - 1
+152	13	24/10/2026 11:30	Kenilworth Road	Luton Town	Leicester City	2 - 1
+145	13	24/10/2026 14:00	The Cherry Red Records Stadium	AFC Wimbledon	Wycombe Wanderers	1 - 1
+146	13	24/10/2026 14:00	Bloomfield Road	Blackpool	Mansfield Town	1 - 4
+147	13	24/10/2026 14:00	Copperjax Community Stadium	Bromley	Peterborough United	1 - 1
+148	13	24/10/2026 14:00	Pirelli Stadium	Burton Albion	Leyton Orient	2 - 1
+149	13	24/10/2026 14:00	Cledara Abbey Stadium	Cambridge United	Plymouth Argyle	2 - 3
+150	13	24/10/2026 14:00	Club Doncaster Sports Village	Doncaster Rovers	Sheffield Wednesday	2 - 0
+153	13	24/10/2026 14:00	Meadow Lane	Notts County	Stockport County	1 - 1
+154	13	24/10/2026 14:00	The Kassam Stadium	Oxford United	Bradford City	0 - 0
+155	13	24/10/2026 14:00	Select Car Leasing Stadium	Reading	Barnsley	2 - 1
+156	13	24/10/2026 14:00	SPORTA Arena	Stevenage	MK Dons	0 - 1
+158	14	31/10/2026 12:30	Mbanq Valley Parade	Bradford City	Huddersfield Town	0 - 3
+160	14	31/10/2026 12:30	BetWright Stadium	Leyton Orient	Cambridge United	3 - 0
+164	14	31/10/2026 12:30	Home Park	Plymouth Argyle	Reading	0 - 0
+157	14	31/10/2026 15:00	Oakwell	Barnsley	Oxford United	1 - 1
+159	14	31/10/2026 15:00	King Power Stadium	Leicester City	Stevenage	2 - 2
+161	14	31/10/2026 15:00	One Call Stadium	Mansfield Town	Notts County	0 - 2
+162	14	31/10/2026 15:00	Stadium MK	MK Dons	Doncaster Rovers	6 - 1
+163	14	31/10/2026 15:00	Weston Homes Stadium	Peterborough United	Luton Town	0 - 2
+165	14	31/10/2026 15:00	Edgeley Park	Stockport County	AFC Wimbledon	2 - 1
+166	14	31/10/2026 15:00	The Brick Community Stadium	Wigan Athletic	Bromley	3 - 2
+167	14	31/10/2026 15:00	Adams Park	Wycombe Wanderers	Burton Albion	2 - 0
+168	14	01/11/2026 14:00	Hillsborough	Sheffield Wednesday	Blackpool	1 - 1
+169	15	14/11/2026 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Blackpool	1 - 0
 170	15	14/11/2026 15:00	Copperjax Community Stadium	Bromley	Notts County	
 171	15	14/11/2026 15:00	Club Doncaster Sports Village	Doncaster Rovers	Leyton Orient	
 172	15	14/11/2026 15:00	King Power Stadium	Leicester City	Bradford City	
-173	15	14/11/2026 15:00	Kenilworth Road	Luton Town	Cambridge United	
-174	15	14/11/2026 15:00	Stadium MK	MK Dons	Burton Albion	
-175	15	14/11/2026 15:00	Weston Homes Stadium	Peterborough United	Oxford United	
-176	15	14/11/2026 15:00	Hillsborough	Sheffield Wednesday	Plymouth Argyle	
+174	15	14/11/2026 15:00	Stadium MK	MK Dons	Burton Albion	6 - 2
+176	15	14/11/2026 15:00	Hillsborough	Sheffield Wednesday	Plymouth Argyle	3 - 0
 177	15	14/11/2026 15:00	SPORTA Arena	Stevenage	Mansfield Town	
-178	15	14/11/2026 15:00	Edgeley Park	Stockport County	Reading	
-179	15	14/11/2026 15:00	The Brick Community Stadium	Wigan Athletic	Barnsley	
+178	15	14/11/2026 15:00	Edgeley Park	Stockport County	Reading	3 - 1
+179	15	14/11/2026 15:00	The Brick Community Stadium	Wigan Athletic	Barnsley	2 - 1
 180	15	14/11/2026 15:00	Adams Park	Wycombe Wanderers	Huddersfield Town	
-181	16	20/11/2026 20:00	Oakwell	Barnsley	Sheffield Wednesday	
-182	16	21/11/2026 12:30	Bloomfield Road	Blackpool	Wigan Athletic	
-192	16	21/11/2026 12:30	Select Car Leasing Stadium	Reading	Bromley	
-183	16	21/11/2026 15:00	Mbanq Valley Parade	Bradford City	Doncaster Rovers	
-184	16	21/11/2026 15:00	Pirelli Stadium	Burton Albion	Luton Town	
-185	16	21/11/2026 15:00	Cledara Abbey Stadium	Cambridge United	Stockport County	
-186	16	21/11/2026 15:00	Accu Stadium	Huddersfield Town	Leicester City	
-187	16	21/11/2026 15:00	BetWright Stadium	Leyton Orient	AFC Wimbledon	
-188	16	21/11/2026 15:00	One Call Stadium	Mansfield Town	MK Dons	
-189	16	21/11/2026 15:00	Meadow Lane	Notts County	Stevenage	
-190	16	21/11/2026 15:00	The Kassam Stadium	Oxford United	Wycombe Wanderers	
-191	16	21/11/2026 15:00	Home Park	Plymouth Argyle	Peterborough United	
-195	17	26/11/2026 20:00	Club Doncaster Sports Village	Doncaster Rovers	Huddersfield Town	
-198	17	28/11/2026 12:30	Stadium MK	MK Dons	Notts County	
-199	17	28/11/2026 12:30	Weston Homes Stadium	Peterborough United	Cambridge United	
-193	17	28/11/2026 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Barnsley	
-194	17	28/11/2026 15:00	Copperjax Community Stadium	Bromley	Burton Albion	
-196	17	28/11/2026 15:00	King Power Stadium	Leicester City	Mansfield Town	
-197	17	28/11/2026 15:00	Kenilworth Road	Luton Town	Oxford United	
-200	17	28/11/2026 15:00	Hillsborough	Sheffield Wednesday	Reading	
-201	17	28/11/2026 15:00	SPORTA Arena	Stevenage	Blackpool	
-202	17	28/11/2026 15:00	Edgeley Park	Stockport County	Leyton Orient	
-203	17	28/11/2026 15:00	The Brick Community Stadium	Wigan Athletic	Plymouth Argyle	
-204	17	28/11/2026 15:00	Adams Park	Wycombe Wanderers	Bradford City	
-205	18	01/12/2026 19:45	Oakwell	Barnsley	Wycombe Wanderers	
-206	18	01/12/2026 19:45	Bloomfield Road	Blackpool	Luton Town	
-207	18	01/12/2026 19:45	Mbanq Valley Parade	Bradford City	MK Dons	
-208	18	01/12/2026 19:45	Pirelli Stadium	Burton Albion	Wigan Athletic	
-209	18	01/12/2026 19:45	Cledara Abbey Stadium	Cambridge United	Leicester City	
-210	18	01/12/2026 19:45	Accu Stadium	Huddersfield Town	Stevenage	
-211	18	01/12/2026 19:45	BetWright Stadium	Leyton Orient	Peterborough United	
-212	18	01/12/2026 19:45	One Call Stadium	Mansfield Town	Stockport County	
-213	18	01/12/2026 19:45	Meadow Lane	Notts County	AFC Wimbledon	
-214	18	01/12/2026 19:45	The Kassam Stadium	Oxford United	Sheffield Wednesday	
-215	18	01/12/2026 19:45	Home Park	Plymouth Argyle	Bromley	
-216	18	01/12/2026 20:00	Select Car Leasing Stadium	Reading	Doncaster Rovers	
-221	19	10/12/2026 20:00	King Power Stadium	Leicester City	Sheffield Wednesday	
-218	19	12/12/2026 12:30	Pirelli Stadium	Burton Albion	Reading	
-228	19	12/12/2026 12:30	SPORTA Arena	Stevenage	Stockport County	
-217	19	12/12/2026 15:00	Mbanq Valley Parade	Bradford City	AFC Wimbledon	
-219	19	12/12/2026 15:00	Club Doncaster Sports Village	Doncaster Rovers	Bromley	
-220	19	12/12/2026 15:00	Accu Stadium	Huddersfield Town	Leyton Orient	
-222	19	12/12/2026 15:00	Kenilworth Road	Luton Town	Wigan Athletic	
-223	19	12/12/2026 15:00	One Call Stadium	Mansfield Town	Wycombe Wanderers	
-224	19	12/12/2026 15:00	Stadium MK	MK Dons	Cambridge United	
-225	19	12/12/2026 15:00	Meadow Lane	Notts County	Plymouth Argyle	
-226	19	12/12/2026 15:00	The Kassam Stadium	Oxford United	Blackpool	
-227	19	12/12/2026 15:00	Weston Homes Stadium	Peterborough United	Barnsley	
+175	15	05/12/2026 15:00	Weston Homes Stadium	Peterborough United	Oxford United	1 - 1
+173	15	02/02/2027 19:45	Kenilworth Road	Luton Town	Cambridge United	
+181	16	20/11/2026 20:00	Oakwell	Barnsley	Sheffield Wednesday	1 - 2
+182	16	21/11/2026 12:30	Bloomfield Road	Blackpool	Wigan Athletic	1 - 2
+192	16	21/11/2026 12:30	Select Car Leasing Stadium	Reading	Bromley	0 - 1
+183	16	21/11/2026 15:00	Mbanq Valley Parade	Bradford City	Doncaster Rovers	2 - 2
+184	16	21/11/2026 15:00	Pirelli Stadium	Burton Albion	Luton Town	1 - 2
+185	16	21/11/2026 15:00	Cledara Abbey Stadium	Cambridge United	Stockport County	0 - 3
+186	16	21/11/2026 15:00	Accu Stadium	Huddersfield Town	Leicester City	0 - 1
+187	16	21/11/2026 15:00	BetWright Stadium	Leyton Orient	AFC Wimbledon	4 - 1
+188	16	21/11/2026 15:00	One Call Stadium	Mansfield Town	MK Dons	1 - 1
+189	16	21/11/2026 15:00	Meadow Lane	Notts County	Stevenage	0 - 1
+190	16	21/11/2026 15:00	The Kassam Stadium	Oxford United	Wycombe Wanderers	4 - 3
+191	16	21/11/2026 15:00	Home Park	Plymouth Argyle	Peterborough United	0 - 2
+195	17	26/11/2026 20:00	Club Doncaster Sports Village	Doncaster Rovers	Huddersfield Town	2 - 3
+198	17	28/11/2026 12:30	Stadium MK	MK Dons	Notts County	0 - 0
+199	17	28/11/2026 12:30	Weston Homes Stadium	Peterborough United	Cambridge United	1 - 2
+193	17	28/11/2026 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Barnsley	2 - 0
+194	17	28/11/2026 15:00	Copperjax Community Stadium	Bromley	Burton Albion	0 - 3
+196	17	28/11/2026 15:00	King Power Stadium	Leicester City	Mansfield Town	1 - 0
+197	17	28/11/2026 15:00	Kenilworth Road	Luton Town	Oxford United	2 - 2
+200	17	28/11/2026 15:00	Hillsborough	Sheffield Wednesday	Reading	1 - 4
+201	17	28/11/2026 15:00	SPORTA Arena	Stevenage	Blackpool	0 - 0
+202	17	28/11/2026 15:00	Edgeley Park	Stockport County	Leyton Orient	1 - 2
+203	17	28/11/2026 15:00	The Brick Community Stadium	Wigan Athletic	Plymouth Argyle	1 - 1
+204	17	28/11/2026 15:00	Adams Park	Wycombe Wanderers	Bradford City	2 - 2
+211	18	01/12/2026 19:00	BetWright Stadium	Leyton Orient	Peterborough United	2 - 1
+205	18	01/12/2026 19:45	Oakwell	Barnsley	Wycombe Wanderers	2 - 2
+206	18	01/12/2026 19:45	Bloomfield Road	Blackpool	Luton Town	0 - 2
+207	18	01/12/2026 19:45	Mbanq Valley Parade	Bradford City	MK Dons	1 - 1
+208	18	01/12/2026 19:45	Pirelli Stadium	Burton Albion	Wigan Athletic	1 - 1
+209	18	01/12/2026 19:45	Cledara Abbey Stadium	Cambridge United	Leicester City	3 - 0
+210	18	01/12/2026 19:45	Accu Stadium	Huddersfield Town	Stevenage	1 - 0
+212	18	01/12/2026 19:45	One Call Stadium	Mansfield Town	Stockport County	0 - 2
+213	18	01/12/2026 19:45	Meadow Lane	Notts County	AFC Wimbledon	1 - 1
+214	18	01/12/2026 19:45	The Kassam Stadium	Oxford United	Sheffield Wednesday	2 - 1
+215	18	01/12/2026 19:45	Home Park	Plymouth Argyle	Bromley	2 - 2
+216	18	01/12/2026 20:00	Select Car Leasing Stadium	Reading	Doncaster Rovers	1 - 2
+221	19	10/12/2026 20:00	King Power Stadium	Leicester City	Sheffield Wednesday	2 - 0
+218	19	12/12/2026 12:30	Pirelli Stadium	Burton Albion	Reading	2 - 5
+228	19	12/12/2026 12:30	SPORTA Arena	Stevenage	Stockport County	1 - 1
+217	19	12/12/2026 15:00	Mbanq Valley Parade	Bradford City	AFC Wimbledon	2 - 1
+219	19	12/12/2026 15:00	Club Doncaster Sports Village	Doncaster Rovers	Bromley	1 - 1
+220	19	12/12/2026 15:00	Accu Stadium	Huddersfield Town	Leyton Orient	1 - 0
+222	19	12/12/2026 15:00	Kenilworth Road	Luton Town	Wigan Athletic	1 - 3
+223	19	12/12/2026 15:00	One Call Stadium	Mansfield Town	Wycombe Wanderers	0 - 1
+224	19	12/12/2026 15:00	Stadium MK	MK Dons	Cambridge United	4 - 1
+225	19	12/12/2026 15:00	Meadow Lane	Notts County	Plymouth Argyle	1 - 0
+226	19	12/12/2026 15:00	The Kassam Stadium	Oxford United	Blackpool	3 - 1
+227	19	12/12/2026 15:00	Weston Homes Stadium	Peterborough United	Barnsley	0 - 0
 233	20	18/12/2026 19:45	Cledara Abbey Stadium	Cambridge United	Stevenage	
 230	20	19/12/2026 12:30	Oakwell	Barnsley	Huddersfield Town	
 237	20	19/12/2026 12:30	Hillsborough	Sheffield Wednesday	Luton Town	
@@ -275,7 +275,6 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 269	23	02/01/2027 15:00	Cledara Abbey Stadium	Cambridge United	Mansfield Town	
 271	23	02/01/2027 15:00	Home Park	Plymouth Argyle	Luton Town	
 274	23	02/01/2027 15:00	Edgeley Park	Stockport County	Burton Albion	
-278	24	08/01/2027 20:00	Pirelli Stadium	Burton Albion	Blackpool	
 286	24	09/01/2027 12:30	The Kassam Stadium	Oxford United	AFC Wimbledon	
 288	24	09/01/2027 12:30	SPORTA Arena	Stevenage	Cambridge United	
 277	24	09/01/2027 15:00	Mbanq Valley Parade	Bradford City	Bromley	
@@ -287,14 +286,15 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 284	24	09/01/2027 15:00	Stadium MK	MK Dons	Stockport County	
 285	24	09/01/2027 15:00	Meadow Lane	Notts County	Leyton Orient	
 287	24	09/01/2027 15:00	Weston Homes Stadium	Peterborough United	Wigan Athletic	
+278	24	09/01/2027 20:00	Pirelli Stadium	Burton Albion	Blackpool	
+291	25	16/01/2027 12:30	Copperjax Community Stadium	Bromley	Stockport County	
+296	25	16/01/2027 12:30	Kenilworth Road	Luton Town	MK Dons	
 289	25	16/01/2027 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Sheffield Wednesday	
 290	25	16/01/2027 15:00	Bloomfield Road	Blackpool	Leyton Orient	
-291	25	16/01/2027 15:00	Copperjax Community Stadium	Bromley	Stockport County	
 292	25	16/01/2027 15:00	Pirelli Stadium	Burton Albion	Peterborough United	
 293	25	16/01/2027 15:00	Cledara Abbey Stadium	Cambridge United	Barnsley	
 294	25	16/01/2027 15:00	Club Doncaster Sports Village	Doncaster Rovers	Leicester City	
 295	25	16/01/2027 15:00	Accu Stadium	Huddersfield Town	Plymouth Argyle	
-296	25	16/01/2027 15:00	Kenilworth Road	Luton Town	MK Dons	
 297	25	16/01/2027 15:00	Meadow Lane	Notts County	Wycombe Wanderers	
 298	25	16/01/2027 15:00	The Kassam Stadium	Oxford United	Mansfield Town	
 299	25	16/01/2027 15:00	Select Car Leasing Stadium	Reading	Wigan Athletic	
@@ -309,8 +309,10 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 308	26	19/01/2027 19:45	Home Park	Plymouth Argyle	Stevenage	
 309	26	19/01/2027 19:45	Hillsborough	Sheffield Wednesday	Notts County	
 310	26	19/01/2027 19:45	Edgeley Park	Stockport County	Doncaster Rovers	
-311	26	19/01/2027 19:45	The Brick Community Stadium	Wigan Athletic	Oxford United	
 312	26	19/01/2027 19:45	Adams Park	Wycombe Wanderers	Cambridge United	
+311	26	20/01/2027 20:00	The Brick Community Stadium	Wigan Athletic	Oxford United	
+321	27	23/01/2027 12:30	Hillsborough	Sheffield Wednesday	Doncaster Rovers	
+323	27	23/01/2027 12:30	The Brick Community Stadium	Wigan Athletic	Huddersfield Town	
 313	27	23/01/2027 15:00	Oakwell	Barnsley	Reading	
 314	27	23/01/2027 15:00	Mbanq Valley Parade	Bradford City	Oxford United	
 315	27	23/01/2027 15:00	King Power Stadium	Leicester City	Luton Town	
@@ -318,33 +320,31 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 317	27	23/01/2027 15:00	One Call Stadium	Mansfield Town	Blackpool	
 318	27	23/01/2027 15:00	Stadium MK	MK Dons	Stevenage	
 319	27	23/01/2027 15:00	Weston Homes Stadium	Peterborough United	Bromley	
-320	27	23/01/2027 15:00	Home Park	Plymouth Argyle	Cambridge United	
-321	27	23/01/2027 15:00	Hillsborough	Sheffield Wednesday	Doncaster Rovers	
 322	27	23/01/2027 15:00	Edgeley Park	Stockport County	Notts County	
-323	27	23/01/2027 15:00	The Brick Community Stadium	Wigan Athletic	Huddersfield Town	
 324	27	23/01/2027 15:00	Adams Park	Wycombe Wanderers	AFC Wimbledon	
+320	27	25/01/2027 20:00	Home Park	Plymouth Argyle	Cambridge United	
 331	28	30/01/2027 12:30	Accu Stadium	Huddersfield Town	Bradford City	
+332	28	30/01/2027 12:30	Kenilworth Road	Luton Town	Peterborough United	
 325	28	30/01/2027 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Stockport County	
 326	28	30/01/2027 15:00	Bloomfield Road	Blackpool	Sheffield Wednesday	
 327	28	30/01/2027 15:00	Copperjax Community Stadium	Bromley	Wigan Athletic	
 328	28	30/01/2027 15:00	Pirelli Stadium	Burton Albion	Wycombe Wanderers	
 329	28	30/01/2027 15:00	Cledara Abbey Stadium	Cambridge United	Leyton Orient	
 330	28	30/01/2027 15:00	Club Doncaster Sports Village	Doncaster Rovers	MK Dons	
-332	28	30/01/2027 15:00	Kenilworth Road	Luton Town	Peterborough United	
 333	28	30/01/2027 15:00	Meadow Lane	Notts County	Mansfield Town	
 334	28	30/01/2027 15:00	The Kassam Stadium	Oxford United	Barnsley	
 335	28	30/01/2027 15:00	Select Car Leasing Stadium	Reading	Plymouth Argyle	
 336	28	30/01/2027 15:00	SPORTA Arena	Stevenage	Leicester City	
+343	29	06/02/2027 12:30	King Power Stadium	Leicester City	MK Dons	
+346	29	06/02/2027 12:30	Select Car Leasing Stadium	Reading	Oxford United	
 337	29	06/02/2027 15:00	Oakwell	Barnsley	Leyton Orient	
 338	29	06/02/2027 15:00	Mbanq Valley Parade	Bradford City	Plymouth Argyle	
 339	29	06/02/2027 15:00	Copperjax Community Stadium	Bromley	Sheffield Wednesday	
 340	29	06/02/2027 15:00	Pirelli Stadium	Burton Albion	Notts County	
 341	29	06/02/2027 15:00	Club Doncaster Sports Village	Doncaster Rovers	Stevenage	
 342	29	06/02/2027 15:00	Accu Stadium	Huddersfield Town	Cambridge United	
-343	29	06/02/2027 15:00	King Power Stadium	Leicester City	MK Dons	
 344	29	06/02/2027 15:00	Kenilworth Road	Luton Town	Mansfield Town	
 345	29	06/02/2027 15:00	Weston Homes Stadium	Peterborough United	Blackpool	
-346	29	06/02/2027 15:00	Select Car Leasing Stadium	Reading	Oxford United	
 347	29	06/02/2027 15:00	The Brick Community Stadium	Wigan Athletic	AFC Wimbledon	
 348	29	06/02/2027 15:00	Adams Park	Wycombe Wanderers	Stockport County	
 349	30	09/02/2027 19:45	The Cherry Red Records Stadium	AFC Wimbledon	Burton Albion	
@@ -355,35 +355,36 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 354	30	09/02/2027 19:45	Stadium MK	MK Dons	Wigan Athletic	
 355	30	09/02/2027 19:45	Meadow Lane	Notts County	Doncaster Rovers	
 356	30	09/02/2027 19:45	The Kassam Stadium	Oxford United	Huddersfield Town	
-357	30	09/02/2027 19:45	Home Park	Plymouth Argyle	Leicester City	
 358	30	09/02/2027 19:45	Hillsborough	Sheffield Wednesday	Wycombe Wanderers	
 359	30	09/02/2027 19:45	SPORTA Arena	Stevenage	Peterborough United	
 360	30	09/02/2027 19:45	Edgeley Park	Stockport County	Luton Town	
+357	30	10/02/2027 20:00	Home Park	Plymouth Argyle	Leicester City	
+365	31	13/02/2027 12:30	One Call Stadium	Mansfield Town	Bradford City	
+366	31	13/02/2027 12:30	Stadium MK	MK Dons	Wycombe Wanderers	
 361	31	13/02/2027 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Bromley	
 362	31	13/02/2027 15:00	Bloomfield Road	Blackpool	Reading	
 363	31	13/02/2027 15:00	Cledara Abbey Stadium	Cambridge United	Burton Albion	
 364	31	13/02/2027 15:00	BetWright Stadium	Leyton Orient	Luton Town	
-365	31	13/02/2027 15:00	One Call Stadium	Mansfield Town	Bradford City	
-366	31	13/02/2027 15:00	Stadium MK	MK Dons	Wycombe Wanderers	
 367	31	13/02/2027 15:00	Meadow Lane	Notts County	Huddersfield Town	
 368	31	13/02/2027 15:00	The Kassam Stadium	Oxford United	Leicester City	
 369	31	13/02/2027 15:00	Home Park	Plymouth Argyle	Doncaster Rovers	
 370	31	13/02/2027 15:00	Hillsborough	Sheffield Wednesday	Peterborough United	
 371	31	13/02/2027 15:00	SPORTA Arena	Stevenage	Barnsley	
 372	31	13/02/2027 15:00	Edgeley Park	Stockport County	Wigan Athletic	
+379	32	20/02/2027 12:30	King Power Stadium	Leicester City	Stockport County	
+383	32	20/02/2027 12:30	The Brick Community Stadium	Wigan Athletic	Sheffield Wednesday	
 373	32	20/02/2027 15:00	Oakwell	Barnsley	Plymouth Argyle	
 374	32	20/02/2027 15:00	Mbanq Valley Parade	Bradford City	Notts County	
 375	32	20/02/2027 15:00	Copperjax Community Stadium	Bromley	Blackpool	
 376	32	20/02/2027 15:00	Pirelli Stadium	Burton Albion	Oxford United	
 377	32	20/02/2027 15:00	Club Doncaster Sports Village	Doncaster Rovers	AFC Wimbledon	
 378	32	20/02/2027 15:00	Accu Stadium	Huddersfield Town	Mansfield Town	
-379	32	20/02/2027 15:00	King Power Stadium	Leicester City	Stockport County	
 380	32	20/02/2027 15:00	Kenilworth Road	Luton Town	Stevenage	
 381	32	20/02/2027 15:00	Weston Homes Stadium	Peterborough United	MK Dons	
 382	32	20/02/2027 15:00	Select Car Leasing Stadium	Reading	Cambridge United	
-383	32	20/02/2027 15:00	The Brick Community Stadium	Wigan Athletic	Sheffield Wednesday	
 384	32	20/02/2027 15:00	Adams Park	Wycombe Wanderers	Leyton Orient	
 389	33	27/02/2027 12:30	Cledara Abbey Stadium	Cambridge United	Peterborough United	
+394	33	27/02/2027 12:30	The Kassam Stadium	Oxford United	Luton Town	
 385	33	27/02/2027 15:00	Oakwell	Barnsley	Wigan Athletic	
 386	33	27/02/2027 15:00	Bloomfield Road	Blackpool	AFC Wimbledon	
 387	33	27/02/2027 15:00	Mbanq Valley Parade	Bradford City	Leicester City	
@@ -392,7 +393,6 @@ Match Number	Round Number	Date	Location	Home Team	Away Team	Result
 391	33	27/02/2027 15:00	BetWright Stadium	Leyton Orient	Doncaster Rovers	
 392	33	27/02/2027 15:00	One Call Stadium	Mansfield Town	Stevenage	
 393	33	27/02/2027 15:00	Meadow Lane	Notts County	Bromley	
-394	33	27/02/2027 15:00	The Kassam Stadium	Oxford United	Luton Town	
 395	33	27/02/2027 15:00	Home Park	Plymouth Argyle	Sheffield Wednesday	
 396	33	27/02/2027 15:00	Select Car Leasing Stadium	Reading	Stockport County	
 397	34	06/03/2027 15:00	The Cherry Red Records Stadium	AFC Wimbledon	Huddersfield Town	
