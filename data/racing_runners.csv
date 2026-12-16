@@ -90302,3 +90302,177 @@ date,time,course,region,code,rtype,going,class,ran,horse,jockey,trainer,age,draw
 2026-12-15,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Blazing Gaden,Alice Bond,D J Jeffreys,5,6,8-12,101.0,8
 2026-12-15,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Pseudonym,Harry Vigors,Ollie Sangster,3,2,9-8,13.0,9
 2026-12-15,20:30,Wolverhampton,uk,flat,Handicap,Standard,6,10,Bluenose Belle,S C Cronin,R T Phillips,8,8,9-7,151.0,10
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,North Coates,Joanna Mason,M & D Easterby,2,4,8-5,6.0,1
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Mr Darling,Cam Hardie,B Smart,2,7,8-4,9.5,2
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Past Passion,Harry Davies,J G Portman,2,11,9-3,12.0,3
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Kalahari Flame,A Mullen,B Haslam,2,9,9-2,8.5,4
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Dadawada,Olivia Tubb,C N Kellett,2,3,8-11,21.0,5
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Muve On,D Fentiman,T D Easterby,2,1,9-4,15.0,6
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Mystic Unicorn,Shay Farmer,Adam Kirby,2,8,9-4,19.0,7
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Silent Sadhu,C Lee,J R Jenkins,2,13,9-9,5.0,8
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Debutante,Ashley Lewis,E Walker,2,2,9-3,21.0,9
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Lucky Larry,K T O'Neill,Dylan Cunha,2,6,8-3,67.0,10
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,C'est Lui,L Morris,Dylan Cunha,2,10,8-11,13.0,11
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Quiet Soul,Jason Hart,M Herrington,2,5,9-3,6.5,12
+2026-12-16,13:27,Southwell,uk,flat,Nursery,Standard,6,13,Lion Of Persia,Edward Greatrex,R M H Cowell,2,12,9-2,8.5,13
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Teardrops,Harry Vigors,A W Carroll,4,7,9-0,2.38,1
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Fordham Flyer,Cam Hardie,P A Kirby,3,4,8-11,13.0,2
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Fletcher's Flight,C Lee,C Wallis,6,6,9-4,11.0,3
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Dc Cogent,O McSweeney,B Smart,4,1,8-13,3.25,4
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Mattice,Joanna Mason,Mrs R Carr,7,5,9-9,10.0,5
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Herakles,Jason Hart,P T Midgley,6,3,9-3,10.0,6
+2026-12-16,14:00,Southwell,uk,flat,Handicap,Standard,5,7,Sir Alfie,Kieren Fox,Charlie Pike,3,2,9-8,23.0,7
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Captain Butler,Danny McMenamin,Ruth Jefferson,8,,12-0,5.0,1
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Fox's Fancy,D R Fox,L Russell & M Scudamore,8,,11-8,11.0,2
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Allfor,P W Wadge,L Russell & M Scudamore,5,,11-2,3.75,3
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Whathaveyou,Bruce Lynn,N W Alexander,7,,11-3,13.0,4
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,City Derby,Sean Quinlan,Lizzie Quinlan,10,,10-11,81.0,5
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,El Jefe,Conor Rabbitt,A B Hamilton,9,,10-8,34.0,6
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,The Jeweller's Pet,Joe Williamson,I A Duncan,7,,10-5,8.5,7
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Kingston Bridge,Craig Nichol,Ewan Whillans,8,,10-10,26.0,8
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,So Many Roads,Jamie Hamilton,D W Whillans,9,,10-4,13.0,9
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Heart Over Head,Kielan Woods,F O'Brien,7,,11-5,9.0,10
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Hay Meadow,Gregor Walkingshaw,L Russell & M Scudamore,6,,11-13,21.0,0
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Coylton King,Charlie Maggs,I A Duncan,6,,10-2,8.0,0
+2026-12-16,14:23,Ayr,uk,hurdle,Handicap,Soft (Heavy in places),4,13,Rock On Max,Toby Wynne,R M Smith,5,,10-2,13.0,0
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Sigliosa,H Crouch,Dan Horsford,4,6,9-7,2.88,1
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Appier,Harry Davies,A W Carroll,7,7,9-9,15.0,2
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Bint Al Daar,Joanna Mason,K Frost,6,10,8-11,10.0,3
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Maestro Del Mar,Dylan Hogan,I Mohammed & J Santos,4,8,9-7,6.0,4
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Dance Time,Laura Pearson,D Loughnane,6,9,9-5,5.5,5
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Star Time,L Morris,A King,5,1,9-7,19.0,6
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Narragansett,Taylor Fisher,N P Mulholland,5,4,9-2,12.0,7
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Something Splendid,George Wood,R Burdon,4,11,9-7,9.0,8
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Celestias Comet,Jonny Peate,J R Fanshawe,4,3,9-4,13.0,9
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Thankyou Baroness,Alice Bond,Mrs I G-Leveque,5,5,8-9,67.0,10
+2026-12-16,14:35,Southwell,uk,flat,Handicap,Standard,5,11,Fitzroy Gardens,Aiden Brookes,Micky Hammond,4,2,9-7,151.0,11
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Habari,Jason Hart,D Bourke,4,10,9-6,6.0,1
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Tales Old As Time,Ashley Lewis,E Smyth-Osbourne,3,11,9-6,5.0,2
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Lednikov,Elle-May Croot,I Furtado,8,3,9-1,15.0,3
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Freddy Robinson,Faye McManoman,B Ellison,7,6,9-9,15.0,4
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Six Blue,S C Cronin,R T Phillips,6,1,9-5,23.0,5
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Pangbourne,Owen Lewis,R A Teal,3,5,9-6,15.0,6
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Lohengrin,O J Orr,H Palmer,6,2,9-3,5.0,7
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Venturing,William Carson,A W Carroll,3,8,9-2,21.0,8
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Neddies Boy,Shane Gray,D Bourke,8,7,9-0,34.0,9
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Suitcase Smith,Gina Mangan,John Berry,4,13,9-0,12.0,10
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Metallic,Dylan Hogan,Ollie Sangster,3,14,9-1,11.0,11
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Cameclose,Harry Davies,A W Carroll,3,4,9-3,9.5,12
+2026-12-16,15:10,Southwell,uk,flat,Handicap,Standard,6,13,Rogue Sea,Taylor Fisher,J L Flint,6,9,9-9,13.0,13
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Asian Journey,Rhys Elliott,S England,5,5,9-4,2.0,1
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Captain Parma,Cieren Fallon,James Owen,4,8,9-2,6.0,2
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Oxford Circus,T Eaves,James Owen,4,2,9-5,3.75,3
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Yaajooz,C Lee,M & D Easterby,5,3,9-6,8.0,4
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Patricia R,Ryan Sexton,Miss J A Camacho,4,4,9-9,23.0,5
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Boubyan,L Morris,L A Mullaney,4,6,9-0,41.0,6
+2026-12-16,15:40,Southwell,uk,flat,Handicap,Standard,5,7,Bowood,Laura Pearson,L A Mullaney,6,7,9-6,51.0,0
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Dashing Donkey,Billy Loughnane,W Stone,5,10,9-9,2.75,1
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Lazzar,Joe Leavy,C Wallis,4,3,9-7,5.5,2
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Two And Two,Marco Ghiani,S Hodgson,3,9,9-9,6.5,3
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Manhattan Mirage,Finley Marsh,A Wintle,5,5,9-3,19.0,4
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Master Dandy,Millie Wonnacott,Daisy Hitchins,6,2,9-1,23.0,5
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Ararat,R Havlin,R Cook & J Bridger,6,1,9-4,8.0,6
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Victory Sound,Ben Ffrench-Davis,M D I Usher,4,7,9-6,11.0,7
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Havana Halo,D Egan,D J S Ffrench Davis,4,11,8-12,29.0,8
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Jackabi,Alfie Redman,M Comley,3,6,9-9,51.0,9
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,Balon D'or,Paddy Bradley,S Dow,5,12,9-7,34.0,10
+2026-12-16,16:15,Kempton,uk,flat,Handicap,Standard / Slow,6,11,The Coffee Pod,Lewis Edmunds,W Muir & C Grassick,5,8,9-9,7.0,11
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Jordan Breeze,Robyn Donaghue-Leahy,P J Flynn,4,7,9-6,3.75,1
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Collective Power,Patrick McGettigan,E Lynam,8,6,10-5,2.88,2
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Cuban Grey,Rory Mulligan,P J McKenna,6,9,9-10,4.33,3
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Ballysax Lil' Mick,Killian Leonard,Miss K Brown,8,4,8-7,29.0,4
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Shadow Of The Moon,Nathan Crosse,J Feane,4,3,9-11,11.0,5
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Phil's Dream,Rory Cleary,A McGuinness,6,8,8-7,29.0,6
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Saint Acclaim,Seamie Heffernan,Jordan Kidd,3,2,10-1,13.0,7
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Harry's Hill,Colin Keane,M Hassett,8,11,9-5,17.0,8
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Luminessa,Siobhan Rutledge,A Kinirons,3,10,8-7,51.0,9
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,My Cubby Bear,Adam Grant,H De Bromhead,3,1,10-1,17.0,10
+2026-12-16,16:30,Dundalk,ire,flat,Handicap,Standard,,11,Art Of Unity,Orla Tynan,Miss K Brown,11,5,8-7,67.0,11
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Ridger,H Crouch,Ollie Sangster,3,10,9-8,2.75,1
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Shaw Park,K T O'Neill,S Dixon,7,2,9-10,5.0,2
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Dream Illusion,Dylan Hogan,M Herrington,4,4,9-7,17.0,3
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Roaring Ralph,Rhys Elliott,M Dods,6,11,9-9,13.0,4
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Red Dahlia,L Morris,L A Mullaney,3,7,9-8,15.0,5
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Dark Brunette,George Wood,Jane Chapple-Hyam,3,1,9-5,34.0,6
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Master Of Entropy,Jason Hart,J & S Quinn,3,3,9-9,11.0,7
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Infinity Blue,Tom Kiely-Marshall,Miss J A Camacho,5,8,9-5,29.0,8
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Boy Named Sioux,O J Orr,R A Fahey,3,6,9-3,9.0,9
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Diligent Henry,Oliver Carmichael,G Tutty,5,9,8-12,6.5,10
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Fools Rush In,J P Sullivan,Mrs R Carr,8,12,9-4,21.0,11
+2026-12-16,16:40,Southwell,uk,flat,Handicap,Standard,6,12,Music And Song,Ethan Tindall,D Flood,3,5,8-4,101.0,12
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Proper Naughty,Nicola Burns,N Lupini,2,17,9-11,11.0,1
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Sevengrandchildren,Rory Mulligan,M Mulvany,2,11,8-11,19.0,2
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Fire Thunder,Reese Holohan,D Hogan,2,5,9-12,5.0,3
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Closefield Beau,Nathan Crosse,Daniel McLoughlin,2,9,9-12,4.0,4
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Silent Promise,Adam Caffrey,A McGuinness,2,6,9-8,23.0,5
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Elzante,Luke McAteer,C Byrnes,2,15,9-4,5.5,6
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Cudawudashuda,Chris Hayes,M Rice,2,2,9-0,23.0,7
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Lucy's Promise,Camillus Byrne,A McGuinness,2,1,8-12,23.0,8
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Littlepacer,Ben Coen,J P Murtagh,2,13,9-7,13.0,9
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Armarone's Girl,Seamie Heffernan,Cian Hughes,2,12,9-7,13.0,10
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Maxims Of Equity,Leigh Roche,M O'Callaghan,2,4,8-11,5.0,11
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Shafters Legacy,Feenagh Moran,A Slattery,2,8,9-10,81.0,12
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Evie's Delight,Patrick McGettigan,M Mulvany,2,16,8-12,81.0,13
+2026-12-16,17:00,Dundalk,ire,flat,Nursery,Standard,,14,Se Per Caso,Declan McDonogh,J P O'Brien,2,7,9-7,41.0,14
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,King Of York,K T O'Neill,S Dixon,7,10,9-7,5.0,1
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Whatever Bruce,Conor Whiteley,G Tutty,3,5,9-4,17.0,2
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Beauty Choice,Joanna Mason,M & D Easterby,9,11,9-9,11.0,3
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Real Jack,Sean Kirrane,M Dods,3,2,9-2,17.0,4
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Qazaq,Dylan Hogan,M Herrington,5,8,9-6,3.5,5
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Wilde And Dandy,Jason Hart,I Furtado,6,1,9-1,6.0,6
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,My Boy Jack,Alice Bond,K Frost,7,12,8-4,67.0,7
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Newsreader,Harry Vigors,A W Carroll,5,4,9-8,4.33,8
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Santiago Boy,Cieren Fallon,S Hanlon,3,6,9-8,19.0,9
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Spear Fir,Cam Hardie,S Whitaker,7,9,8-4,126.0,10
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Electric Avenue,J P Sullivan,Mrs R Carr,6,3,9-5,19.0,11
+2026-12-16,17:10,Southwell,uk,flat,Handicap,Standard,6,12,Mollstar,Ashley Lewis,E Walker,3,7,9-3,26.0,12
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,City House,Cillian Rowan,A McGuinness,5,2,8-10,7.0,1
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Send Harry,Rory Mulligan,Miss E McCutcheon,4,3,8-8,4.33,2
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,She's A Nation,Luke McAteer,Rory Devine,4,4,9-3,12.0,3
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Goal Exceeded,Reese Holohan,A McGuinness,5,7,8-7,4.0,4
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Go Just Do It,J M Sheridan,J P O'Brien,3,9,9-6,5.5,5
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Daamberdiplomat,Adam Caffrey,A McGuinness,6,8,9-1,17.0,6
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Chicago Critic,Ben Coen,J P Murtagh,5,1,10-1,5.0,7
+2026-12-16,17:30,Dundalk,ire,flat,Handicap,Standard,,8,Wiltshire,Jared Huggan,D Hogan,6,6,9-8,81.0,8
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Kodi Lion,Cieren Fallon,M Appleby,5,4,9-11,3.5,1
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Weffaag,H Crouch,Joey Ramsden,3,3,9-3,4.5,2
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Irish Nectar,T Eaves,M Herrington,5,9,9-4,21.0,3
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Buzz Box,Jason Hart,M Herrington,5,2,9-6,3.5,4
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Persian Spirit,O J Orr,E Bethell,4,6,9-5,13.0,5
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Evening Blues,Dylan Hogan,M Herrington,3,8,9-5,8.5,6
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Mr Juggles,Joanna Mason,M Appleby,3,1,9-4,26.0,7
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Fenlander,Warren Fentiman,Olly Williams,5,7,9-2,67.0,8
+2026-12-16,17:40,Southwell,uk,flat,Handicap,Standard,4,9,Massimo Blue,L Morris,Dylan Cunha,4,10,9-0,8.0,9
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Chester Nimitz,Danny O'Leary,Gerard O'Leary,4,3,10-1,4.5,1
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Desert Of The Sea,Rory Mulligan,T G McCourt,5,17,9-6,4.33,2
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Roman Harry,Patrick McGettigan,S M Duffy,6,8,10-2,9.0,3
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Profit Surge,Colin Keane,Ian Donoghue,5,7,9-9,12.0,4
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Push Harder,Robbie Colgan,C Timmons,3,4,9-1,26.0,5
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,One Cool Bear,Camillus Byrne,A McGuinness,3,1,10-2,6.0,6
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,All Hail,Siobhan Rutledge,J C McConnell,3,5,9-4,34.0,7
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Thaloria,Kian McNally,N Lupini,4,11,10-2,11.0,8
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Trovao Dourado,Nathan Crosse,Ciaran Murphy,4,9,8-11,23.0,9
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Ocean Echo,Reese Holohan,M Fahey,3,12,9-10,7.0,10
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Spirit Of Eagles,Declan McDonogh,W Delahunty,6,10,8-13,34.0,11
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Ballysax Boo,Killian Leonard,Miss K Brown,3,15,9-6,81.0,12
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Hasiyna,Nicola Burns,J C McConnell,6,2,8-10,51.0,13
+2026-12-16,18:00,Dundalk,ire,flat,Handicap,Standard,,14,Phoenix Pairc,Leigh Roche,W McCreery,4,16,10-2,15.0,14
+2026-12-16,18:15,Kempton,uk,flat,Listed,Standard / Slow,1,5,Lion's Pride,R Havlin,J & T Gosden,6,3,9-8,1.73,1
+2026-12-16,18:15,Kempton,uk,flat,Listed,Standard / Slow,1,5,Steamroller,D Egan,B J Meehan,3,5,9-4,15.0,2
+2026-12-16,18:15,Kempton,uk,flat,Listed,Standard / Slow,1,5,Royal Playwright,Jason Watson,A M Balding,4,2,9-8,2.38,3
+2026-12-16,18:15,Kempton,uk,flat,Listed,Standard / Slow,1,5,Deira Mile,Joe Leavy,J Bedi,5,4,9-8,34.0,4
+2026-12-16,18:15,Kempton,uk,flat,Listed,Standard / Slow,1,5,Yashin,S M Levey,J Bedi,7,6,9-8,151.0,5
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Una Matata,Adam Caffrey,A McGuinness,5,17,9-13,10.0,1
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,This Guy,Joseph Harnett,M Fahey,3,5,10-0,6.5,2
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Whistling Jamesie,Ben Coen,N Lupini,3,2,9-8,8.5,3
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Aughlish,Colin Keane,C O'Connell,3,11,9-7,13.0,4
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Liamo,Jimmy Dalton,Brendan Walsh,5,8,8-11,8.5,5
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Sedro Woolley,Declan McDonogh,W McCreery,4,14,9-12,4.0,6
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Alex Belardo,Nicola Burns,J C McConnell,5,7,9-12,21.0,7
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Leannespour,Chris Hayes,E Lynam,3,6,8-11,17.0,8
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,River Derwent,Nina Doherty,Thomas Coyle,8,13,8-11,34.0,9
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,U S S Constitution,James Ryan,T G McCourt,6,9,9-13,15.0,10
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Four Blondes,Siobhan Rutledge,R O'Sullivan,5,1,9-13,15.0,11
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Never Mind Me,Seamie Heffernan,David Geraghty,5,12,9-4,81.0,12
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Hooves Your Daddy,Camillus Byrne,J P Fahey,3,16,9-11,5.5,13
+2026-12-16,18:30,Dundalk,ire,flat,Handicap,Standard,,14,Pick A Window,Patrick McGettigan,S G O'Donnell,4,4,8-11,21.0,14
