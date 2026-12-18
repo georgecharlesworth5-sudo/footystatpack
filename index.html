@@ -372,6 +372,13 @@
   .slip-line b { font-size: 14px; }
   .slip-note { font-family: var(--data); font-size: 11px; color: var(--meta); line-height: 1.5; margin-top: 8px; }
   .slip-warn { color: var(--accent); }
+  .vf-game { border: 1px solid var(--ink-dim); background: var(--card, rgba(0,0,0,.02)); border-radius: 4px; margin-top: 12px; padding: 0 12px 4px; box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+  .vf-game-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 0 8px; border-bottom: 2px solid var(--ink); margin-bottom: 2px; }
+  .vf-game-name { font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.25; min-width: 0; overflow-wrap: anywhere; }
+  .vf-game-time { font-size: 12px; font-weight: 600; color: var(--ink-dim); flex: none; }
+  .vf-game .vf-row { padding: 8px 0; border-bottom: 1px solid var(--rule); }
+  .vf-game .vf-row:last-child { border-bottom: 0; }
+  .vf-game input.slip-odds { max-width: 100%; }
   .vf-status, .vf-status span, .vf-status b { font-family: var(--data); font-size: 11px; line-height: 1.4; }
   .bb-label {
     font-family: var(--data);
@@ -2452,25 +2459,30 @@
     const stale = d && d.generated < todayLocal ? `<div class="slip-note slip-warn">This price list was built on ${d.generated.split("-").reverse().join("/")}. The pack refreshes every 12 hours, so newer selections may appear later.</div>` : "";
     const days = {};
     const leagueList = []; (d ? d.candidates : []).forEach(c => { if (!leagueList.some(l => l[0] === c.league)) leagueList.push([c.league, c.league_name]); });
-    const chips = leagueList.length > 1 ? `<div class="tr-section-title">Leagues to price</div><div class="tr-sport-toggle">${leagueList.map(([code, n]) =>
+    const chips = leagueList.length > 1 ? `<div class="tr-section-title">Leagues to price</div><div class="tr-sport-toggle" style="flex-wrap:wrap;row-gap:10px">${leagueList.map(([code, n]) =>
       `<a data-vf-league="${code}" class="${vf.hidden.includes(code) ? "" : "tr-sport-active"}">${escAttr(n)}</a>`).join("")}</div>
       <div class="slip-note">Tap a league to hide or show it. Bets already placed in a hidden league stay in the results.</div>` : "";
     (d ? d.candidates : []).filter(c => !vf.hidden.includes(c.league)).forEach(c => { (days[c.iso] = days[c.iso] || []).push(c); });
     const dayHtml = Object.keys(days).sort().map(iso => {
       const label = new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
-      let lastFx = "", lastLg = "", html = "";
+      let lastFx = "", lastLg = "", html = "", open = false;
       const lgOrder = ["E0","E1","E2","E3","SC0","I1","D1","SP1","F1"];
       const lgRank = l => { const i = lgOrder.indexOf(l); return i < 0 ? 99 : i; };
       days[iso].sort((x, y) => lgRank(x.league) - lgRank(y.league) || (x.time || "").localeCompare(y.time || "") || x.home.localeCompare(y.home) || 0);
       days[iso].forEach(c => {
         const fx = c.home + "|" + c.away;
-        if (c.league !== lastLg) { html += `<div class="tr-section-title" style="margin-top:18px;font-size:11px">${escAttr(c.league_name)}</div>`; lastLg = c.league; lastFx = ""; }
-        if (fx !== lastFx) { html += `<div class="tr-chip-n" style="margin-top:12px"><b>${escAttr(c.home)} v ${escAttr(c.away)}</b> &middot; ${escAttr(c.league_name)}${c.time ? " &middot; " + c.time : ""}</div>`; lastFx = fx; }
-        html += `<div class="vf-row" data-vf-row="${escAttr(c.id)}" style="padding:6px 0;border-bottom:1px solid var(--rule)">
+        if (c.league !== lastLg) { if (open) { html += `</div>`; open = false; } html += `<div class="tr-section-title" style="margin-top:20px;font-size:11px">${escAttr(c.league_name)}</div>`; lastLg = c.league; lastFx = ""; }
+        if (fx !== lastFx) {
+          if (open) html += `</div>`;
+          html += `<div class="vf-game"><div class="vf-game-head"><span class="vf-game-name">${escAttr(c.home)} v ${escAttr(c.away)}</span>${c.time ? `<span class="vf-game-time">${c.time}</span>` : ""}</div>`;
+          open = true; lastFx = fx;
+        }
+        html += `<div class="vf-row" data-vf-row="${escAttr(c.id)}">
           <div class="slip-line"><b>${escAttr(c.label)}</b><span class="tr-chip-n">${Math.round(c.p * 100)}% &middot; fair ${fmtOdds(c.fair)}</span></div>
           <div class="bank-row" style="align-items:center;gap:10px"><input class="slip-odds" inputmode="decimal" placeholder="Price" data-vf-price="${escAttr(c.id)}" value="${escAttr(vf.prices[c.id] || "")}" style="width:90px;flex:none">
             <span class="vf-status" style="flex:1">${vfRowStatus(c)}</span></div></div>`;
       });
+      if (open) html += `</div>`;
       return `<div class="tr-section-title">${label} <span class="tr-chip-n">(${days[iso].length} to price)</span></div>${html}`;
     }).join("");
 
