@@ -17,6 +17,9 @@ beats fair odds by the minimum edge. Nothing is placed without a price.
 
   * Corners: match total, and each team's own corners, in every league
              (English, Scottish, Serie A, Bundesliga, La Liga, Ligue 1).
+  * Goals:   match Over 1.5 only, and only when the calibrated chance is at
+             GOALS_MIN_P (80%) or more - the line is priced short, so it is
+             only worth looking up where the model is very confident.
   * Cards:   match total, and each team's own cards (Over 1.5 and above only -
              Over 0.5 is priced far too short to ever have value), but ONLY
              in the leagues listed in CARD_LEAGUES. League One / League Two
@@ -32,7 +35,8 @@ calibrated probability is closest to TARGET_P (a fair price of about 1.4),
 and drops it if that is outside P_MIN..P_MAX. Very likely selections are
 priced too short to beat the bookmaker's margin; unlikely ones are too
 speculative to learn from. MAX_PER_DAY caps the list so the morning job stays
-short; the closest-to-target selections win the places.
+short. The cap works on whole games (all of a game's lines are kept together),
+best-scoring games first, and games with a qualifying Over 1.5 Goals line always rank first.
 
 ## Settling
 
@@ -58,8 +62,12 @@ CARD_LEAGUES = {"E0", "E1", "SC0", "I1", "D1", "SP1", "F1"}        # leagues whe
 TARGET_P = 0.70
 P_MIN, P_MAX = 0.50, 0.80
 WINDOW_DAYS = 2                           # today plus the next N days
-MAX_PER_DAY = 60                          # the dashboard lets you hide leagues, so the list can be long
+MAX_PER_DAY = 100                         # lines per day, filled with whole games, best-ranked first
 MIN_TEAM_CARD_LINE = 1.5
+GOALS_LINE = 1.5                          # match Over 1.5 goals, tracked as its own market
+GOALS_MIN_P = 0.80                        # only list it when the calibrated chance is at least this
+_METRIC_ORDER = {"goals": 0, "corners": 1, "cards": 2}   # order of the lines inside each game's box
+_SCOPE_ORDER = {"match": 0, "home": 1, "away": 2}
 ACTUALS_DAYS = 60
 
 # (statpack metric key, scope) -> where its over/under list lives in a fixture's predictions
@@ -115,21 +123,69 @@ def build_candidates(statpack: dict, calibration: dict | None, today: date) -> l
                         "n": (calibration or {}).get(market_key("football", metric, scope, "Over", line), {}).get("n", 0),
                         "_dist": abs(p - TARGET_P),
                     })
-    # Closest to the target price first, per day, then cap each day.
-    out.sort(key=lambda c: (c["iso"], c["_dist"]))
-    capped, per_day = [], {}
+    goals = []
+    for code, league in statpack.get("generated_leagues", {}).items():
+        if code not in LEAGUES:
+            continue
+        for fx in league.get("upcoming_fixtures", []):
+            d = _parse_date(fx.get("date", ""))
+            if d is None or not (today <= d <= last) or fx.get("low_sample") or fx.get("cross_league_data"):
+                continue
+            for ou in ((fx.get("predictions") or {}).get("goals") or {}).get("over_under") or []:
+                if ou["line"] != GOALS_LINE:
+                    continue
+                pick = {"sport": "football", "metric": "goals", "scope": "match",
+                        "direction": "Over", "line": GOALS_LINE, "confidence": ou["over"]}
+                p = calibrated_confidence(calibration, pick)
+                if p < GOALS_MIN_P:
+                    continue
+                goals.append({
+                    "id": f"fb|{fx['home_team']}|{fx['away_team']}|{fx['date']}|goals|match|{GOALS_LINE}",
+                    "league": code, "league_name": league.get("league_name", code),
+                    "home": fx["home_team"], "away": fx["away_team"],
+                    "date": fx["date"], "iso": d.isoformat(), "time": fx.get("time", ""),
+                    "metric": "goals", "scope": "match", "line": GOALS_LINE,
+                    "label": f"Match Over {GOALS_LINE} Goals",
+                    "p": round(p, 3), "raw": round(ou["over"], 3), "fair": round(1 / p, 2),
+                    "n": (calibration or {}).get(market_key("football", "goals", "match", "Over", GOALS_LINE), {}).get("n", 0),
+                    "_dist": 0.0,     # goals lines are few and wanted, so they always make the cut
+                })
+    out.extend(goals)
+    # Keep WHOLE games, never single lines. Per day, games are ranked and added
+    # (with all their lines) until the next game would take the day past
+    # MAX_PER_DAY lines. Games with a qualifying Over 1.5 Goals line go first
+    # (most confident first); the rest follow, highest game score first.
+    games: dict[tuple, list] = {}
     for c in out:
-        per_day[c["iso"]] = per_day.get(c["iso"], 0) + 1
-        if per_day[c["iso"]] <= MAX_PER_DAY:
-            capped.append(c)
+        games.setdefault((c["iso"], c["home"], c["away"]), []).append(c)
+
+    def rank(lines: list[dict]) -> tuple:
+        # Game score = sum over its lines of how close each is to the target chance
+        # (1.0 on target, 0 at 20+ points away). Rewards games with several strong
+        # lines, and does not favour games just because they have few lines.
+        g = [c for c in lines if c["metric"] == "goals"]
+        score = sum(max(0.0, 1 - c["_dist"] / 0.20) for c in lines if c["metric"] != "goals")
+        return (0, -g[0]["p"], -score) if g else (1, 0.0, -score)
+
+    capped, used, full = [], {}, set()
+    for key in sorted(games, key=lambda k: (k[0], rank(games[k]))):
+        iso = key[0]
+        if iso in full:
+            continue
+        lines = games[key]
+        if used.get(iso, 0) + len(lines) > MAX_PER_DAY:
+            full.add(iso)                 # stop at the first game that does not fit: strictly the best-ranked games
+            continue
+        used[iso] = used.get(iso, 0) + len(lines)
+        capped.extend(lines)
     for c in capped:
         del c["_dist"]
-    capped.sort(key=lambda c: (c["iso"], LEAGUE_ORDER.index(c["league"]) if c["league"] in LEAGUE_ORDER else 99, c["time"], c["home"], c["metric"], c["scope"]))
+    capped.sort(key=lambda c: (c["iso"], LEAGUE_ORDER.index(c["league"]) if c["league"] in LEAGUE_ORDER else 99, c["time"], c["home"], c["away"], _METRIC_ORDER.get(c["metric"], 9), _SCOPE_ORDER.get(c["scope"], 9)))
     return capped
 
 
 def build_actuals(data_dir: Path, today: date) -> dict:
-    """{ "Home|Away": [ {d: iso date, c: [home corners, away corners], k: [home cards, away cards]} ] }"""
+    """{ "Home|Away": [ {d: iso date, c: [home, away corners], k: [home, away cards], g: [home, away goals]} ] }"""
     since = today - timedelta(days=ACTUALS_DAYS)
     out: dict[str, list] = {}
     for (home, away), rows in _load_football_results(data_dir).items():
@@ -139,11 +195,12 @@ def build_actuals(data_dir: Path, today: date) -> dict:
                 continue
             try:
                 hc, ac = int(row["HC"]), int(row["AC"])
+                hg, ag = int(row["FTHG"]), int(row["FTAG"])
                 hk = int(row["HY"]) + 2 * int(row.get("HR") or 0)
                 ak = int(row["AY"]) + 2 * int(row.get("AR") or 0)
             except (KeyError, ValueError, TypeError):
                 continue
-            out.setdefault(f"{home}|{away}", []).append({"d": d.isoformat(), "c": [hc, ac], "k": [hk, ak]})
+            out.setdefault(f"{home}|{away}", []).append({"d": d.isoformat(), "c": [hc, ac], "k": [hk, ak], "g": [hg, ag]})
     return out
 
 
