@@ -2375,7 +2375,8 @@
       let best = null;
       list.forEach(r => { const delta = day(r.d) - day(b.iso); if (delta >= -7 && delta <= 45 && (!best || Math.abs(delta) < best.drift)) best = { r, drift: Math.abs(delta) }; });
       if (best) {
-        const arr = b.metric === "corners" ? best.r.c : best.r.k;
+        const arr = b.metric === "corners" ? best.r.c : b.metric === "goals" ? best.r.g : best.r.k;
+        if (!arr) return;
         const actual = b.scope === "home" ? arr[0] : b.scope === "away" ? arr[1] : arr[0] + arr[1];
         b.actual = actual;
         b.status = actual > b.line ? "won" : "lost";
@@ -2501,7 +2502,7 @@
     const lists = (pend.length ? `<div class="tr-section-title">Placed bets awaiting results</div>${pend.map(vfBetCard).join("")}` : "")
       + (done.length ? `<div class="tr-section-title">Settled bets</div>${doneShown.map(vfBetCard).join("")}${more}` : "");
 
-    mainEl.innerHTML = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two).</div>
+    mainEl.innerHTML = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident.</div>
       <div class="tr-summary" id="vf-head">${vfHeaderHtml()}</div>
       <div class="slip-summary"><div class="slip-line"><span>Stake per bet (£)</span><input class="slip-stake" inputmode="decimal" data-vf-set="stake" value="${vf.stake}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum edge (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
