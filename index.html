@@ -2338,6 +2338,7 @@
   if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 10, minEdge: 5, bets: [], prices: {}, hidden: [] };
   if (!Array.isArray(vf.hidden)) vf.hidden = [];
   if (!vf.prices || typeof vf.prices !== "object") vf.prices = {};
+  const VF_VOID_AFTER_DAYS = 21;
   let vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
   function vfSave() { slipSave(VF_STORE, vf); }
   const vfData = () => (typeof VALUE_FINDER_DATA !== "undefined" ? VALUE_FINDER_DATA : null);
@@ -2364,12 +2365,12 @@
     vfSave();
   }
 
-  // Settle pending bets from the results the pack carries; void ones with no result a week after the match.
+  // Settle pending bets from the results the pack carries; void ones with no result three weeks after the match (the results feed can lag for days, longer over Christmas).
   function vfSettle() {
     const d = vfData(); if (!d) return;
     const todayIso = new Date().toISOString().slice(0, 10);
     let changed = false;
-    vf.bets.filter(b => b.status === "pending" && b.iso <= todayIso).forEach(b => {
+    vf.bets.filter(b => (b.status === "pending" || b.status === "void") && !b.manual && b.iso <= todayIso).forEach(b => {
       const list = d.actuals[b.home + "|" + b.away] || [];
       const day = s => Date.parse(s + "T12:00:00Z") / 86400000;
       let best = null;
@@ -2382,7 +2383,7 @@
         b.status = actual > b.line ? "won" : "lost";
         b.returns = b.status === "won" ? Math.round(b.stake * b.odds * 100) / 100 : 0;
         b.settledAt = new Date().toISOString(); changed = true;
-      } else if (day(todayIso) - day(b.iso) > 7) {
+      } else if (b.status === "pending" && day(todayIso) - day(b.iso) > VF_VOID_AFTER_DAYS) {
         b.status = "void"; b.returns = b.stake; b.settledAt = new Date().toISOString(); changed = true;
       }
     });
@@ -2440,6 +2441,22 @@
     return `<span class="tr-chip-n">${vfKickedOff(c) ? "Kicked off" : "Value at " + fmtOdds(vfNeedOdds(c)) + " or better"}</span>`;
   }
 
+  // Manual settling, for when the results feed is behind: type the real number and the bet settles at once.
+  function vfManualHtml(b) {
+    if (b.status === "pending") {
+      const todayLocal = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      const noun = b.metric === "corners" ? "corners" : b.metric === "goals" ? "goals" : "cards";
+      const who = b.scope === "home" ? b.home : b.scope === "away" ? b.away : "Total";
+      const note = b.metric === "cards" ? " (yellow = 1, red = 2)" : "";
+      const entry = b.iso <= todayLocal
+        ? `<div class="tr-chip-n" style="margin:8px 0 4px">Feed not updated? Enter the result: ${escAttr(who)} ${noun}${note}</div>
+           <div class="bank-row" style="align-items:center;gap:8px"><input class="slip-odds" inputmode="numeric" placeholder="e.g. 9" data-vf-actual="${b.id}" style="width:80px;flex:none">
+           <button class="slip-btn" data-vf-settle="${b.id}">Settle</button><button class="slip-btn quiet" data-vf-void="${b.id}">Void</button></div>` : "";
+      return `${entry}<div class="slip-actions" style="margin:8px 0 0"><button class="slip-btn quiet" data-vf-del="${b.id}">Remove bet</button></div>`;
+    }
+    return b.manual ? `<div class="slip-actions" style="margin:8px 0 0"><span class="tr-chip-n" style="align-self:center">Entered by hand</span><button class="slip-btn quiet" data-vf-undo="${b.id}">Undo</button></div>` : "";
+  }
+
   function vfBetCard(b) {
     const pl = b.status === "pending" ? null : b.returns - b.stake;
     const chip = { pending: "PENDING", won: "WON", lost: "LOST", void: "VOID" }[b.status];
@@ -2449,7 +2466,7 @@
       <div class="tr-chip-n">${escAttr(b.home)} v ${escAttr(b.away)} &middot; ${escAttr(b.leagueName)} &middot; ${b.iso.split("-").reverse().join("/")}${b.time ? " " + b.time : ""}</div>
       <div class="slip-line" style="margin-top:6px"><span>${gbp(b.stake)} @ ${fmtOdds(b.odds)} <span class="tr-chip-n">(model ${Math.round(b.p * 100)}%, fair ${fmtOdds(b.fair)}, edge +${(b.edge * 100).toFixed(0)}%${b.actual != null ? ", actual " + b.actual : ""})</span></span>
         <span>${pl == null ? `<span class="tr-chip-n">to return ${gbp(b.stake * b.odds)}</span>` : `<b class="${pl > 0 ? "pct-hi" : pl < 0 ? "pct-lo" : ""}">${gbpSigned(pl)}</b>`}</span></div>
-      ${b.status === "pending" ? `<div class="slip-actions" style="margin:8px 0 0"><button class="slip-btn quiet" data-vf-del="${b.id}">Remove bet</button></div>` : ""}</div>`;
+      ${vfManualHtml(b)}</div>`;
   }
 
   function renderValueFinder() {
@@ -2547,6 +2564,23 @@
       vfSave(); keepScroll();
     });
     on("[data-vf-del]", el => { vf.bets = vf.bets.filter(b => b.id !== Number(el.dataset.vfDel)); vfSave(); keepScroll(); });
+    on("[data-vf-settle]", el => {
+      const b = vf.bets.find(x => x.id === Number(el.dataset.vfSettle)); if (!b) return;
+      const inp = mainEl.querySelector(`[data-vf-actual="${b.id}"]`);
+      const v = inp ? Number(String(inp.value).trim()) : NaN;
+      if (!inp || String(inp.value).trim() === "" || !Number.isInteger(v) || v < 0 || v > 99) { if (inp) { inp.style.borderColor = "var(--red)"; inp.focus(); } return; }
+      b.actual = v; b.status = v > b.line ? "won" : "lost"; b.manual = true;
+      b.returns = b.status === "won" ? Math.round(b.stake * b.odds * 100) / 100 : 0;
+      b.settledAt = new Date().toISOString(); vfSave(); keepScroll(); buildTabs();
+    });
+    on("[data-vf-void]", el => {
+      const b = vf.bets.find(x => x.id === Number(el.dataset.vfVoid)); if (!b) return;
+      b.status = "void"; b.returns = b.stake; b.manual = true; b.settledAt = new Date().toISOString(); vfSave(); keepScroll(); buildTabs();
+    });
+    on("[data-vf-undo]", el => {
+      const b = vf.bets.find(x => x.id === Number(el.dataset.vfUndo)); if (!b) return;
+      b.status = "pending"; b.returns = null; b.settledAt = null; delete b.actual; delete b.manual; vfSave(); keepScroll(); buildTabs();
+    });
     on("[data-vf-more]", () => { vfShowAllSettled = !vfShowAllSettled; keepScroll(); });
     on("[data-vf-copy]", async el => {
       const text = JSON.stringify(vf);
