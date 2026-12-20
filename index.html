@@ -2337,6 +2337,7 @@
   let vf = slipLoad(VF_STORE, null);
   if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 10, minEdge: 5, bets: [], prices: {}, hidden: [] };
   if (!Array.isArray(vf.hidden)) vf.hidden = [];
+  if (vf.view !== "bets") vf.view = "price";
   if (!vf.prices || typeof vf.prices !== "object") vf.prices = {};
   const VF_VOID_AFTER_DAYS = 21;
   let vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
@@ -2519,13 +2520,16 @@
     const lists = (pend.length ? `<div class="tr-section-title">Placed bets awaiting results</div>${pend.map(vfBetCard).join("")}` : "")
       + (done.length ? `<div class="tr-section-title">Settled bets</div>${doneShown.map(vfBetCard).join("")}${more}` : "");
 
-    mainEl.innerHTML = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident.</div>
-      <div class="tr-summary" id="vf-head">${vfHeaderHtml()}</div>
+    const nPend = vf.bets.filter(b => b.status === "pending").length;
+    const viewToggle = `<div class="tr-sport-toggle" style="padding-bottom:6px">${[["price", "Prices to enter"], ["bets", `Placed bets &amp; results (${vf.bets.length})`]]
+      .map(([k, n]) => `<a data-vf-view="${k}" class="${vf.view === k ? "tr-sport-active" : ""}">${n}</a>`).join("")}</div>`;
+    const priceView = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident.</div>
       <div class="slip-summary"><div class="slip-line"><span>Stake per bet (£)</span><input class="slip-stake" inputmode="decimal" data-vf-set="stake" value="${vf.stake}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum edge (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
         <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Changes apply to prices you enter from now on.</div></div>
       ${stale}${chips}
-      ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}
+      ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}`;
+    const betsView = `${vf.bets.length ? "" : `<div class="empty">No bets yet. A bet appears here when a price you enter beats the model's fair odds by the minimum edge.</div>`}
       ${statsTable}${lists}
       <div class="tr-section-title">Backup and reset</div>
       <div class="slip-actions"><button class="slip-btn quiet" data-vf-copy>Copy backup</button><button class="slip-btn quiet" data-vf-restore-toggle>Restore from backup</button>
@@ -2534,6 +2538,7 @@
         <div class="slip-actions"><button class="slip-btn primary" data-vf-restore>Restore</button></div></div>
       ${vfBackupText ? `<textarea class="slip-name" id="vf-backup-text" rows="6" readonly></textarea><div class="slip-note">Your clipboard is blocked here, so the backup is shown above. Touch and hold in the box, choose Select all, then Copy.</div>` : ""}
       <div class="slip-note">Bets and prices are stored in this browser on this device only. Copy a backup now and then.</div>`;
+    mainEl.innerHTML = `<div class="tr-summary" id="vf-head">${vfHeaderHtml()}</div>${viewToggle}${vf.view === "bets" ? betsView : priceView}`;
     bindValueFinder();
   }
 
@@ -2558,6 +2563,7 @@
     }));
     const on = (sel, fn) => mainEl.querySelectorAll(sel).forEach(el => el.addEventListener("click", () => fn(el)));
     const keepScroll = () => { const y = window.scrollY; renderValueFinder(); window.scrollTo(0, y); };
+    on("[data-vf-view]", el => { vf.view = el.dataset.vfView; vfSave(); renderValueFinder(); window.scrollTo(0, 0); });
     on("[data-vf-league]", el => {
       const code = el.dataset.vfLeague;
       vf.hidden = vf.hidden.includes(code) ? vf.hidden.filter(x => x !== code) : [...vf.hidden, code];
@@ -2596,7 +2602,7 @@
       } catch (e) { alert("That doesn't look like a backup."); }
     });
     on("[data-vf-reset]", () => {
-      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden }; vfSave(); vfResetArmed = false; }
+      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view }; vfSave(); vfResetArmed = false; }
       else vfResetArmed = true;
       renderValueFinder();
     });
