@@ -1,8 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401910145,19/12/2026,23:00,2026-12-19 23:00,30,Charlotte Hornets,22,Portland Trail Blazers,2
-401910146,20/12/2026,00:00,2026-12-20 00:00,1,Atlanta Hawks,19,Orlando Magic,2
-401910147,20/12/2026,01:00,2026-12-20 01:00,6,Dallas Mavericks,4,Chicago Bulls,2
-401910148,20/12/2026,02:00,2026-12-20 02:00,7,Denver Nuggets,13,Los Angeles Lakers,2
 401910149,20/12/2026,20:00,2026-12-20 20:00,17,Brooklyn Nets,27,Washington Wizards,2
 401910150,20/12/2026,20:30,2026-12-20 20:30,28,Toronto Raptors,10,Houston Rockets,2
 401910151,20/12/2026,21:00,2026-12-20 21:00,29,Memphis Grizzlies,21,Phoenix Suns,2
@@ -26,3 +22,18 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910169,23/12/2026,00:00,2026-12-23 00:00,27,Washington Wizards,28,Toronto Raptors,2
 401910170,23/12/2026,01:00,2026-12-23 01:00,25,Oklahoma City Thunder,8,Detroit Pistons,2
 401910171,23/12/2026,03:30,2026-12-23 03:30,9,Golden State Warriors,6,Dallas Mavericks,2
+401910172,24/12/2026,00:00,2026-12-24 00:00,1,Atlanta Hawks,8,Detroit Pistons,2
+401910173,24/12/2026,00:00,2026-12-24 00:00,19,Orlando Magic,30,Charlotte Hornets,2
+401910174,24/12/2026,00:00,2026-12-24 00:00,27,Washington Wizards,5,Cleveland Cavaliers,2
+401910175,24/12/2026,00:30,2026-12-24 00:30,2,Boston Celtics,22,Portland Trail Blazers,2
+401910176,24/12/2026,00:30,2026-12-24 00:30,17,Brooklyn Nets,24,San Antonio Spurs,2
+401910177,24/12/2026,00:30,2026-12-24 00:30,14,Miami Heat,4,Chicago Bulls,2
+401910178,24/12/2026,00:30,2026-12-24 00:30,18,New York Knicks,26,Utah Jazz,2
+401910179,24/12/2026,00:30,2026-12-24 00:30,20,Philadelphia 76ers,10,Houston Rockets,2
+401910180,24/12/2026,01:00,2026-12-24 01:00,29,Memphis Grizzlies,28,Toronto Raptors,2
+401910181,24/12/2026,01:00,2026-12-24 01:00,15,Milwaukee Bucks,16,Minnesota Timberwolves,2
+401910182,24/12/2026,01:00,2026-12-24 01:00,3,New Orleans Pelicans,25,Oklahoma City Thunder,2
+401910183,24/12/2026,02:00,2026-12-24 02:00,21,Phoenix Suns,11,Indiana Pacers,2
+401910184,24/12/2026,03:00,2026-12-24 03:00,13,Los Angeles Lakers,7,Denver Nuggets,2
+401910185,24/12/2026,03:00,2026-12-24 03:00,23,Sacramento Kings,6,Dallas Mavericks,2
+401910186,24/12/2026,03:30,2026-12-24 03:30,12,LA Clippers,9,Golden State Warriors,2
