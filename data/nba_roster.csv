@@ -50,6 +50,7 @@ athlete_id,player,team_id,team
 5105854,Braden Smith,11,Indiana Pacers
 4278355,Obi Toppin,11,Indiana Pacers
 5106060,Jarace Walker,11,Indiana Pacers
+4683935,Blake Wesley,11,Indiana Pacers
 4017837,Ivica Zubac,11,Indiana Pacers
 6580,Bradley Beal,12,LA Clippers
 4845363,Cam Christie,12,LA Clippers
@@ -68,7 +69,6 @@ athlete_id,player,team_id,team
 4702352,Kobe Sanders,12,LA Clippers
 4065778,Max Strus,12,LA Clippers
 5254165,Keaton Wagler,12,LA Clippers
-4683935,Blake Wesley,12,LA Clippers
 5113969,Cameron Carr,13,Los Angeles Lakers
 5105817,Carson Cooper,13,Los Angeles Lakers
 3945274,Luka Doncic,13,Los Angeles Lakers
@@ -357,6 +357,7 @@ athlete_id,player,team_id,team
 4432737,Jaden Bradley,28,Toronto Raptors
 5149115,Allen Graves,28,Toronto Raptors
 4431684,Trayce Jackson-Davis,28,Toronto Raptors
+4279143,Tyreke Key,28,Toronto Raptors
 6450,Kawhi Leonard,28,Toronto Raptors
 4702656,Alijah Martin,28,Toronto Raptors
 4411057,Kevin McCullar Jr.,28,Toronto Raptors
