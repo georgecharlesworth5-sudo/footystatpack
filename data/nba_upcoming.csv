@@ -1,14 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401910159,22/12/2026,00:00,2026-12-22 00:00,30,Charlotte Hornets,20,Philadelphia 76ers,2
-401910160,22/12/2026,00:00,2026-12-22 00:00,5,Cleveland Cavaliers,18,New York Knicks,2
-401910161,22/12/2026,00:00,2026-12-22 00:00,19,Orlando Magic,23,Sacramento Kings,2
-401910162,22/12/2026,00:30,2026-12-22 00:30,17,Brooklyn Nets,22,Portland Trail Blazers,2
-401910163,22/12/2026,00:30,2026-12-22 00:30,14,Miami Heat,4,Chicago Bulls,2
-401910164,22/12/2026,01:00,2026-12-22 01:00,16,Minnesota Timberwolves,21,Phoenix Suns,2
-401910165,22/12/2026,01:00,2026-12-22 01:00,3,New Orleans Pelicans,29,Memphis Grizzlies,2
-401910166,22/12/2026,01:00,2026-12-22 01:00,24,San Antonio Spurs,15,Milwaukee Bucks,2
-401910167,22/12/2026,03:00,2026-12-22 03:00,13,Los Angeles Lakers,11,Indiana Pacers,2
-401910168,22/12/2026,03:30,2026-12-22 03:30,12,LA Clippers,7,Denver Nuggets,2
 401910169,23/12/2026,00:00,2026-12-23 00:00,27,Washington Wizards,28,Toronto Raptors,2
 401910170,23/12/2026,01:00,2026-12-23 01:00,25,Oklahoma City Thunder,8,Detroit Pistons,2
 401910171,23/12/2026,03:30,2026-12-23 03:30,9,Golden State Warriors,6,Dallas Mavericks,2
@@ -29,3 +19,6 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910186,24/12/2026,03:30,2026-12-24 03:30,12,LA Clippers,9,Golden State Warriors,2
 401909097,25/12/2026,17:00,2026-12-25 17:00,18,New York Knicks,24,San Antonio Spurs,2
 401909098,25/12/2026,19:30,2026-12-25 19:30,2,Boston Celtics,14,Miami Heat,2
+401909099,25/12/2026,22:00,2026-12-25 22:00,13,Los Angeles Lakers,20,Philadelphia 76ers,2
+401909100,26/12/2026,01:00,2026-12-26 01:00,16,Minnesota Timberwolves,25,Oklahoma City Thunder,2
+401909101,26/12/2026,03:30,2026-12-26 03:30,9,Golden State Warriors,7,Denver Nuggets,2
