@@ -2510,8 +2510,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.277,
-            "away_win": 0.723
+            "home_win": 0.273,
+            "away_win": 0.727
           },
           "total_over_under": [
             {
@@ -2857,8 +2857,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.62,
-            "away_win": 0.38
+            "home_win": 0.611,
+            "away_win": 0.389
           },
           "total_over_under": [
             {
@@ -2875,14 +2875,8 @@
             },
             {
               "line": 48.5,
-              "over": 0.571,
-              "under": 0.429,
-              "expected": 51.0
-            },
-            {
-              "line": 49.5,
-              "over": 0.512,
-              "under": 0.488,
+              "over": 0.529,
+              "under": 0.471,
               "expected": 51.0
             }
           ],
@@ -3204,8 +3198,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.432,
-            "away_win": 0.568
+            "home_win": 0.433,
+            "away_win": 0.567
           },
           "total_over_under": [
             {
@@ -3228,8 +3222,8 @@
             },
             {
               "line": 52.5,
-              "over": 0.489,
-              "under": 0.511,
+              "over": 0.497,
+              "under": 0.503,
               "expected": 50.2
             }
           ],
@@ -3551,8 +3545,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.62,
-            "away_win": 0.38
+            "home_win": 0.617,
+            "away_win": 0.383
           },
           "total_over_under": [
             {
@@ -3892,8 +3886,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.371,
-            "away_win": 0.629
+            "home_win": 0.372,
+            "away_win": 0.628
           },
           "total_over_under": [
             {
@@ -3916,8 +3910,8 @@
             },
             {
               "line": 53.5,
-              "over": 0.51,
-              "under": 0.49,
+              "over": 0.52,
+              "under": 0.48,
               "expected": 45.6
             }
           ],
@@ -4933,8 +4927,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.493,
-            "away_win": 0.507
+            "home_win": 0.495,
+            "away_win": 0.505
           },
           "total_over_under": [
             {
@@ -5274,8 +5268,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.371,
-            "away_win": 0.629
+            "home_win": 0.381,
+            "away_win": 0.619
           },
           "total_over_under": [
             {
@@ -5962,8 +5956,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.516,
-            "away_win": 0.484
+            "home_win": 0.52,
+            "away_win": 0.48
           },
           "total_over_under": [
             {
@@ -6303,8 +6297,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.453,
-            "away_win": 0.547
+            "home_win": 0.454,
+            "away_win": 0.546
           },
           "total_over_under": [
             {
@@ -6315,8 +6309,8 @@
             },
             {
               "line": 42.5,
-              "over": 0.512,
-              "under": 0.488,
+              "over": 0.52,
+              "under": 0.48,
               "expected": 46.2
             },
             {
@@ -6650,8 +6644,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.542,
-            "away_win": 0.458
+            "home_win": 0.539,
+            "away_win": 0.461
           },
           "total_over_under": [
             {
@@ -6997,8 +6991,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.423,
-            "away_win": 0.577
+            "home_win": 0.415,
+            "away_win": 0.585
           },
           "total_over_under": [
             {
@@ -7014,9 +7008,9 @@
               "expected": 45.3
             },
             {
-              "line": 47.5,
-              "over": 0.481,
-              "under": 0.519,
+              "line": 46.5,
+              "over": 0.52,
+              "under": 0.48,
               "expected": 45.3
             },
             {
@@ -7344,8 +7338,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.32,
-            "away_win": 0.68
+            "home_win": 0.319,
+            "away_win": 0.681
           },
           "total_over_under": [
             {
@@ -7368,8 +7362,8 @@
             },
             {
               "line": 54.5,
-              "over": 0.512,
-              "under": 0.488,
+              "over": 0.51,
+              "under": 0.49,
               "expected": 51.3
             }
           ],
@@ -7691,8 +7685,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.686,
-            "away_win": 0.314
+            "home_win": 0.678,
+            "away_win": 0.322
           },
           "total_over_under": [
             {
@@ -7714,9 +7708,9 @@
               "expected": 49.1
             },
             {
-              "line": 49.5,
-              "over": 0.508,
-              "under": 0.492,
+              "line": 50.5,
+              "over": 0.487,
+              "under": 0.513,
               "expected": 49.1
             }
           ],
@@ -8038,8 +8032,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.729,
-            "away_win": 0.271
+            "home_win": 0.715,
+            "away_win": 0.285
           },
           "total_over_under": [
             {
@@ -8061,7 +8055,7 @@
               "expected": 50.8
             },
             {
-              "line": 51.5,
+              "line": 50.5,
               "over": 0.5,
               "under": 0.5,
               "expected": 50.8
@@ -8385,8 +8379,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.495,
-            "away_win": 0.505
+            "home_win": 0.49,
+            "away_win": 0.51
           },
           "total_over_under": [
             {
@@ -8397,8 +8391,14 @@
             },
             {
               "line": 44.5,
-              "over": 0.533,
-              "under": 0.467,
+              "over": 0.555,
+              "under": 0.445,
+              "expected": 46.5
+            },
+            {
+              "line": 45.5,
+              "over": 0.49,
+              "under": 0.51,
               "expected": 46.5
             },
             {
@@ -8726,8 +8726,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.382,
-            "away_win": 0.618
+            "home_win": 0.389,
+            "away_win": 0.611
           },
           "total_over_under": [
             {
@@ -8738,8 +8738,14 @@
             },
             {
               "line": 44.5,
-              "over": 0.57,
-              "under": 0.43,
+              "over": 0.629,
+              "under": 0.371,
+              "expected": 49.1
+            },
+            {
+              "line": 46.5,
+              "over": 0.5,
+              "under": 0.5,
               "expected": 49.1
             },
             {
@@ -9067,8 +9073,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.638,
-            "away_win": 0.362
+            "home_win": 0.635,
+            "away_win": 0.365
           },
           "total_over_under": [
             {
@@ -9408,8 +9414,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.55,
-            "away_win": 0.45
+            "home_win": 0.558,
+            "away_win": 0.442
           },
           "total_over_under": [
             {
@@ -9755,8 +9761,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.785,
-            "away_win": 0.215
+            "home_win": 0.779,
+            "away_win": 0.221
           },
           "total_over_under": [
             {
@@ -9773,8 +9779,8 @@
             },
             {
               "line": 46.5,
-              "over": 0.5,
-              "under": 0.5,
+              "over": 0.501,
+              "under": 0.499,
               "expected": 42.7
             },
             {
@@ -10102,8 +10108,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.263,
-            "away_win": 0.737
+            "home_win": 0.277,
+            "away_win": 0.723
           },
           "total_over_under": [
             {
@@ -10119,9 +10125,9 @@
               "expected": 43.3
             },
             {
-              "line": 46.5,
-              "over": 0.489,
-              "under": 0.511,
+              "line": 45.5,
+              "over": 0.5,
+              "under": 0.5,
               "expected": 43.3
             },
             {
@@ -10449,8 +10455,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.121,
-            "away_win": 0.879
+            "home_win": 0.127,
+            "away_win": 0.873
           },
           "total_over_under": [
             {
@@ -10466,9 +10472,9 @@
               "expected": 47.3
             },
             {
-              "line": 47.5,
-              "over": 0.5,
-              "under": 0.5,
+              "line": 46.5,
+              "over": 0.499,
+              "under": 0.501,
               "expected": 47.3
             },
             {
@@ -10796,12 +10802,12 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.423,
-            "away_win": 0.577
+            "home_win": 0.442,
+            "away_win": 0.558
           },
           "total_over_under": [
             {
-              "line": 38.5,
+              "line": 39.5,
               "over": 0.5,
               "under": 0.5,
               "expected": 45.7
@@ -11143,8 +11149,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.417,
-            "away_win": 0.583
+            "home_win": 0.414,
+            "away_win": 0.586
           },
           "total_over_under": [
             {
@@ -11155,8 +11161,8 @@
             },
             {
               "line": 42.5,
-              "over": 0.511,
-              "under": 0.489,
+              "over": 0.5,
+              "under": 0.5,
               "expected": 40.3
             },
             {
@@ -11490,8 +11496,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.384,
-            "away_win": 0.616
+            "home_win": 0.391,
+            "away_win": 0.609
           },
           "total_over_under": [
             {
@@ -11502,8 +11508,8 @@
             },
             {
               "line": 42.5,
-              "over": 0.511,
-              "under": 0.489,
+              "over": 0.5,
+              "under": 0.5,
               "expected": 44.2
             },
             {
@@ -11837,14 +11843,20 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.469,
-            "away_win": 0.531
+            "home_win": 0.451,
+            "away_win": 0.549
           },
           "total_over_under": [
             {
               "line": 40.5,
-              "over": 0.535,
-              "under": 0.465,
+              "over": 0.56,
+              "under": 0.44,
+              "expected": 42.6
+            },
+            {
+              "line": 41.5,
+              "over": 0.5,
+              "under": 0.5,
               "expected": 42.6
             },
             {
@@ -12178,8 +12190,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.42,
-            "away_win": 0.58
+            "home_win": 0.414,
+            "away_win": 0.586
           },
           "total_over_under": [
             {
@@ -12196,8 +12208,8 @@
             },
             {
               "line": 45.5,
-              "over": 0.5,
-              "under": 0.5,
+              "over": 0.501,
+              "under": 0.499,
               "expected": 51.4
             },
             {
@@ -12525,8 +12537,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.61,
-            "away_win": 0.39
+            "home_win": 0.594,
+            "away_win": 0.406
           },
           "total_over_under": [
             {
@@ -12548,9 +12560,9 @@
               "expected": 52.5
             },
             {
-              "line": 53.5,
-              "over": 0.5,
-              "under": 0.5,
+              "line": 52.5,
+              "over": 0.499,
+              "under": 0.501,
               "expected": 52.5
             }
           ],
@@ -12872,8 +12884,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.897,
-            "away_win": 0.103
+            "home_win": 0.898,
+            "away_win": 0.102
           },
           "total_over_under": [
             {
@@ -12889,7 +12901,7 @@
               "expected": 51.0
             },
             {
-              "line": 45.5,
+              "line": 46.5,
               "over": 0.5,
               "under": 0.5,
               "expected": 51.0
@@ -13219,8 +13231,8 @@
             ]
           },
           "moneyline": {
-            "home_win": 0.604,
-            "away_win": 0.396
+            "home_win": 0.605,
+            "away_win": 0.395
           },
           "total_over_under": [
             {
@@ -13236,9 +13248,9 @@
               "expected": 44.6
             },
             {
-              "line": 45.5,
-              "over": 0.5,
-              "under": 0.5,
+              "line": 46.5,
+              "over": 0.501,
+              "under": 0.499,
               "expected": 44.6
             },
             {
