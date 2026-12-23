@@ -2342,7 +2342,7 @@
   if (!Array.isArray(vf.paper)) vf.paper = [];
   if (vf.stakeVersion !== 2) { vf.stake = 20; vf.stakeVersion = 2; slipSave(VF_STORE, vf); }   // one-off: default stake is now 20 (placed bets keep the stake they were made at)
   const VF_VOID_AFTER_DAYS = 21;
-  let vfShowAllPaper = false, vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
+  let vfCsvText = "", vfShowAllPaper = false, vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
   function vfSave() { slipSave(VF_STORE, vf); }
   const vfData = () => (typeof VALUE_FINDER_DATA !== "undefined" ? VALUE_FINDER_DATA : null);
   const vfThreshold = c => vf.minEdge / 100 + (c.metric === "corners" && c.scope === "match" ? VF_MATCH_CORNERS_EXTRA_EDGE : 0);
@@ -2496,6 +2496,18 @@
       ${vfManualHtml(b)}</div>`;
   }
 
+  // One row per priced selection (placed bets and paper selections), for analysis outside the browser.
+  function vfCsv() {
+    const cols = ["kind", "entered_at", "match_date", "kick_off", "league", "home", "away", "market", "scope", "line", "label", "model_p", "fair_odds",
+      "price_entered", "edge", "stake", "status", "actual", "returns", "settled_at", "settled_by", "game_id"];
+    const q = v => { const s = v == null ? "" : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+    const row = (kind, b) => [kind, b.placedAt, b.iso, b.time, b.leagueName, b.home, b.away, b.metric, b.scope, b.line, b.label, b.p, b.fair,
+      b.odds, b.edge == null ? "" : Math.round(b.edge * 10000) / 10000, b.stake, b.status, b.actual, b.returns, b.settledAt, b.manual ? "hand" : "feed", b.gid];
+    const rows = [...vf.bets.map(b => row("bet", b)), ...vf.paper.map(b => row("paper", b))].sort((a, b) => String(a[2]).localeCompare(String(b[2])) || String(a[3]).localeCompare(String(b[3])));
+    return [cols, ...rows].map(r => r.map(q).join(",")).join("\n") + "\n";
+  }
+  const vfRowCount = () => vf.bets.length + vf.paper.length;
+
   function vfPaperRow(b) {
     const pl = b.status === "won" ? b.returns - b.stake : b.status === "lost" ? -b.stake : null;
     const chip = { pending: "PENDING", won: "WOULD HAVE WON", lost: "WOULD HAVE LOST", void: "VOID" }[b.status];
@@ -2577,6 +2589,10 @@
       ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}`;
     const betsView = `${vf.bets.length ? "" : `<div class="empty">No bets yet. A bet appears here when a price you enter beats the model's fair odds by the minimum edge.</div>`}
       ${statsTable}${lists}${paperHtml}
+      <div class="tr-section-title">Export for analysis</div>
+      <div class="slip-actions"><button class="slip-btn primary" data-vf-csv>Download CSV</button><button class="slip-btn quiet" data-vf-csv-copy>Copy CSV</button></div>
+      <div class="slip-note">${vfRowCount()} row${vfRowCount() === 1 ? "" : "s"} (placed bets and paper selections).${vf.lastExport ? ` Last exported ${new Date(vf.lastExport).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}.` : " Not exported yet."} Send the file to Claude every week or so, so the results can be analysed.</div>
+      ${vfCsvText ? `<textarea class="slip-name" id="vf-csv-text" rows="6" readonly></textarea><div class="slip-note">Your clipboard is blocked here, so the CSV is shown above. Touch and hold in the box, choose Select all, then Copy.</div>` : ""}
       <div class="tr-section-title">Backup and reset</div>
       <div class="slip-actions"><button class="slip-btn quiet" data-vf-copy>Copy backup</button><button class="slip-btn quiet" data-vf-restore-toggle>Restore from backup</button>
         <button class="slip-btn quiet" data-vf-reset>${vfResetArmed ? "Tap again to reset everything" : "Reset model bankroll"}</button></div>
@@ -2592,6 +2608,7 @@
     const d = vfData(), byId = {};
     (d ? d.candidates : []).forEach(c => { byId[c.id] = c; });
     const bb = mainEl.querySelector("#vf-backup-text"); if (bb) bb.value = vfBackupText;
+    const cb = mainEl.querySelector("#vf-csv-text"); if (cb) cb.value = vfCsvText;
     const refresh = () => {
       const h = mainEl.querySelector("#vf-head"); if (h) h.innerHTML = vfHeaderHtml();
       mainEl.querySelectorAll("[data-vf-row]").forEach(r => { const c = byId[r.dataset.vfRow], s = r.querySelector(".vf-status"); if (c && s) s.innerHTML = vfRowStatus(c); });
@@ -2634,6 +2651,20 @@
       b.status = "pending"; b.returns = null; b.settledAt = null; delete b.actual; delete b.manual; vfSave(); keepScroll(); buildTabs();
     });
     on("[data-vf-more]", () => { vfShowAllSettled = !vfShowAllSettled; keepScroll(); });
+    on("[data-vf-csv]", () => {
+      const text = vfCsv();
+      try {
+        const url = URL.createObjectURL(new Blob([text], { type: "text/csv" }));
+        const a = document.createElement("a"); a.href = url; a.download = "value_finder_" + new Date().toISOString().slice(0, 10) + ".csv";
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
+        vf.lastExport = new Date().toISOString(); vfSave(); keepScroll();
+      } catch (e) { vfCsvText = text; renderValueFinder(); }
+    });
+    on("[data-vf-csv-copy]", async el => {
+      const text = vfCsv();
+      try { await navigator.clipboard.writeText(text); vf.lastExport = new Date().toISOString(); vfSave(); const o = el.textContent; el.textContent = "Copied"; setTimeout(() => { el.textContent = o; }, 1500); }
+      catch (e) { vfCsvText = text; renderValueFinder(); const box = mainEl.querySelector("#vf-csv-text"); if (box) { box.focus(); box.select(); } }
+    });
     on("[data-vf-paper-more]", () => { vfShowAllPaper = !vfShowAllPaper; keepScroll(); });
     on("[data-vf-copy]", async el => {
       const text = JSON.stringify(vf);
