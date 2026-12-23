@@ -2335,12 +2335,14 @@
   const VF_STORE = "modelBankroll";
   const VF_MATCH_CORNERS_EXTRA_EDGE = 0.05;   // match corners has run ~5 points overconfident, so it needs more
   let vf = slipLoad(VF_STORE, null);
-  if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 10, minEdge: 5, bets: [], prices: {}, hidden: [] };
+  if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 20, minEdge: 5, bets: [], prices: {}, hidden: [], paper: [], stakeVersion: 2 };
   if (!Array.isArray(vf.hidden)) vf.hidden = [];
   if (vf.view !== "bets") vf.view = "price";
   if (!vf.prices || typeof vf.prices !== "object") vf.prices = {};
+  if (!Array.isArray(vf.paper)) vf.paper = [];
+  if (vf.stakeVersion !== 2) { vf.stake = 20; vf.stakeVersion = 2; slipSave(VF_STORE, vf); }   // one-off: default stake is now 20 (placed bets keep the stake they were made at)
   const VF_VOID_AFTER_DAYS = 21;
-  let vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
+  let vfShowAllPaper = false, vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
   function vfSave() { slipSave(VF_STORE, vf); }
   const vfData = () => (typeof VALUE_FINDER_DATA !== "undefined" ? VALUE_FINDER_DATA : null);
   const vfThreshold = c => vf.minEdge / 100 + (c.metric === "corners" && c.scope === "match" ? VF_MATCH_CORNERS_EXTRA_EDGE : 0);
@@ -2353,15 +2355,27 @@
     const clean = String(text || "").trim();
     if (clean) vf.prices[c.id] = clean; else delete vf.prices[c.id];
     const odds = parseOdds(clean), existing = vf.bets.find(b => b.candId === c.id);
+    const paperIdx = vf.paper.findIndex(x => x.candId === c.id);
+    const base = () => ({ candId: c.id, label: c.label, league: c.league, leagueName: c.league_name, gid: c.gid || null,
+      home: c.home, away: c.away, iso: c.iso, time: c.time, metric: c.metric, scope: c.scope, line: c.line, p: c.p, fair: c.fair });
+    const dropPaper = () => { if (paperIdx >= 0 && vf.paper[paperIdx].status === "pending") vf.paper.splice(paperIdx, 1); };
     if (odds != null && c.p * odds - 1 >= vfThreshold(c)) {
       if (existing) { if (existing.status === "pending") { existing.odds = odds; existing.edge = c.p * odds - 1; } }
       else if (!vfKickedOff(c) && vfCash() >= vf.stake) {
-        vf.bets.push({ id: Date.now() + Math.floor(Math.random() * 1000), candId: c.id, label: c.label, league: c.league, leagueName: c.league_name,
-          home: c.home, away: c.away, iso: c.iso, time: c.time, metric: c.metric, scope: c.scope, line: c.line, p: c.p, fair: c.fair,
+        vf.bets.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...base(),
           odds, edge: c.p * odds - 1, stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
+        dropPaper();
       }
-    } else if (existing && existing.status === "pending") {
-      vf.bets = vf.bets.filter(b => b !== existing);        // price corrected or cleared: no longer a value bet
+    } else {
+      if (existing && existing.status === "pending") vf.bets = vf.bets.filter(b => b !== existing);   // price corrected or cleared: no longer a value bet
+      if (odds == null) dropPaper();
+      else if (!existing || existing.status === "pending") {
+        // Priced but not good enough to bet: keep it as a PAPER selection, settled and counted like a bet but with no money
+        // behind it, so the results can show whether the near-value prices were worth taking.
+        if (paperIdx >= 0) { const x = vf.paper[paperIdx]; if (x.status === "pending") { x.odds = odds; x.edge = c.p * odds - 1; } }
+        else if (!vfKickedOff(c)) vf.paper.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...base(), odds, edge: c.p * odds - 1,
+          stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
+      }
     }
     vfSave();
   }
@@ -2370,14 +2384,15 @@
   function vfSettle() {
     const d = vfData(); if (!d) return;
     const todayIso = new Date().toISOString().slice(0, 10);
+    const day = s => Date.parse(s + "T12:00:00Z") / 86400000;
     let changed = false;
-    vf.bets.filter(b => (b.status === "pending" || b.status === "void") && !b.manual && b.iso <= todayIso).forEach(b => {
+    const settleOne = b => {
       const list = d.actuals[b.home + "|" + b.away] || [];
-      const day = s => Date.parse(s + "T12:00:00Z") / 86400000;
       let best = null;
-      list.forEach(r => { const delta = day(r.d) - day(b.iso); if (delta >= -7 && delta <= 45 && (!best || Math.abs(delta) < best.drift)) best = { r, drift: Math.abs(delta) }; });
+      if (b.gid) best = (list.find(r => r.gid === b.gid) || null) && { r: list.find(r => r.gid === b.gid) };
+      else list.forEach(r => { const delta = day(r.d) - day(b.iso); if (delta >= -7 && delta <= 45 && (!best || Math.abs(delta) < best.drift)) best = { r, drift: Math.abs(delta) }; });
       if (best) {
-        const arr = b.metric === "corners" ? best.r.c : b.metric === "goals" ? best.r.g : best.r.k;
+        const arr = b.metric === "corners" ? best.r.c : b.metric === "goals" ? best.r.g : b.metric === "points" ? best.r.p : best.r.k;
         if (!arr) return;
         const actual = b.scope === "home" ? arr[0] : b.scope === "away" ? arr[1] : arr[0] + arr[1];
         b.actual = actual;
@@ -2387,7 +2402,9 @@
       } else if (b.status === "pending" && day(todayIso) - day(b.iso) > VF_VOID_AFTER_DAYS) {
         b.status = "void"; b.returns = b.stake; b.settledAt = new Date().toISOString(); changed = true;
       }
-    });
+    };
+    vf.bets.filter(b => (b.status === "pending" || b.status === "void") && !b.manual && b.iso <= todayIso).forEach(settleOne);
+    vf.paper.filter(b => (b.status === "pending" || b.status === "void") && b.iso <= todayIso).forEach(settleOne);
     if (changed) vfSave();
   }
 
@@ -2402,11 +2419,18 @@
     };
     const names = [...new Set(settled.map(vfGroupName))].sort();
     const bands = [["Edge under 10%", b => b.edge < 0.10], ["Edge 10-20%", b => b.edge >= 0.10 && b.edge < 0.20], ["Edge 20%+", b => b.edge >= 0.20]];
+    // Every selection you priced, bet or not, at its own price, by how far the price was from fair
+    const priced = [...vf.bets.map(b => ({ ...b, placed: true })), ...vf.paper.map(b => ({ ...b, placed: false }))].filter(b => b.status === "won" || b.status === "lost");
+    const pbands = [["Edge below -10%", e => e < -0.10], ["-10% to -5%", e => e >= -0.10 && e < -0.05], ["-5% to 0%", e => e >= -0.05 && e < 0],
+      ["0% to 5%", e => e >= 0 && e < 0.05], ["5% to 10%", e => e >= 0.05 && e < 0.10], ["10% to 20%", e => e >= 0.10 && e < 0.20], ["20% and over", e => e >= 0.20]];
+    const notBet = vf.paper.filter(b => b.status === "won" || b.status === "lost");
     return { settled, pending, all: group(settled), cash: vfCash(),
       inPlay: pending.reduce((a, b) => a + b.stake, 0),
       byGroup: names.map(n => [n, group(settled.filter(b => vfGroupName(b) === n))]),
       byLeague: [...new Set(settled.map(b => b.leagueName))].sort().map(n => [n, group(settled.filter(b => b.leagueName === n))]),
-      byBand: bands.map(([n, f]) => [n, group(settled.filter(f))]).filter(([, g]) => g.n > 0) };
+      byBand: bands.map(([n, f]) => [n, group(settled.filter(f))]).filter(([, g]) => g.n > 0),
+      pricedBands: pbands.map(([n, f]) => [n, group(priced.filter(b => f(b.edge)))]).filter(([, g]) => g.n > 0),
+      pricedAll: group(priced), notBet: group(notBet), nPaperPending: vf.paper.filter(b => b.status === "pending").length };
   }
 
   function vfHeaderHtml() {
@@ -2437,7 +2461,9 @@
     if (odds != null) {
       if (vfKickedOff(c)) return `<span class="tr-chip-n">Kicked off - not placed</span>`;
       if (c.p * odds - 1 >= vfThreshold(c) && vfCash() < vf.stake) return `<span class="pct-lo">Not enough bankroll</span>`;
-      return `<span class="tr-chip-n">No value (edge ${c.p * odds - 1 >= 0 ? "+" : ""}${((c.p * odds - 1) * 100).toFixed(0)}%, needs ${fmtOdds(vfNeedOdds(c))}+)</span>`;
+      const px = vf.paper.find(x => x.candId === c.id);
+      const pst = px && px.status === "won" ? ` <b class="pct-hi">WON on paper</b>` : px && px.status === "lost" ? ` <b class="pct-lo">LOST on paper</b>` : px ? " - tracked on paper" : "";
+      return `<span class="tr-chip-n">No value (edge ${c.p * odds - 1 >= 0 ? "+" : ""}${((c.p * odds - 1) * 100).toFixed(0)}%, needs ${fmtOdds(vfNeedOdds(c))}+)${pst}</span>`;
     }
     return `<span class="tr-chip-n">${vfKickedOff(c) ? "Kicked off" : "Value at " + fmtOdds(vfNeedOdds(c)) + " or better"}</span>`;
   }
@@ -2446,7 +2472,7 @@
   function vfManualHtml(b) {
     if (b.status === "pending") {
       const todayLocal = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-      const noun = b.metric === "corners" ? "corners" : b.metric === "goals" ? "goals" : "cards";
+      const noun = b.metric === "corners" ? "corners" : b.metric === "goals" ? "goals" : b.metric === "points" ? "points" : "cards";
       const who = b.scope === "home" ? b.home : b.scope === "away" ? b.away : "Total";
       const note = b.metric === "cards" ? " (yellow = 1, red = 2)" : "";
       const entry = b.iso <= todayLocal
@@ -2470,6 +2496,17 @@
       ${vfManualHtml(b)}</div>`;
   }
 
+  function vfPaperRow(b) {
+    const pl = b.status === "won" ? b.returns - b.stake : b.status === "lost" ? -b.stake : null;
+    const chip = { pending: "PENDING", won: "WOULD HAVE WON", lost: "WOULD HAVE LOST", void: "VOID" }[b.status];
+    const cls = b.status === "won" ? "tr-hit" : b.status === "lost" ? "tr-overdue" : "tr-pending";
+    return `<div class="slip-summary bank-bet">
+      <div class="slip-line"><b>${escAttr(b.label)}</b><span class="tr-badge ${cls}">${chip}</span></div>
+      <div class="tr-chip-n">${escAttr(b.home)} v ${escAttr(b.away)} &middot; ${escAttr(b.leagueName)} &middot; ${b.iso.split("-").reverse().join("/")}</div>
+      <div class="slip-line" style="margin-top:6px"><span>${fmtOdds(b.odds)} <span class="tr-chip-n">(model ${Math.round(b.p * 100)}%, fair ${fmtOdds(b.fair)}, edge ${b.edge >= 0 ? "+" : ""}${(b.edge * 100).toFixed(0)}%${b.actual != null ? ", actual " + b.actual : ""})</span></span>
+        <span>${pl == null ? "" : `<b class="${pl > 0 ? "pct-hi" : "pct-lo"}">${gbpSigned(pl)}</b>`}</span></div></div>`;
+  }
+
   function renderValueFinder() {
     vfSettle();
     const d = vfData();
@@ -2485,7 +2522,7 @@
     const dayHtml = Object.keys(days).sort().map(iso => {
       const label = new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
       let lastFx = "", lastLg = "", html = "", open = false;
-      const lgOrder = ["E0","E1","E2","E3","SC0","I1","D1","SP1","F1"];
+      const lgOrder = ["E0","E1","E2","E3","SC0","I1","D1","SP1","F1","NBA"];
       const lgRank = l => { const i = lgOrder.indexOf(l); return i < 0 ? 99 : i; };
       days[iso].sort((x, y) => lgRank(x.league) - lgRank(y.league) || (x.time || "").localeCompare(y.time || "") || x.home.localeCompare(y.home) || 0);
       days[iso].forEach(c => {
@@ -2520,17 +2557,26 @@
     const lists = (pend.length ? `<div class="tr-section-title">Placed bets awaiting results</div>${pend.map(vfBetCard).join("")}` : "")
       + (done.length ? `<div class="tr-section-title">Settled bets</div>${doneShown.map(vfBetCard).join("")}${more}` : "");
 
+    const hdr = '<thead><tr><th></th><th>Priced</th><th>Won</th><th>Staked</th><th>P/L</th><th>ROI</th></tr></thead>';
+    const paperDone = vf.paper.filter(b => b.status !== "pending").sort((a, b) => (b.settledAt || "").localeCompare(a.settledAt || ""));
+    const paperShown = vfShowAllPaper ? paperDone : paperDone.slice(0, 10);
+    const paperMore = paperDone.length > 10 ? `<div class="window-toggle"><a class="sort-toggle-link" data-vf-paper-more="1">${vfShowAllPaper ? "Show latest 10 only" : `Show all ${paperDone.length}`}</a></div>` : "";
+    const nb = st.notBet;
+    const paperHtml = (st.pricedBands.length || vf.paper.length) ? `<div class="tr-section-title">Every price you entered, by edge</div>
+      ${st.pricedBands.length ? `<table class="rc-score bank-table">${hdr}<tbody>${st.pricedBands.map(([n, x]) => bankStatRow(n, x)).join("")}</tbody></table>` : `<div class="empty">Nothing settled yet.</div>`}
+      <div class="tr-note">This counts every selection you priced, whether a bet was placed or not, each at the price you entered. A negative edge means the price was worse than the model's fair odds. If the bands below the minimum edge lose money, the filter is doing its job; if they make money, lower the minimum edge. Priced-not-bet selections so far: ${nb.n} settled${nb.n ? `, ${nb.wins} won (${Math.round(100 * nb.wins / nb.n)}%), ${gbpSigned(nb.pl)} at flat stakes` : ""}${st.nPaperPending ? `, ${st.nPaperPending} awaiting results` : ""}.</div>
+      ${paperDone.length ? `<div class="tr-section-title">Priced but not bet</div>${paperShown.map(vfPaperRow).join("")}${paperMore}` : ""}` : "";
     const nPend = vf.bets.filter(b => b.status === "pending").length;
     const viewToggle = `<div class="tr-sport-toggle" style="padding-bottom:6px">${[["price", "Prices to enter"], ["bets", `Placed bets &amp; results (${vf.bets.length})`]]
       .map(([k, n]) => `<a data-vf-view="${k}" class="${vf.view === k ? "tr-sport-active" : ""}">${n}</a>`).join("")}</div>`;
-    const priceView = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident.</div>
+    const priceView = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident. NBA lists total points and each team's points (Over lines only), at the line where the model is about 70% sure, so look for it as an alternative line. Prices that are not good enough to bet are still tracked on paper and shown under Placed bets &amp; results, so you can see whether the near-value prices would have paid.</div>
       <div class="slip-summary"><div class="slip-line"><span>Stake per bet (£)</span><input class="slip-stake" inputmode="decimal" data-vf-set="stake" value="${vf.stake}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum edge (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
-        <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Changes apply to prices you enter from now on.</div></div>
+        <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Changes apply to prices you enter from now on. The minimum edge can be 0 or even negative, to place bets at or just below fair odds.</div></div>
       ${stale}${chips}
       ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}`;
     const betsView = `${vf.bets.length ? "" : `<div class="empty">No bets yet. A bet appears here when a price you enter beats the model's fair odds by the minimum edge.</div>`}
-      ${statsTable}${lists}
+      ${statsTable}${lists}${paperHtml}
       <div class="tr-section-title">Backup and reset</div>
       <div class="slip-actions"><button class="slip-btn quiet" data-vf-copy>Copy backup</button><button class="slip-btn quiet" data-vf-restore-toggle>Restore from backup</button>
         <button class="slip-btn quiet" data-vf-reset>${vfResetArmed ? "Tap again to reset everything" : "Reset model bankroll"}</button></div>
@@ -2558,7 +2604,7 @@
     mainEl.querySelectorAll("[data-vf-set]").forEach(el => el.addEventListener("change", () => {
       const v = Number(String(el.value).replace(/[£,%\s]/g, ""));
       if (el.dataset.vfSet === "stake" && v > 0) vf.stake = v;
-      if (el.dataset.vfSet === "minEdge" && v >= 0) vf.minEdge = v;
+      if (el.dataset.vfSet === "minEdge" && v >= -20 && v <= 100) vf.minEdge = v;
       vfSave(); refresh();
     }));
     const on = (sel, fn) => mainEl.querySelectorAll(sel).forEach(el => el.addEventListener("click", () => fn(el)));
@@ -2588,6 +2634,7 @@
       b.status = "pending"; b.returns = null; b.settledAt = null; delete b.actual; delete b.manual; vfSave(); keepScroll(); buildTabs();
     });
     on("[data-vf-more]", () => { vfShowAllSettled = !vfShowAllSettled; keepScroll(); });
+    on("[data-vf-paper-more]", () => { vfShowAllPaper = !vfShowAllPaper; keepScroll(); });
     on("[data-vf-copy]", async el => {
       const text = JSON.stringify(vf);
       try { await navigator.clipboard.writeText(text); const o = el.textContent; el.textContent = "Copied"; setTimeout(() => { el.textContent = o; }, 1500); }
@@ -2598,11 +2645,11 @@
       try {
         const v = JSON.parse(mainEl.querySelector("#vf-restore-text").value);
         if (!v || !(v.start > 0) || !Array.isArray(v.bets)) throw new Error("bad");
-        vf = { prices: {}, ...v }; vfSave(); renderValueFinder();
+        vf = { prices: {}, hidden: [], paper: [], view: "bets", stakeVersion: 2, ...v }; if (!Array.isArray(vf.paper)) vf.paper = []; vfSave(); renderValueFinder();
       } catch (e) { alert("That doesn't look like a backup."); }
     });
     on("[data-vf-reset]", () => {
-      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view }; vfSave(); vfResetArmed = false; }
+      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view, paper: [], stakeVersion: 2 }; vfSave(); vfResetArmed = false; }
       else vfResetArmed = true;
       renderValueFinder();
     });
