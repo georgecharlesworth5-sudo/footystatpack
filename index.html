@@ -2335,17 +2335,24 @@
   const VF_STORE = "modelBankroll";
   const VF_MATCH_CORNERS_EXTRA_EDGE = 0.05;   // match corners has run ~5 points overconfident, so it needs more
   let vf = slipLoad(VF_STORE, null);
-  if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 20, minEdge: 5, bets: [], prices: {}, hidden: [], paper: [], stakeVersion: 2 };
+  if (!vf || typeof vf !== "object" || !Array.isArray(vf.bets)) vf = { start: 1000, stake: 20, minEdge: 5, bets: [], prices: {}, hidden: [], paper: [], stakeVersion: 2, minEdgeNba: 2 };
   if (!Array.isArray(vf.hidden)) vf.hidden = [];
   if (vf.view !== "bets") vf.view = "price";
   if (!vf.prices || typeof vf.prices !== "object") vf.prices = {};
   if (!Array.isArray(vf.paper)) vf.paper = [];
+  if (typeof vf.minEdgeNba !== "number") vf.minEdgeNba = 2;   // NBA has its own minimum edge: its alternative-line prices rarely beat 5%
   if (vf.stakeVersion !== 2) { vf.stake = 20; vf.stakeVersion = 2; slipSave(VF_STORE, vf); }   // one-off: default stake is now 20 (placed bets keep the stake they were made at)
   const VF_VOID_AFTER_DAYS = 21;
   let vfCsvText = "", vfShowAllPaper = false, vfShowAllSettled = false, vfResetArmed = false, vfBackupText = "";
   function vfSave() { slipSave(VF_STORE, vf); }
   const vfData = () => (typeof VALUE_FINDER_DATA !== "undefined" ? VALUE_FINDER_DATA : null);
-  const vfThreshold = c => vf.minEdge / 100 + (c.metric === "corners" && c.scope === "match" ? VF_MATCH_CORNERS_EXTRA_EDGE : 0);
+  const vfThreshold = c => c.league === "NBA" ? vf.minEdgeNba / 100 : vf.minEdge / 100 + (c.metric === "corners" && c.scope === "match" ? VF_MATCH_CORNERS_EXTRA_EDGE : 0);
+  // After a threshold change, prices already typed and tracked on paper are looked at again, so ones that now qualify become bets
+  function vfReeval() {
+    const d = vfData(); if (!d) return;
+    vf.paper.filter(x => x.status === "pending").map(x => d.candidates.find(c => c.id === x.candId)).filter(c => c && !vfKickedOff(c) && vf.prices[c.id])
+      .forEach(c => vfSetPrice(c, vf.prices[c.id]));
+  }
   const vfNeedOdds = c => (1 + vfThreshold(c)) / c.p;
   const vfCash = () => vf.start - vf.bets.reduce((a, b) => a + b.stake, 0) + vf.bets.reduce((a, b) => a + (b.status === "pending" ? 0 : b.returns), 0);
   const vfKickedOff = c => { if (!c.time) return false; const t = new Date(c.iso + "T" + c.time + ":00").getTime(); return !isNaN(t) && Date.now() > t; };
@@ -2521,6 +2528,7 @@
 
   function renderValueFinder() {
     vfSettle();
+    vfReeval();
     const d = vfData();
     const st = vfStats();
     const todayLocal = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
@@ -2583,8 +2591,9 @@
       .map(([k, n]) => `<a data-vf-view="${k}" class="${vf.view === k ? "tr-sport-active" : ""}">${n}</a>`).join("")}</div>`;
     const priceView = `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident. NBA lists total points and each team's points (Over lines only), at the line where the model is about 70% sure, so look for it as an alternative line. Prices that are not good enough to bet are still tracked on paper and shown under Placed bets &amp; results, so you can see whether the near-value prices would have paid.</div>
       <div class="slip-summary"><div class="slip-line"><span>Stake per bet (£)</span><input class="slip-stake" inputmode="decimal" data-vf-set="stake" value="${vf.stake}" style="width:80px"></div>
-        <div class="slip-line"><span>Minimum edge (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
-        <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Changes apply to prices you enter from now on. The minimum edge can be 0 or even negative, to place bets at or just below fair odds.</div></div>
+        <div class="slip-line"><span>Minimum edge, football (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
+        <div class="slip-line"><span>Minimum edge, NBA (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdgeNba" value="${vf.minEdgeNba}" style="width:80px"></div>
+        <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Lowering an edge also re-checks prices you have already entered that are only being tracked on paper, so any that now qualify become bets. The minimum edge can be 0 or even negative, to place bets at or just below fair odds.</div></div>
       ${stale}${chips}
       ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}`;
     const betsView = `${vf.bets.length ? "" : `<div class="empty">No bets yet. A bet appears here when a price you enter beats the model's fair odds by the minimum edge.</div>`}
@@ -2622,6 +2631,8 @@
       const v = Number(String(el.value).replace(/[£,%\s]/g, ""));
       if (el.dataset.vfSet === "stake" && v > 0) vf.stake = v;
       if (el.dataset.vfSet === "minEdge" && v >= -20 && v <= 100) vf.minEdge = v;
+      if (el.dataset.vfSet === "minEdgeNba" && v >= -20 && v <= 100) vf.minEdgeNba = v;
+      if (el.dataset.vfSet !== "stake") vfReeval();
       vfSave(); refresh();
     }));
     const on = (sel, fn) => mainEl.querySelectorAll(sel).forEach(el => el.addEventListener("click", () => fn(el)));
@@ -2680,7 +2691,7 @@
       } catch (e) { alert("That doesn't look like a backup."); }
     });
     on("[data-vf-reset]", () => {
-      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view, paper: [], stakeVersion: 2 }; vfSave(); vfResetArmed = false; }
+      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view, paper: [], stakeVersion: 2, minEdgeNba: vf.minEdgeNba }; vfSave(); vfResetArmed = false; }
       else vfResetArmed = true;
       renderValueFinder();
     });
