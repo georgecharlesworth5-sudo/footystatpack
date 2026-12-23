@@ -20,6 +20,8 @@ beats fair odds by the minimum edge. Nothing is placed without a price.
   * Goals:   match Over 1.5 only, and only when the calibrated chance is at
              GOALS_MIN_P (80%) or more - the line is priced short, so it is
              only worth looking up where the model is very confident.
+  * NBA:     total points and each team's points, Over lines only (the track
+             record covers Overs only), kept in whole games.
   * Cards:   match total, and each team's own cards (Over 1.5 and above only -
              Over 0.5 is priced far too short to ever have value), but ONLY
              in the leagues listed in CARD_LEAGUES. League One / League Two
@@ -48,6 +50,7 @@ itself - no server needed.
 Run after build_statpack.py.
 """
 
+import csv
 import json
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -56,7 +59,9 @@ from calibration import calibrated_confidence, load_calibration, market_key
 from track_bets import _load_football_results, _parse_date
 
 LEAGUES = {"E0", "E1", "E2", "E3", "SC0", "I1", "D1", "SP1", "F1"}   # MLS has no corners/cards data
-LEAGUE_ORDER = ["E0", "E1", "E2", "E3", "SC0", "I1", "D1", "SP1", "F1"]  # order shown on the dashboard
+LEAGUE_ORDER = ["E0", "E1", "E2", "E3", "SC0", "I1", "D1", "SP1", "F1", "NBA"]  # order shown on the dashboard
+NBA_CODE, NBA_NAME = "NBA", "NBA"
+MAX_NBA_PER_DAY = 45                      # lines per day for NBA, whole games, kept separate from the football cap
 CARD_LEAGUES = {"E0", "E1", "SC0", "I1", "D1", "SP1", "F1"}        # leagues where card markets are normally offered
                                           # (League One / League Two usually have none)
 TARGET_P = 0.70
@@ -69,6 +74,7 @@ GOALS_MIN_P = 0.80                        # only list it when the calibrated cha
 _METRIC_ORDER = {"goals": 0, "corners": 1, "cards": 2}   # order of the lines inside each game's box
 _SCOPE_ORDER = {"match": 0, "home": 1, "away": 2}
 ACTUALS_DAYS = 60
+_NBA_SCOPES = (("match", None), ("home", "home"), ("away", "away"))
 
 # (statpack metric key, scope) -> where its over/under list lives in a fixture's predictions
 _SCOPES = (("match", "over_under"), ("home", "home_over_under"), ("away", "away_over_under"))
@@ -184,6 +190,83 @@ def build_candidates(statpack: dict, calibration: dict | None, today: date) -> l
     return capped
 
 
+def build_nba_candidates(nba: dict, calibration: dict | None, today: date) -> list[dict]:
+    """NBA team points and total points, Over lines only (that is all the track record covers).
+
+    Same idea as football: for each game and market keep the single Over line whose
+    calibrated chance is closest to TARGET_P. Bookmakers offer these as alternative
+    lines, so the price list shows the model's line rather than the bookmaker's main one.
+    Whole games are kept together, capped per day."""
+    last = today + timedelta(days=WINDOW_DAYS)
+    games: dict[tuple, list] = {}
+    for fx in nba.get("upcoming_fixtures", []):
+        d = _parse_date(fx.get("date", ""))
+        if d is None or not (today <= d <= last):
+            continue
+        pred = fx.get("predictions") or {}
+        for scope, team_key in _NBA_SCOPES:
+            rows = pred.get("total") if team_key is None else (pred.get("team_totals") or {}).get(team_key)
+            best = None
+            for ou in rows or []:
+                pick = {"sport": "nba", "metric": "points", "scope": scope, "direction": "Over",
+                        "line": ou["line"], "confidence": ou["over"]}
+                p = calibrated_confidence(calibration, pick)
+                if not (P_MIN <= p <= P_MAX):
+                    continue
+                dist = abs(p - TARGET_P)
+                if best is None or dist < best[0]:
+                    best = (dist, ou["line"], p, ou["over"])
+            if best is None:
+                continue
+            dist, line, p, raw = best
+            who = "Match" if scope == "match" else fx["home_team"] if scope == "home" else fx["away_team"]
+            games.setdefault((d.isoformat(), fx["home_team"], fx["away_team"]), []).append({
+                "id": f"nba|{fx['home_team']}|{fx['away_team']}|{fx['date']}|points|{scope}|{line}",
+                "league": NBA_CODE, "league_name": NBA_NAME, "gid": str(fx.get("game_id", "")),
+                "home": fx["home_team"], "away": fx["away_team"],
+                "date": fx["date"], "iso": d.isoformat(), "time": fx.get("time", ""),
+                "metric": "points", "scope": scope, "line": line,
+                "label": f"{who} Over {line} Points",
+                "p": round(p, 3), "raw": round(raw, 3), "fair": round(1 / p, 2),
+                "n": (calibration or {}).get(market_key("nba", "points", scope, "Over", line), {}).get("n", 0),
+            })
+    out, used = [], {}
+    for key in sorted(games, key=lambda k: (k[0], games[k][0]["time"], k[1])):
+        lines = games[key]
+        if used.get(key[0], 0) + len(lines) > MAX_NBA_PER_DAY:
+            continue
+        used[key[0]] = used.get(key[0], 0) + len(lines)
+        out.extend(lines)
+    return out
+
+
+def build_nba_actuals(data_dir: Path, today: date) -> dict:
+    """{ "Home|Away": [ {d, gid, p: [home points, away points]} ] } from the NBA box scores.
+    d is the US date the game was played, which can be a day behind the UK date shown in the list,
+    so the dashboard matches on the game id, not the date."""
+    path = data_dir / "nba_team_games.csv"
+    if not path.exists():
+        return {}
+    since = today - timedelta(days=ACTUALS_DAYS)
+    games: dict[str, dict] = {}
+    with open(path, newline="") as f:
+        for row in csv.DictReader(f):
+            try:
+                d = date.fromisoformat(row["date"])
+                if d < since:
+                    continue
+                g = games.setdefault(row["game_id"], {"d": d.isoformat()})
+                g["home" if row["home"] == "1" else "away"] = (row["team"], int(row["pts"]))
+            except (KeyError, ValueError):
+                continue
+    out: dict[str, list] = {}
+    for gid, g in games.items():
+        if "home" in g and "away" in g:
+            out.setdefault(f"{g['home'][0]}|{g['away'][0]}", []).append(
+                {"d": g["d"], "gid": gid, "p": [g["home"][1], g["away"][1]]})
+    return out
+
+
 def build_actuals(data_dir: Path, today: date) -> dict:
     """{ "Home|Away": [ {d: iso date, c: [home, away corners], k: [home, away cards], g: [home, away goals]} ] }"""
     since = today - timedelta(days=ACTUALS_DAYS)
@@ -211,10 +294,16 @@ def main() -> None:
         statpack = json.load(f)
     calibration = load_calibration(here / "bets_log.csv")
     cands = build_candidates(statpack, calibration, today)
+    nba_path = here / "nba_statpack.json"
+    if nba_path.exists():
+        with open(nba_path) as f:
+            cands += build_nba_candidates(json.load(f), calibration, today)
+    actuals = build_actuals(here / "data", today)
+    actuals.update(build_nba_actuals(here / "data", today))
     payload = {
         "generated": today.isoformat(),
         "candidates": cands,
-        "actuals": build_actuals(here / "data", today),
+        "actuals": actuals,
     }
     with open(here / "value_finder_data.js", "w") as f:
         f.write("const VALUE_FINDER_DATA = ")
