@@ -8,6 +8,7 @@ name: Update NBA Stat Pack
 #                             game in the next few days (moneyline, spread,
 #                             totals, team totals, player props), writes
 #                             nba_statpack.json and nba_statpack_data.js
+#   value_finder.py        - rebuilds the Value Finder price list (football + NBA)
 #   track_bets.py          - logs the NBA picks (SHADOW MODE at first: logged
 #                             and settled, but not shown in Best Bets) and
 #                             settles completed games
@@ -58,11 +59,14 @@ jobs:
       - name: Log and reconcile Best Bets
         run: python track_bets.py
 
+      - name: Build Value Finder price list
+        run: python value_finder.py
+
       - name: Commit and push if anything changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/nba_team_games.csv data/nba_player_games.csv data/nba_upcoming.csv data/nba_roster.csv nba_statpack.json nba_statpack_data.js bets_log.csv bets_log.js
+          git add data/nba_team_games.csv data/nba_player_games.csv data/nba_upcoming.csv data/nba_roster.csv nba_statpack.json nba_statpack_data.js value_finder_data.js bets_log.csv bets_log.js
           git diff --staged --quiet || git commit -m "Auto-update NBA stat pack $(date -u +'%Y-%m-%d %H:%M UTC')"
 
           for attempt in 1 2 3 4 5; do
