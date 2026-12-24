@@ -1,2 +1,53 @@
 Div,League,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgOver25,AvgUnder25
-E2,League One,22/12/2026,19:45,Mansfield,Leyton Orient,2.03,3.55,3.32,1.61,2.21
+E0,Premier League,26/12/2026,12:30,Aston Villa,Leeds,2.16,3.45,3.2,1.82,1.91
+E0,Premier League,26/12/2026,15:00,Everton,Sunderland,1.85,3.43,4.3,2.08,1.69
+E0,Premier League,26/12/2026,15:00,Fulham,Brighton,3.88,3.62,1.88,1.76,1.99
+E0,Premier League,26/12/2026,15:00,Ipswich,Brentford,4.47,4.08,1.68,1.58,2.27
+E0,Premier League,26/12/2026,15:00,Tottenham,Bournemouth,2.22,3.5,3.02,1.71,2.06
+E0,Premier League,26/12/2026,17:30,Hull,Liverpool,5.44,4.42,1.52,1.55,2.36
+E0,Premier League,26/12/2026,20:00,Newcastle,Man City,3.72,3.94,1.84,1.51,2.48
+E0,Premier League,27/12/2026,14:00,Coventry,Chelsea,4.62,4.27,1.63,1.5,2.48
+E0,Premier League,27/12/2026,16:30,Man United,Nott'm Forest,2,3.68,3.38,1.61,2.23
+E0,Premier League,27/12/2026,19:00,Crystal Palace,Arsenal,6.69,4.76,1.41,1.55,2.34
+E1,Championship,26/12/2026,12:30,Bolton,Burnley,2.24,3.6,2.88,1.63,2.21
+E1,Championship,26/12/2026,12:30,Sheffield United,Middlesbrough,3.16,3.46,2.16,1.83,1.91
+E1,Championship,26/12/2026,15:00,Blackburn,Birmingham,3.4,3.52,2.04,1.77,1.96
+E1,Championship,26/12/2026,15:00,Cardiff,Millwall,2.07,3.82,3.08,1.43,2.68
+E1,Championship,26/12/2026,15:00,Charlton,Southampton,3.66,3.72,1.89,1.67,2.13
+E1,Championship,26/12/2026,15:00,Lincoln,West Brom,3.92,3.32,1.94,2.14,1.65
+E1,Championship,26/12/2026,15:00,Portsmouth,Watford,1.91,3.43,3.89,2.01,1.74
+E1,Championship,26/12/2026,15:00,Preston,Derby,2.4,3.28,2.86,1.94,1.79
+E1,Championship,26/12/2026,15:00,QPR,Bristol City,1.66,3.94,4.67,1.68,2.1
+E1,Championship,26/12/2026,15:00,Stoke,Wrexham,2.23,3.04,3.43,2.46,1.51
+E1,Championship,26/12/2026,15:00,West Ham,Norwich,1.7,3.95,4.35,1.58,2.28
+E1,Championship,26/12/2026,15:00,Wolves,Swansea,1.52,4.26,5.63,1.64,2.17
+E2,League One,26/12/2026,15:00,Bradford,Stockport,3.13,3.42,2.16,1.82,1.91
+E2,League One,26/12/2026,15:00,Burton,Sheffield Weds,3.36,3.56,2.01,1.69,2.07
+E2,League One,26/12/2026,15:00,Doncaster,Wigan,2.13,3.42,3.18,1.76,1.97
+E2,League One,26/12/2026,15:00,Huddersfield,Blackpool,1.34,5.09,7.31,1.49,2.48
+E2,League One,26/12/2026,15:00,Leicester,AFC Wimbledon,1.28,5.61,8.59,1.42,2.7
+E2,League One,26/12/2026,15:00,Luton,Bromley,1.23,6.25,9.73,1.37,2.89
+E2,League One,26/12/2026,15:00,Mansfield,Barnsley,1.97,3.75,3.3,1.51,2.42
+E2,League One,26/12/2026,15:00,Milton Keynes Dons,Leyton Orient,1.82,3.66,3.89,1.68,2.09
+E2,League One,26/12/2026,15:00,Notts County,Cambridge,1.88,3.42,3.97,2.08,1.68
+E2,League One,26/12/2026,15:00,Oxford,Plymouth,1.88,3.63,3.7,1.64,2.15
+E2,League One,26/12/2026,15:00,Peterboro,Wycombe,2.63,3.63,2.38,1.53,2.37
+E2,League One,26/12/2026,15:00,Stevenage,Reading,3.29,3.48,2.06,1.81,1.92
+E3,League Two,26/12/2026,15:00,Barnet,Colchester,1.53,4.17,5.33,1.63,2.15
+E3,League Two,26/12/2026,15:00,Bristol Rvs,Walsall,2.46,3.45,2.58,1.71,2.03
+E3,League Two,26/12/2026,15:00,Cheltenham,Port Vale,3.85,3.52,1.86,1.76,1.96
+E3,League Two,26/12/2026,15:00,Chesterfield,Northampton,1.56,4.05,5.13,1.7,2.05
+E3,League Two,26/12/2026,15:00,Crawley Town,Gillingham,2.9,3.31,2.29,1.8,1.92
+E3,League Two,26/12/2026,15:00,Exeter,Newport County,2.4,3.12,2.88,2.15,1.63
+E3,League Two,26/12/2026,15:00,Fleetwood Town,Crewe,1.87,3.59,3.71,1.76,1.97
+E3,League Two,26/12/2026,15:00,Oldham,York,2.71,3.48,2.34,1.63,2.15
+E3,League Two,26/12/2026,15:00,Rotherham,Rochdale,1.9,3.56,3.65,1.69,2.06
+E3,League Two,26/12/2026,15:00,Salford,Grimsby,2.29,3.43,2.82,1.62,2.17
+E3,League Two,26/12/2026,15:00,Shrewsbury,Swindon,1.99,3.46,3.44,1.78,1.94
+E3,League Two,26/12/2026,15:00,Tranmere,Accrington,1.99,3.44,3.46,1.76,1.96
+SC0,Scottish Premiership,26/12/2026,15:00,Celtic,Motherwell,1.19,7.15,10.8,1.3,3.36
+SC0,Scottish Premiership,26/12/2026,15:00,Dundee,St Mirren,2.51,3.43,2.58,1.75,1.99
+SC0,Scottish Premiership,26/12/2026,15:00,Falkirk,Dundee United,2.56,3.61,2.44,1.53,2.39
+SC0,Scottish Premiership,26/12/2026,15:00,St Johnstone,Aberdeen,2.34,3.47,2.76,1.68,2.09
+SC0,Scottish Premiership,26/12/2026,17:45,Kilmarnock,Rangers,8.11,5.64,1.29,1.4,2.78
+SC0,Scottish Premiership,27/12/2026,12:00,Hearts,Hibernian,1.56,4.19,5.14,1.56,2.32
