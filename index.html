@@ -2538,7 +2538,7 @@
     const chips = leagueList.length > 1 ? `<div class="tr-section-title">Leagues to price</div><div class="tr-sport-toggle" style="flex-wrap:wrap;row-gap:10px">${leagueList.map(([code, n]) =>
       `<a data-vf-league="${code}" class="${vf.hidden.includes(code) ? "" : "tr-sport-active"}">${escAttr(n)}</a>`).join("")}</div>
       <div class="slip-note">Tap a league to hide or show it. Bets already placed in a hidden league stay in the results.</div>` : "";
-    (d ? d.candidates : []).filter(c => !vf.hidden.includes(c.league)).forEach(c => { (days[c.iso] = days[c.iso] || []).push(c); });
+    (d ? d.candidates : []).filter(c => !vf.hidden.includes(c.league) && !vfKickedOff(c)).forEach(c => { (days[c.iso] = days[c.iso] || []).push(c); });
     const dayHtml = Object.keys(days).sort().map(iso => {
       const label = new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
       let lastFx = "", lastLg = "", html = "", open = false;
@@ -2648,7 +2648,14 @@
       const b = vf.bets.find(x => x.id === Number(el.dataset.vfSettle)); if (!b) return;
       const inp = mainEl.querySelector(`[data-vf-actual="${b.id}"]`);
       const v = inp ? Number(String(inp.value).trim()) : NaN;
-      if (!inp || String(inp.value).trim() === "" || !Number.isInteger(v) || v < 0 || v > 99) { if (inp) { inp.style.borderColor = "var(--red)"; inp.focus(); } return; }
+      const maxV = b.metric === "points" ? 400 : 99;   // basketball scores run to the hundreds
+      if (!inp || String(inp.value).trim() === "" || !Number.isInteger(v) || v < 0 || v > maxV) {
+        if (inp) { inp.style.borderColor = "#b3261e"; inp.focus();
+          let msg = inp.parentNode.parentNode.querySelector(".vf-err");
+          if (!msg) { msg = document.createElement("div"); msg.className = "vf-err tr-chip-n"; msg.style.color = "#b3261e"; inp.parentNode.after(msg); }
+          msg.textContent = `Enter a whole number from 0 to ${maxV}.`; }
+        return;
+      }
       b.actual = v; b.status = v > b.line ? "won" : "lost"; b.manual = true;
       b.returns = b.status === "won" ? Math.round(b.stake * b.odds * 100) / 100 : 0;
       b.settledAt = new Date().toISOString(); vfSave(); keepScroll(); buildTabs();
