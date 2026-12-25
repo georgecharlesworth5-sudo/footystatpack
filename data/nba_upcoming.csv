@@ -24,3 +24,7 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910204,28/12/2026,01:30,2026-12-28 01:30,9,Golden State Warriors,16,Minnesota Timberwolves,2
 401910205,28/12/2026,02:00,2026-12-28 02:00,12,LA Clippers,20,Philadelphia 76ers,2
 401910206,28/12/2026,02:00,2026-12-28 02:00,13,Los Angeles Lakers,29,Memphis Grizzlies,2
+401910207,29/12/2026,00:30,2026-12-29 00:30,28,Toronto Raptors,3,New Orleans Pelicans,2
+401910208,29/12/2026,01:00,2026-12-29 01:00,2,Boston Celtics,5,Cleveland Cavaliers,2
+401910209,29/12/2026,02:00,2026-12-29 02:00,21,Phoenix Suns,9,Golden State Warriors,2
+401910210,29/12/2026,03:30,2026-12-29 03:30,7,Denver Nuggets,16,Minnesota Timberwolves,2
