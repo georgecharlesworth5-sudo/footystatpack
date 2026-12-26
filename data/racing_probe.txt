@@ -1,3 +1,3 @@
-Probe for 2026-12-25, run 2026-12-26 08:00 UK
+Probe for 2026-12-25, run 2026-12-26 14:50 UK
 UK races found: 0; probing up to 3
 List-level keys on a race: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, winning_time
