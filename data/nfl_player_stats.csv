@@ -34029,8 +34029,11 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CLE_BAL,BAL,Calais Campbell,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Matthew Stafford,191.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Thomas Morstead,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Von Miller,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Cameron Jordan,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,Cameron Heyward,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Bobby Wagner,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Kelvin Beachum,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Justin Tucker,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Kirk Cousins,231.0,1.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Harrison Smith,0.0,0.0,0.0
@@ -34049,10 +34052,12 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_NE_NYJ,NE,DaQuan Jones,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,Chris Boswell,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Cairo Santos,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Shelby Harris,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Jadeveon Clowney,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Aaron Donald,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,DeMarcus Lawrence,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Jason Myers,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Jameis Winston,26.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Danielle Hunter,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Za'Darius Smith,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Grady Jarrett,0.0,0.0,0.0
@@ -34067,6 +34072,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,SEA,Jarran Reed,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Nick Vannett,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Miles Killebrew,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,DJ Reader,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Kalif Raymond,0.0,0.0,7.0
 2026,16,2026_16_BUF_DEN,DEN,Wil Lutz,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Ka'imi Fairbairn,0.0,0.0,0.0
@@ -34084,6 +34090,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_WAS_MIN,WAS,Lucas Patrick,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Hunter Henry,0.0,0.0,17.0
 2026,16,2026_16_JAX_DAL,DAL,Jonathan Bullard,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Jared Goff,275.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Tyler Higbee,0.0,0.0,24.0
 2026,16,2026_16_CLE_BAL,BAL,Jacoby Brissett,217.0,13.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Kenny Clark,0.0,0.0,0.0
@@ -34094,6 +34101,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CLE_BAL,BAL,Marlon Humphrey,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,George Kittle,0.0,0.0,27.0
 2026,16,2026_16_WAS_MIN,MIN,Aaron Jones,0.0,71.0,24.0
+2026,16,2026_16_NYG_DET,DET,Chuck Clark,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,D.J. Jones,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Eric Wilson,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,Adam Butler,0.0,0.0,0.0
@@ -34121,6 +34129,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,SEA,Joe Mixon,0.0,13.0,4.0
 2026,16,2026_16_BUF_DEN,BUF,Dion Dawkins,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Alvin Kamara,0.0,9.0,24.0
+2026,16,2026_16_NYG_DET,NYG,Dawuane Smoot,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Cooper Kupp,0.0,0.0,12.0
 2026,16,2026_16_TB_ATL,TB,Alex Anzalone,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Chris Godwin Jr.,0.0,12.0,46.0
@@ -34135,6 +34144,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LAC_MIA,LAC,J.K. Scott,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Jacob Martin,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Eddy Pineiro,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Elijah Campbell,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Daniel Ekuale,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,Folorunso Fatukasi,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Tremon Smith,0.0,0.0,0.0
@@ -34150,8 +34160,10 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_TEN_LV,LV,Taron Johnson,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Josh Sweat,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Dalton Schultz,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,D.J. Reed,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Tim Settle,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Foyesade Oluokun,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Cedrick Wilson Jr.,0.0,0.0,22.0
 2026,16,2026_16_GB_CHI,GB,Zaire Franklin,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Logan Cooke,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Jeremy Reaves,0.0,0.0,0.0
@@ -34198,6 +34210,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,JAX,Patrick Mekari,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Keisean Nixon,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Mack Wilson,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Jack Fox,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,AJ Cole,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Joey Slye,0.0,0.0,0.0
 2026,16,2026_16_LAC_MIA,LAC,Del'Shawn Phillips,0.0,0.0,0.0
@@ -34210,6 +34223,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,JAX,Jahlani Tavai,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Erik McCoy,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Zach Allen,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Devin Singletary,0.0,10.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Tony Pollard,0.0,51.0,44.0
 2026,16,2026_16_SF_KC,KC,Drue Tranquill,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,Matt Gay,0.0,0.0,0.0
@@ -34234,6 +34248,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_NE_NYJ,NYJ,Troy Reeder,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Drew Sample,0.0,0.0,20.0
 2026,16,2026_16_BUF_DEN,BUF,Amani Hooker,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Rock Ya-Sin,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,DK Metcalf,0.0,0.0,47.0
 2026,16,2026_16_JAX_DAL,JAX,Josh Hines-Allen,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Jeffery Simmons,0.0,0.0,0.0
@@ -34250,6 +34265,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CAR_PIT,PIT,Jamel Dean,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Josh Jacobs,0.0,29.0,7.0
 2026,16,2026_16_JAX_DAL,DAL,Jalen Thompson,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Devin White,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Daniel Jones,196.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Nick Bosa,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Quinnen Williams,0.0,0.0,0.0
@@ -34265,6 +34281,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,DAL,Terence Steele,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Juwan Johnson,0.0,0.0,42.0
 2026,16,2026_16_CLE_BAL,BAL,Broderick Washington,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Khalil Dorsey,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Nnamdi Madubuike,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Ben Bredeson,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,Rico Dowdle,0.0,20.0,11.0
@@ -34287,6 +34304,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_ARI_NO,ARI,Jedrick Wills,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,IND,Quez Watkins,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,D'Andre Swift,0.0,63.0,17.0
+2026,16,2026_16_NYG_DET,NYG,Malik Harrison,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Grant Delpit,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,A.J. Terrell,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,K'Lavon Chaisson,0.0,0.0,0.0
@@ -34301,6 +34319,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_SF_KC,SF,Ashtyn Davis,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Devin Duvernay,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,Alex Highsmith,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,DJ Wonnum,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,James Lynch,0.0,0.0,0.0
 2026,16,2026_16_LAC_MIA,LAC,Troy Dye,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,K.J. Osborn,0.0,0.0,0.0
@@ -34311,6 +34330,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LAC_MIA,MIA,Willie Gay Jr.,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Amik Robertson,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Alohi Gilman,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Andrew Thomas,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Xavier McKinney,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,K'Von Wallace,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Jerry Jeudy,0.0,0.0,12.0
@@ -34332,15 +34352,18 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,JAX,Keith Taylor,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Talanoa Hufanga,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Roy Lopez,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Ar'Darius Washington,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Quintin Morris,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NYJ,Jordan Meredith,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Jaylen Waddle,0.0,0.0,49.0
 2026,16,2026_16_CAR_PIT,PIT,Asante Samuel Jr.,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Nick Bolton,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Alim McNeill,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,IND,Camryn Bynum,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Tylan Wallace,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Noah Gray,0.0,0.0,6.0
 2026,16,2026_16_CIN_IND,CIN,Tedarrell Slaton,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,K.J. Britt,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Simi Fehoko,0.0,0.0,11.0
 2026,16,2026_16_GB_CHI,GB,Nick Niemann,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Isaiah McDuffie,0.0,0.0,0.0
@@ -34350,6 +34373,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_HOU_PHI,HOU,Naquan Jones,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Sam Kamara,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Adam Prentice,0.0,3.0,0.0
+2026,16,2026_16_NYG_DET,DET,Brock Wright,0.0,0.0,3.0
 2026,16,2026_16_NE_NYJ,NE,Christian Elliss,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Riley Patterson,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NYJ,Kene Nwangwu,0.0,0.0,0.0
@@ -34365,6 +34389,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CIN_IND,CIN,Ja'Marr Chase,0.0,0.0,30.0
 2026,16,2026_16_TEN_LV,LV,Eric Stokes,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Bobby Brown III,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Larry Borom,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Khalil Herbert,0.0,0.0,12.0
 2026,16,2026_16_SF_KC,KC,Khyiris Tonga,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,DeVonta Smith,0.0,0.0,44.0
@@ -34376,9 +34401,12 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_ARI_NO,ARI,Zaven Collins,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Jaelan Phillips,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Odafe Oweh,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Andre Cisco,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Osa Odighizuwa,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Mitchell Fraboni,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Tre'von Moehrig,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Amon-Ra St. Brown,0.0,0.0,104.0
+2026,16,2026_16_NYG_DET,DET,Derrick Barnes,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Kyle Pitts,0.0,0.0,36.0
 2026,16,2026_16_JAX_DAL,JAX,Trevor Lawrence,141.0,20.0,0.0
 2026,16,2026_16_ARI_NO,NO,Travis Etienne,0.0,55.0,2.0
@@ -34391,6 +34419,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,SEA,Ernest Jones,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Baron Browning,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Javonte Williams,0.0,42.0,7.0
+2026,16,2026_16_NYG_DET,NYG,Jevon Holland,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Tommy Tremble,0.0,-1.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Elijah Garcia,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,Quay Walker,0.0,0.0,0.0
@@ -34403,6 +34432,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,DAL,Tyler Goodson,0.0,21.0,5.0
 2026,16,2026_16_HOU_PHI,HOU,Reed Blankenship,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,Britain Covey,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Josh Sills,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Tony Adams,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Bam Knight,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Trent McDuffie,0.0,0.0,0.0
@@ -34414,6 +34444,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,JAX,Travon Walker,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Derek Stingley Jr.,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Chris Olave,0.0,0.0,79.0
+2026,16,2026_16_NYG_DET,DET,Jameson Williams,0.0,6.0,94.0
 2026,16,2026_16_JAX_DAL,DAL,Tyler Smith,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Devin Lloyd,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Jalen Pitre,0.0,0.0,0.0
@@ -34424,6 +34455,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_NE_NYJ,NE,Marcus Jones,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Terrel Bernard,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Rachaad White,0.0,0.0,22.0
+2026,16,2026_16_NYG_DET,NYG,Micah McFadden,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Khalil Shakir,0.0,0.0,103.0
 2026,16,2026_16_ARI_NO,ARI,Tyler Allgeier,0.0,71.0,4.0
 2026,16,2026_16_TB_ATL,TB,Zyon McCollum,0.0,0.0,0.0
@@ -34461,11 +34493,13 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,LA,Nate Landman,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Julius Chestnut,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Jack Gibbens,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Kayvon Thibodeaux,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,John Metchie III,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,LV,Nakobe Dean,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Nick Cross,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Jermaine Johnson II,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Sam Williams,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Kerby Joseph,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Brandon Aubrey,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NYJ,Garrett Wilson,0.0,0.0,126.0
 2026,16,2026_16_TB_ATL,ATL,Jahan Dotson,0.0,0.0,77.0
@@ -34487,6 +34521,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,SEA,Charles Cross,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Brian Asamoah II,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Brock Purdy,206.0,4.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Isaiah Likely,0.0,0.0,96.0
 2026,16,2026_16_JAX_DAL,DAL,Cobie Durant,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Kyren Williams,0.0,14.0,32.0
 2026,16,2026_16_LA_SEA,LA,Quentin Lake,0.0,0.0,0.0
@@ -34497,6 +34532,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LAC_MIA,LAC,Charlie Kolar,0.0,0.0,44.0
 2026,16,2026_16_GB_CHI,GB,Skyy Moore,0.0,0.0,10.0
 2026,16,2026_16_HOU_PHI,PHI,Erik Ezukanma,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Jordan Stout,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Phidarian Mathis,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Eyioma Uwazurike,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Daniel Bellinger,0.0,0.0,1.0
@@ -34504,6 +34540,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_NE_NYJ,NYJ,Breece Hall,0.0,65.0,15.0
 2026,16,2026_16_NE_NYJ,NYJ,Dane Belton,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Christian Watson,9.0,0.0,57.0
+2026,16,2026_16_NYG_DET,DET,Roger McCreary,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Logan Hall,0.0,0.0,0.0
 2026,16,2026_16_LAC_MIA,MIA,Malik Willis,233.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Cade Otton,0.0,0.0,26.0
@@ -34514,6 +34551,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_LA_SEA,LA,Xavier Smith,0.0,0.0,5.0
 2026,16,2026_16_HOU_PHI,PHI,Jalen Carter,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Colby Wooden,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Zaire Barnes,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,Tanner McKee,119.0,5.0,0.0
 2026,16,2026_16_GB_CHI,GB,Carrington Valentine,0.0,0.0,0.0
 2026,16,2026_16_CAR_PIT,PIT,Lew Nichols III,0.0,4.0,0.0
@@ -34524,6 +34562,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,GB,Brenton Cox Jr.,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Tommy DeVito,49.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Brady Russell,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Xavier Gipson,0.0,0.0,3.0
 2026,16,2026_16_CLE_BAL,BAL,Trenton Simpson,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Nikko Remigio,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Tyree Wilson,0.0,0.0,0.0
@@ -34564,6 +34603,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CIN_IND,CIN,D.J. Ivey,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Brayden Willis,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Cory Durden,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Trevor Nowaske,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Starling Thomas V,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Tyrell Shavers,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Chris Brooks,0.0,0.0,0.0
@@ -34579,17 +34619,22 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CAR_PIT,CAR,Thomas Incoom,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Emanuel Wilson,0.0,113.0,6.0
 2026,16,2026_16_WAS_MIN,MIN,Ivan Pace Jr.,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Christian Izien,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Mitchell Tinsley,0.0,0.0,4.0
 2026,16,2026_16_CAR_PIT,CAR,Brycen Tremayne,0.0,0.0,4.0
 2026,16,2026_16_LAC_MIA,LAC,Caleb Murphy,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Jacob Saylors,0.0,3.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Drake Thomas,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Darnell Wright,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Dalton Kincaid,0.0,0.0,51.0
 2026,16,2026_16_JAX_DAL,JAX,Brenton Strange,0.0,5.0,40.0
+2026,16,2026_16_NYG_DET,NYG,Jalin Hyatt,0.0,0.0,45.0
+2026,16,2026_16_NYG_DET,DET,Tyler Lacy,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Sean Tucker,0.0,125.0,4.0
 2026,16,2026_16_BUF_DEN,DEN,Marvin Mims Jr.,0.0,0.0,15.0
 2026,16,2026_16_SF_KC,KC,Chamarri Conner,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Kei'Trel Clark,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Nic Jones,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Jordan Addison,0.0,-2.0,24.0
 2026,16,2026_16_SF_KC,KC,Josh Downs,0.0,0.0,42.0
 2026,16,2026_16_TB_ATL,ATL,Sydney Brown,0.0,0.0,0.0
@@ -34602,6 +34647,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_JAX_DAL,DAL,Jonathan Mingo,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Calijah Kancey,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Zay Flowers,0.0,0.0,59.0
+2026,16,2026_16_NYG_DET,DET,Sam LaPorta,0.0,0.0,25.0
 2026,16,2026_16_SF_KC,KC,Rashee Rice,0.0,0.0,56.0
 2026,16,2026_16_TB_ATL,TB,Yaya Diaby,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Gervon Dexter Sr.,0.0,0.0,0.0
@@ -34610,7 +34656,9 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,GB,Lukas Van Ness,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Byron Young,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Kobie Turner,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Jahmyr Gibbs,0.0,94.0,10.0
 2026,16,2026_16_HOU_PHI,PHI,Kelee Ringo,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Brian Branch,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NYJ,Will McDonald IV,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Isaiah Foskey,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Christian Gonzalez,0.0,0.0,0.0
@@ -34621,6 +34669,8 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CIN_IND,IND,Anthony Richardson,203.0,83.0,0.0
 2026,16,2026_16_JAX_DAL,DAL,Joey Porter Jr.,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,SEA,Devon Witherspoon,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Jake Bates,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Basil Okoye,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Charlie Smyth,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,T.J. Tampa,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Kalen King,0.0,0.0,0.0
@@ -34632,6 +34682,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CIN_IND,CIN,Ryan Rehkow,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Christian Roland-Wallace,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,Carson Steele,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Malik Nabers,0.0,2.0,34.0
 2026,16,2026_16_TEN_LV,LV,Brock Bowers,0.0,1.0,99.0
 2026,16,2026_16_CIN_IND,IND,Laiatu Latu,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Kamari Lassiter,0.0,0.0,0.0
@@ -34641,6 +34692,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_SF_KC,SF,McKinnley Jackson,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Decamerion Richardson,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Cade Stover,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Sione Vaki,0.0,10.0,17.0
 2026,16,2026_16_SF_KC,SF,Jacob Cowing,0.0,3.0,0.0
 2026,16,2026_16_LAC_MIA,LAC,Tarheeb Still,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,WAS,Jordan Magee,0.0,0.0,0.0
@@ -34652,6 +34704,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_ARI_NO,NO,Spencer Rattler,293.0,8.0,0.0
 2026,16,2026_16_CAR_PIT,CAR,Chau Smith-Wade,0.0,0.0,0.0
 2026,16,2026_16_LAC_MIA,MIA,Jaylin Simpson,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Tyrone Tracy Jr.,0.0,34.0,14.0
 2026,16,2026_16_LAC_MIA,MIA,Marcellas Dial Jr.,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Jamal Hill,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Khristian Boyd,0.0,0.0,0.0
@@ -34707,6 +34760,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,GB,Ty'Ron Hopper,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Evan Williams,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,IND,Anthony Gould,0.0,0.0,53.0
+2026,16,2026_16_NYG_DET,NYG,Andru Phillips,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Elijah Jones,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,KC,Jaden Hicks,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,Jeremiah Trotter Jr.,0.0,0.0,0.0
@@ -34723,6 +34777,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_TEN_LV,TEN,Cedric Gray,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Brandon Dorlus,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Kool-Aid McKinstry,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Tyler Nubin,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Javon Bullard,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,DEN,Troy Franklin,0.0,0.0,37.0
 2026,16,2026_16_BUF_DEN,BUF,Cole Bishop,0.0,0.0,0.0
@@ -34751,6 +34806,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,CHI,Caleb Williams,120.0,6.0,0.0
 2026,16,2026_16_GB_CHI,CHI,Rome Odunze,0.0,0.0,16.0
 2026,16,2026_16_CLE_BAL,CLE,Malachi Corley,0.0,0.0,17.0
+2026,16,2026_16_NYG_DET,NYG,J.J. McCarthy,182.0,5.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Dallas Turner,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,David Olajiga,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Savion Williams,0.0,0.0,105.0
@@ -34831,6 +34887,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,CHI,Kyle Monangai,0.0,54.0,9.0
 2026,16,2026_16_TB_ATL,TB,Tez Johnson,0.0,0.0,-4.0
 2026,16,2026_16_WAS_MIN,WAS,Jacory Croskey-Merritt,0.0,128.0,14.0
+2026,16,2026_16_NYG_DET,NYG,Korie Black,0.0,0.0,0.0
 2026,16,2026_16_SF_KC,SF,Connor Colby,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Adin Huntington,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Gage Larvadain,0.0,0.0,6.0
@@ -34861,6 +34918,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_WAS_MIN,MIN,Zemaiah Vaughn,0.0,0.0,0.0
 2026,16,2026_16_WAS_MIN,MIN,Ben Yurosek,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Xavier Restrepo,0.0,0.0,30.0
+2026,16,2026_16_NYG_DET,NYG,Ben Sauls,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Ke'Shawn Williams,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Corey Kiner,0.0,24.0,0.0
 2026,16,2026_16_SF_KC,SF,Sebastian Valdez,0.0,0.0,0.0
@@ -34893,12 +34951,15 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CLE_BAL,CLE,Shedeur Sanders,232.0,14.0,0.0
 2026,16,2026_16_SF_KC,KC,Nohl Williams,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Cam Ward,225.0,15.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Abdul Carter,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Mason Graham,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,BAL,Malaki Starks,0.0,0.0,0.0
 2026,16,2026_16_GB_CHI,GB,Anthony Campbell,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Darius Alexander,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,ARI,Walter Nolen,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,PHI,Jihaad Campbell,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Deone Walker,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Cam Skattebo,0.0,16.0,7.0
 2026,16,2026_16_NE_NYJ,NE,Craig Woodson,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Bhayshul Tuten,0.0,55.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Jack Kiser,0.0,0.0,0.0
@@ -34916,6 +34977,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_HOU_PHI,PHI,Andrew Mukuba,0.0,0.0,0.0
 2026,16,2026_16_TEN_LV,TEN,Oluwafemi Oladejo,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Shemar Stewart,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Ahmed Hassanein,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Quinshon Judkins,0.0,36.0,4.0
 2026,16,2026_16_CIN_IND,CIN,Dohnte Meyers,0.0,3.0,2.0
 2026,16,2026_16_JAX_DAL,DAL,Caleb Downs,0.0,0.0,0.0
@@ -34960,6 +35022,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CLE_BAL,CLE,Denzel Boston,0.0,0.0,79.0
 2026,16,2026_16_WAS_MIN,WAS,Antonio Williams,0.0,0.0,103.0
 2026,16,2026_16_ARI_NO,NO,Oscar Delp,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Malachi Fields,0.0,0.0,9.0
 2026,16,2026_16_CIN_IND,IND,AJ Haulcy,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Zachariah Branch,0.0,0.0,39.0
 2026,16,2026_16_TB_ATL,TB,Ted Hurst III,0.0,0.0,51.0
@@ -34982,8 +35045,10 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_GB_CHI,CHI,Keyshaun Elliott,0.0,0.0,0.0
 2026,16,2026_16_ARI_NO,NO,Lorenzo Styles Jr.,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,TB,Bauer Sharp,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Bobby Jamison-Travis,0.0,0.0,0.0
 2026,16,2026_16_LAC_MIA,MIA,Kaytron Allen,0.0,25.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Josh Cameron,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Jack Kelly,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Namdi Obiazor,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Harold Perkins Jr.,0.0,0.0,0.0
 2026,16,2026_16_CIN_IND,CIN,Jack Endries,0.0,0.0,12.0
@@ -35015,8 +35080,10 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_CAR_PIT,PIT,Robert Spears-Jennings,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Wesley Bailey,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Kayden McDonald,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,DET,Derrick Moore,0.0,0.0,0.0
 2026,16,2026_16_BUF_DEN,BUF,Kaleb Elarms-Orr,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NE,Erick Hunter,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Colton Hood,0.0,0.0,0.0
 2026,16,2026_16_HOU_PHI,HOU,Wade Woodaz,0.0,0.0,0.0
 2026,16,2026_16_TB_ATL,ATL,Avieon Terrell,0.0,0.0,0.0
 2026,16,2026_16_CLE_BAL,CLE,Emmanuel McNeil-Warren,0.0,0.0,0.0
@@ -35032,6 +35099,7 @@ season,week,game_id,team,player,passing_yards,rushing_yards,receiving_yards
 2026,16,2026_16_TB_ATL,TB,Josiah Trotter,0.0,0.0,0.0
 2026,16,2026_16_JAX_DAL,JAX,Nate Boerkircher,0.0,0.0,14.0
 2026,16,2026_16_TEN_LV,TEN,Keldric Faulk,0.0,0.0,0.0
+2026,16,2026_16_NYG_DET,NYG,Arvell Reese,0.0,0.0,0.0
 2026,16,2026_16_LA_SEA,LA,Max Klare,0.0,0.0,0.0
 2026,16,2026_16_NE_NYJ,NYJ,Omar Cooper Jr.,0.0,0.0,62.0
 2026,16,2026_16_CIN_IND,IND,Bryce Boettcher,0.0,0.0,0.0
