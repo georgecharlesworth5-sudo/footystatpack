@@ -92838,3 +92838,291 @@ date,time,course,region,code,rtype,going,class,ran,horse,jockey,trainer,age,draw
 2026-12-28,18:00,Southwell,uk,flat,Handicap,Standard,6,8,Overbudget,A Mullen,M Appleby,3,5,9-7,3.75,6
 2026-12-28,18:00,Southwell,uk,flat,Handicap,Standard,6,8,On Key,Tyler Heard,S Dixon,4,10,8-11,10.0,7
 2026-12-28,18:00,Southwell,uk,flat,Handicap,Standard,6,8,Komorkis,Sean Kirrane,L A Mullaney,4,4,9-7,7.5,8
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Fortune Lad,Mr B O'Neill,D M Christie,6,,12-0,2.88,1
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Bower House Boy,Mr E T Mellerick,A Lee,8,,12-0,41.0,2
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Our Story,Mr B Aherne,Garry Aherne,8,,12-0,51.0,3
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Johnny K,Mr E Mahon,J J Mangan,7,,12-0,8.5,4
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Clough Clouds,Mr N McParlan,Gerald Quinn,6,,12-0,6.0,5
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Comeoutofthefog,Mr C J Shine,J J Hanlon,5,,12-0,19.0,6
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Yewtree Hill,Mr A J Lord,C Collins,9,,12-0,15.0,7
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Nibbles,Mr T O'Connor,T O'Connor,9,,12-0,34.0,8
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Liscolman,Mr L Whitty,William P Murphy,7,,12-0,51.0,0
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Hunt Away,Mr A Burke-Ott,Miss M Harding,6,,12-0,3.25,0
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Cadoudal Saint,Mr D McGill,Gerald Quinn,8,,12-0,10.0,0
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Seventy Eight Team,Mr C K Whyte,P J Gilligan,8,,11-7,126.0,0
+2026-12-29,11:40,Limerick,ire,chase,Maiden,Soft to Heavy,,13,Thetownilovedsowel,Mr J L Scallan,P J Gilligan,7,,12-0,126.0,0
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Only One Blue,Freddie Mitchell,M Comley,4,,11-6,10.0,1
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Uhtred Ragnarson,Troy Walsh,A King,5,,11-6,6.5,2
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Imperial Trooper,Luke Scott,J Candlish,4,,11-7,3.5,3
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Paddys Policy,Harry Brown,D McCain Jnr,6,,11-6,3.0,4
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Deferred Interest,Harry Atkins,N P Mulholland,5,,11-2,29.0,5
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Lunar Orbit,Mr S Burton,S-J Davies,4,,11-4,51.0,6
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Loopy Mag,Oscar Palmer,J Parkinson & S Smith,5,,11-3,17.0,7
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Northwest Passage,William Shanahan,I Furtado,4,,11-9,6.5,8
+2026-12-29,11:45,Doncaster,uk,hurdle,Handicap,Good,4,9,Chillingham,Joshua Thompson,Micky Hammond,7,,11-3,26.0,9
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Ceol Agus Craic,Keith Donoghue,G P Cromwell,3,,11-0,2.25,1
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Deeextragear,Ricky Doyle,C W J Farrell,3,,11-0,5.0,2
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Galyyath,Donagh Meyler,P J Gilligan,3,,11-0,126.0,3
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Unwanted,Peter Smithers,P Roche,3,,11-0,21.0,4
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Flip A Coin,Shane Markey,A McCann,3,,11-0,51.0,5
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Irish Fusilier,Daniel King,T Cooper,3,,10-7,8.0,6
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Gynto,Danny Gilligan,G Elliott,3,,11-0,15.0,7
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Toll Road,Sean Flanagan,P Nolan,3,,11-0,21.0,8
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Quatre Saison,Mark Walsh,G Elliott,3,,11-0,8.0,9
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Try Once More,Cian Cullinan,F J Flood,3,,10-7,101.0,10
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Rich Treasure,Mr A P Ryan,A D Leahy,3,,11-0,67.0,11
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Silk's Legacy,Josh Williamson,G Elliott,3,,10-7,151.0,12
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Pardi,Alan O'Sullivan,E M O'Sullivan,3,,11-0,51.0,13
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Downings Bay,Harry Sexton,J G Burns,3,,11-0,201.0,0
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Castlewarden West,Kevin Healy,A Murray,3,,11-0,29.0,0
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Mahon's Party,Michael Kenneally,D Hogan,3,,11-0,6.0,0
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Westmoreland Star,Gearoid Brouder,T Hogan,3,,10-7,151.0,0
+2026-12-29,12:00,Leopardstown,ire,hurdle,Conditions/Class,Good to Yielding,,18,Newbawn Lady,Jordan Gainford,E D Delany,3,,10-7,81.0,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Slotty Dotty,Ian Power,Bernard Crowley,8,,11-7,13.0,1
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Aleish Lass,Gavin Brouder,M Winters,7,,10-11,6.5,2
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Kellys Corner,Phillip Enright,C Collins,5,,10-10,15.0,3
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Ringdufferin,Eoin Staples,A L T Moore,8,,11-10,15.0,4
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,It's Not His Fault,Thomas O'Connor,E McNamara,5,,10-12,19.0,5
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Danny The Champ,Alex Harvey,J C McConnell,5,,11-0,15.0,6
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Snow Punt,Philip Byrnes,Brendan Walsh,9,,11-0,13.0,7
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Leni's Law,Simon Torrens,Liz Doyle,7,,11-3,17.0,8
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Petit King,J J Slevin,E Cawley,10,,10-13,19.0,9
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Humble Brag,Sam Ewing,Brian Hassett,5,,11-6,6.5,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Shotgun Jack,Luke Burke Ott,A Ott,8,,11-2,6.5,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Jackmoon,Jordan Canavan,J P Flavin,7,,11-12,13.0,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Buddy Holly,Gary Noonan,E McNamara,5,,11-8,34.0,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Kingkong Ciergues,Ross Sugrue,P J Rothwell,6,,11-4,5.0,0
+2026-12-29,12:15,Limerick,ire,chase,Handicap,Soft to Heavy,,15,Is Charlie Around,Sean O'Keeffe,Eamon Courtney,7,,11-9,12.0,0
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Louis Winthorpe,Sean Flanagan,B Connell,5,,11-12,6.0,1
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Gonewild,Conor Brassil,M Brassil,5,,11-12,26.0,2
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Cool Consul,Brian Hayes,W P Mullins,6,,11-12,41.0,3
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,The Old Head,Keith Donoghue,G P Cromwell,5,,11-12,4.5,4
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Border Lad,Darragh O'Keeffe,H De Bromhead,5,,11-12,21.0,5
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Tatum,Donagh Meyler,N Meade,5,,11-5,151.0,6
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Granite Bay,Peter Smithers,J P Fahey,5,,11-12,21.0,7
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Crios Cu Chulainn,Harry Sexton,D K Walsh,5,,11-5,251.0,8
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Macdonagh Park,Michael Kenneally,D Hogan,5,,11-12,151.0,9
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Green Splendour,Paul Townend,W P Mullins,6,,11-12,8.5,0
+2026-12-29,12:30,Leopardstown,ire,hurdle,Maiden,Good to Yielding,,11,Charismatic Kid,Danny Gilligan,G Elliott,5,,11-12,1.83,0
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,L'appel Du Large,Bruce Lynn,N W Alexander,5,,11-4,13.0,1
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Lonely Dancer,Conor Rabbitt,G Bewley,8,,10-11,9.0,2
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Vino Victrix,D R Fox,L Russell & M Scudamore,8,,11-4,3.25,3
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Middle Please,Gregor Walkingshaw,L Russell & M Scudamore,6,,11-4,5.0,4
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Countryman Joe,Ryan Mania,Mrs J Walton,6,,11-4,301.0,5
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Lady O'larkin,P W Wadge,Mrs J Stephen,5,,10-11,26.0,6
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Royal Blaze,Craig Nichol,Ewan Whillans,5,,11-4,5.0,7
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Office Banter,Callum Bewley,Ewan Whillans,4,,11-4,67.0,8
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Laser Des Mottes,Sean Quinlan,W Coltherd,5,,11-4,151.0,9
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Am I Bovvered,Harry Reed,Miss S E Forster,6,,10-11,81.0,10
+2026-12-29,12:37,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Biscuit Billy,B S Hughes,A M Thomson,5,,11-4,4.33,0
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Lady Magic,G Sheehan,T Symonds,5,,11-7,4.33,1
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Beauty In The Park,Sam Twiston-Davies,P F Nicholls,6,,11-2,12.0,2
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Tenter Le Tout,Toby McCain-Mitchell,Chester Williams,4,,11-13,26.0,3
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Fern Gully,Brendan Powell,Miss E C Lavelle,6,,11-13,3.75,4
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Just A Glance,Jack Stenhouse,I Chanin,6,,11-12,5.0,5
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Miss Kingston,C Gethings,A Ralph,5,,11-5,10.0,6
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Hornica,Ben Jones,B Pauling,6,,11-9,10.0,7
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Queenie St Clair,Freddie Keighley,Nick Scholfield,6,,11-12,23.0,8
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Love Sonnet,Rex Dingle,Tim Vaughan,4,,11-6,15.0,0
+2026-12-29,12:43,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,10,Aj's Diamond,Freddie Gordon,C Gordon,6,,11-6,13.0,0
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Wild As Fire,Sarah Kavanagh,E Cawley,10,,10-0,15.0,1
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Fenian Maxios,Kevin A Murphy,M Winters,5,,10-13,4.0,2
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Springboard,Sean O'Keeffe,M J McDonagh,7,,11-2,4.0,3
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Ruled By The Sun,Mr L Hackett,R Hackett,5,,11-6,17.0,4
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Messire Des Bordes,Eoin Staples,G P Cromwell,4,,11-6,5.0,5
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Ballinaboola Hanna,Simon Torrens,R Donohoe,5,,10-9,17.0,6
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Affiniseaandbeyond,Thomas O'Connor,E Doyle,5,,11-13,41.0,7
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Gerrymandering,Caragh Monaghan,W J McLernon,8,,10-5,21.0,8
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Ahellofaman,Gary Noonan,J J Hanlon,4,,10-12,19.0,9
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Sanctity Of Space,Alex Harvey,J C McConnell,5,,11-6,67.0,10
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Boy Gin Go,John Shinnick,E M O'Sullivan,6,,11-11,51.0,11
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Alright George,Ross Sugrue,P J Rothwell,6,,10-12,4.5,12
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Coffeys Forge,Phillip Enright,S Aherne,10,,11-3,34.0,0
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Rockon Henry,Ben Kennedy,F Feeney,11,,10-0,67.0,0
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Castle Garden,J J Slevin,Brian Hassett,4,,10-13,29.0,0
+2026-12-29,12:50,Limerick,ire,hurdle,Handicap,Soft to Heavy,,16,Itaintmebabe,Alan King,Joseph M Daly,7,,10-9,41.0,0
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,Drop Kick,Jamie Hamilton,M Walford,5,,11-10,3.5,1
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,The Kings Soldier,Oscar Palmer,P Winks,5,,10-2,23.0,2
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,Walk Tall,Freddie Gingell,J Tizzard,6,,12-0,3.75,3
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,Southfield Finale,Ben Godfrey,A J Honeyball,6,,11-13,13.0,0
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,Klic Boum,Adam Wedge,Mrs C Williams,6,,11-9,5.0,0
+2026-12-29,12:55,Doncaster,uk,chase,Handicap,Good,5,6,Ridin Solo,Danny McMenamin,D McCain Jnr,8,,11-12,4.5,0
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Fiveandahalf,Keith Donoghue,G P Cromwell,4,,11-7,11.0,1
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Dedudefromhouston,Jordan Gainford,C Bowe,5,,11-2,29.0,2
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Darby O'gill,Danny Gilligan,G Elliott,4,,11-8,5.0,3
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Young Rebel,Harry Cobden,E Mullins,5,,10-13,2.1,4
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Mart Lane,Mr F Maguire,B Connell,5,,11-4,8.0,5
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Bells Grove,Kieren Buckley,E Buckley,5,,11-11,13.0,6
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Beckistine,Mark Walsh,M A Molloy,7,,11-7,15.0,7
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Confidence Within,Darragh O'Keeffe,P J Rothwell,5,,10-7,21.0,8
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Lyrical Park,Sean Flanagan,Gerard O'Leary,5,,11-12,41.0,9
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Straight Bourbon,Daniel King,M Magnussen,5,,11-5,29.0,10
+2026-12-29,13:05,Leopardstown,ire,hurdle,Handicap,Good to Yielding,,11,Rokanako,Michael Kenneally,Edward F Power,5,,10-11,17.0,11
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Koaly Play,Toby Wynne,O Greenall & J Guerriero,4,,11-4,3.75,1
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,King Kubala,Ryan Mania,A M Thomson,5,,11-4,1.73,2
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Camden Bard,D R Fox,L Russell & M Scudamore,6,,11-4,9.0,3
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Onyerbike,Jack Power,L Russell & M Scudamore,7,,11-4,41.0,4
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Measure Of A Man,B S Hughes,Ruth Jefferson,4,,11-4,4.5,5
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Yorgunnarock,Paul O'Brien,W Coltherd,5,,11-4,81.0,6
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Magical Major,Sean Quinlan,W Coltherd,4,,11-4,126.0,7
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Doubleosue,P W Wadge,L Russell & M Scudamore,5,,10-11,201.0,8
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Borders Eagle,Craig Nichol,Ewan Whillans,5,,11-4,251.0,9
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Koa Beau,Callum Bewley,Ewan Whillans,5,,11-4,251.0,10
+2026-12-29,13:10,Kelso,uk,hurdle,Maiden,Good to Soft (Good in places ),4,11,Royal March,Bruce Lynn,N W Alexander,5,,11-4,101.0,0
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Cappaho,Alex Harvey,D H Kelly,6,,10-6,51.0,1
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Quietrunsthedon,Eoin Staples,L P Cusack,8,,11-7,13.0,2
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Ballinaboola Jet,Sam Ewing,R Donohoe,9,,10-5,19.0,3
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Burning Like Fire,Thomas O'Connor,D Hogan,4,,11-13,13.0,4
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Qaasid,Simon Torrens,J J Hanlon,8,,11-13,26.0,5
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Ardera Gun,Mr B T Stone,E Doyle,6,,11-10,3.75,6
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Stily,Sean O'Keeffe,M J McDonagh,6,,10-4,4.5,7
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Strange Currency,Phillip Enright,B McMahon,6,,11-11,10.0,8
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Old Kenmare,J J Slevin,Eamon Courtney,7,,10-11,19.0,9
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Just For One,Mr J G Murphy,D G Murphy,5,,12-0,10.0,10
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Bridge View Star,Philip Byrnes,W J O'Doherty,6,,11-5,6.0,11
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Kaspar Des Bordes,Gary Noonan,E McCarthy,6,,12-0,19.0,12
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,The Yellow Capri,Ethan O'Sullivan,E M O'Sullivan,5,,10-10,34.0,13
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Bloomhill,Tiernan Power Roche,T Cleary,9,,10-13,67.0,0
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Only A Dollar,Ian Power,S Aherne,8,,10-11,29.0,0
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Hakensack,Ross Sugrue,P J Rothwell,7,,10-6,13.0,0
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Awordinyourear,John Shinnick,T O'Brien,5,,10-10,51.0,0
+2026-12-29,13:25,Limerick,ire,hurdle,Handicap,Soft to Heavy,,18,Not So Proper,Kevin A Murphy,C Byrnes,9,,10-5,51.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Rusty Harkness,Patrick M O'Brien,H De Bromhead,6,,11-7,9.0,1
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,I Am Lorenzo,Michael Kenneally,P Nolan,7,,11-5,11.0,2
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Fountain House,Peter Smithers,Ian McCarthy,8,,11-7,6.0,3
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Hermino AA,Gearoid Brouder,E McNamara,9,,11-2,23.0,4
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Il Silenzio,Paddy Hanlon,M Brassil,9,,10-0,23.0,5
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Daydream Nation,Paddy Cody,William Harvey,6,,11-7,8.5,6
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Affinity Rock,Carl Millar,C Collins,6,,10-11,13.0,7
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Patter Merchant,Kevin Healy,G Elliott,7,,11-10,15.0,8
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Banter At The Bar,Josh Williamson,M F Morris,6,,11-2,21.0,9
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Giant Haystacks,Shane Markey,R O'Sullivan,7,,10-8,19.0,10
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Clonbury Bridge,Alix Balfe,J P Dempsey,10,,10-2,51.0,11
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Spellacy's Cross,Dylan Kidd,J Barcoe,7,,10-0,41.0,12
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Jolie Jewel,Evan Nugent,B McMahon,7,,10-9,29.0,13
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Daily Present,Ross Berry,P Nolan,9,,11-9,29.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Raglan Road,Charlie O'Dwyer,H De Bromhead,8,,11-11,19.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Illtakehimmyself,Eoghan Finegan,E McNamara,5,,10-12,11.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Miss Doyenne,Sean Cleary-Farrell,H De Bromhead,6,,11-5,12.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Fort Dino,Danny Power,H De Bromhead,5,,11-11,9.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Rising Dust,Alan O'Sullivan,E Mullins,8,,11-6,17.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Onethreefivenotout,Aine Connolly,G Elliott,10,,10-8,21.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Minella Sixo,Harry Sexton,R K Watson,7,,11-1,34.0,0
+2026-12-29,13:37,Leopardstown,ire,chase,Handicap,Good to Yielding,,22,Kish Bank,James Smith,G Elliott,7,,11-9,34.0,0
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Gintime,Ella McGarry,N G Richards,6,,10-10,2.88,1
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Winds Of Winter,B S Hughes,G Bewley,8,,11-2,7.0,2
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Jem's Lilly,Paul O'Brien,Harry Derham,6,,12-0,2.88,3
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Guts And Glory,Ryan Mania,K Scott,4,,11-2,9.0,4
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Madame Bluebelle,Dominic Hislop,N W Alexander,7,,10-7,51.0,5
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Ip Up,Craig Nichol,Jedd O'Keeffe,8,,11-7,9.5,6
+2026-12-29,13:45,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),4,7,Frankies Fortune,D R Fox,L Russell & M Scudamore,6,,11-5,19.0,0
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Harwa,Mr R James,P Nolan,4,,11-5,7.0,1
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Minella Boss,Phillip Enright,O McKiernan,4,,11-2,8.0,2
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Nicky Larson,Sean O'Keeffe,P Nolan,3,,10-0,19.0,3
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Blue Train,Philip Byrnes,C Byrnes,4,,10-12,2.75,4
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Ole Ole,Eoin Staples,G P Cromwell,4,,11-12,2.62,5
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,Johnny Rambo,Rian Lane,D Duggan,4,,10-6,21.0,6
+2026-12-29,14:00,Limerick,ire,hurdle,Listed,Soft to Heavy,1,7,La Muleta,Shane O'Callaghan,P J Rothwell,4,,10-0,26.0,7
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Majolique,Paul Townend,W P Mullins,4,,11-0,4.0,1
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Tountinna,Daniel King,M Magnussen,5,,11-0,19.0,2
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Paul's Dream,Danny Mullins,A Mullins,7,,10-11,11.0,3
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,The Great Nudie,Jordan Gainford,C Bowe,6,,10-11,21.0,4
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Air Of Entitlement,Darragh O'Keeffe,H De Bromhead,7,,10-11,4.0,5
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Millstream Lady,Sean Flanagan,E McNamara,8,,10-11,17.0,6
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Ill Raise A Glass,Brian Hayes,M P Fitzgerald,6,,10-11,21.0,7
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Oldschool Outlaw,Harry Cobden,G Elliott,6,,11-3,3.5,8
+2026-12-29,14:10,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,9,Thisistheway,Cian Quirke,Yvonne Latta,7,,10-11,9.5,9
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,Krabat,Sean O'Keeffe,M J McDonagh,11,,11-4,4.0,1
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,Ludus Magnus,Eoin Staples,P Fenton,5,,11-2,1.83,2
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,Tiger Twins,Thomas O'Connor,E McCarthy,5,,11-0,8.0,3
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,The Night Agent,Gavin Brouder,D E Fitzgerald,8,,10-13,29.0,4
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,Hello Jack,Simon Torrens,E McNamara,6,,10-13,51.0,5
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,Colliers Quay,Gary Noonan,E McCarthy,5,,11-11,29.0,6
+2026-12-29,14:30,Limerick,ire,hurdle,Novice,Soft to Heavy,,7,The Stags,Sam Ewing,G Elliott,5,,11-0,6.0,0
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,Molly's Lad,Fern O'Brien,F O'Brien,4,,11-5,2.38,1
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,Mr Jukebox,S Bowen,W Greatrex,5,,11-11,3.0,2
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,High Dancer,Danny McMenamin,N G Richards,6,,11-11,5.5,3
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,Patrick's Wells,Oscar Palmer,J Parkinson & S Smith,7,,11-2,51.0,4
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,Pergamon,William Shanahan,J Candlish,5,,11-9,11.0,5
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,Viyanni,Calum Hogan,Harry Derham,5,,12-0,21.0,6
+2026-12-29,14:35,Doncaster,uk,hurdle,Handicap,Good,3,7,All Well And Good,Lorcan Murtagh,G Nicholls,6,,11-7,17.0,0
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Lossiemouth,Paul Townend,W P Mullins,7,,11-5,1.2,1
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Mange Tout,Mark Walsh,G Elliott,4,,11-5,11.0,2
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Jade De Grugy,Danny Mullins,W P Mullins,7,,11-5,15.0,3
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Glen Kiln,Brian Hayes,W P Mullins,7,,11-12,26.0,4
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Casheldale Lad,Danny Gilligan,G Elliott,6,,11-12,41.0,5
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,Golden Ace,Lorcan Williams,J Scott,8,,11-5,17.0,6
+2026-12-29,14:40,Leopardstown,ire,hurdle,Group/Graded,Good to Yielding,1,7,William Munny,Sean Flanagan,B Connell,8,,11-12,23.0,7
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Sunset Hill,Nathan Moscrop,S Corbett,7,,11-7,7.5,1
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Thorneylands,Callum Bewley,N G Richards,6,,10-12,6.5,2
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Eloi Du Puy,Bruce Lynn,N W Alexander,8,,11-5,8.5,3
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Berwick Law,B S Hughes,I Jardine,5,,10-6,3.5,4
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Big Storm Brewing,Harry Reed,T Davidson,7,,11-0,15.0,5
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Better Be Definite,Dominic Hislop,N W Alexander,8,,10-3,12.0,6
+2026-12-29,14:48,Kelso,uk,hurdle,Handicap,Good to Soft (Good in places ),3,7,Eagles Reprieve,Jack Power,L Russell & M Scudamore,5,,12-0,3.5,7
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Dieux Diligence,J J Slevin,J P O'Brien,4,,11-12,1.8,1
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Barrow Side Boy,Mr D O'Sullivan,P A Fahy,4,,11-12,126.0,2
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,For My Lady,Ross Sugrue,P J Rothwell,5,,11-5,6.0,3
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Pros And Cons,Sean O'Keeffe,S Neville,5,,11-12,7.0,4
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Pillars Presence,Philip Byrnes,J Conheady,4,,11-12,126.0,5
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,In Around Thehouse,Simon Torrens,S Curling,5,,11-12,34.0,6
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Sumoscalier,Tiernan Power Roche,S Curling,4,,11-12,81.0,7
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Idaho Sunrise,Gary Noonan,E McCarthy,5,,11-12,67.0,8
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Max The Lad,Eoin Walsh,E Cawley,4,,11-12,21.0,9
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,A Poets Day Out,Phillip Enright,R Tyner,4,,11-12,201.0,10
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Its My Party,Ben Mulligan,Paul Mulligan,4,,11-12,201.0,0
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Dinner Dance,Sam Ewing,G Elliott,5,,11-5,4.0,0
+2026-12-29,15:03,Limerick,ire,hurdle,Maiden,Soft to Heavy,,13,Afondou,Thomas O'Connor,E Seymour,4,,11-12,251.0,0
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Lieber Nicc,Darragh O'Keeffe,H De Bromhead,7,,11-2,10.0,1
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Le Moulin Rouge,Alan O'Sullivan,P Nolan,5,,11-1,8.0,2
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Dream On Baby,Donagh Meyler,E Mullins,6,,11-2,13.0,3
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Blake,Joshua Halford,N Meade,5,,11-9,12.0,4
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Riskaway,Aine Connolly,G Elliott,6,,10-13,21.0,5
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Ol Man Dingle,Michael Kenneally,E Griffin,7,,11-8,8.0,6
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Ragmans Corner,Eoghan Finegan,G Keane,7,,11-4,11.0,7
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Jarrive De Mee,Mr P W Mullins,W P Mullins,7,,11-4,15.0,8
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Beckett Rock,Mike O'Connor,H De Bromhead,7,,11-9,26.0,9
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Skylight Hustle,Danny Gilligan,G Elliott,6,,11-12,7.0,10
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Matt Connor,Mark Walsh,J P Dempsey,6,,10-11,13.0,11
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Tinto De Verano,Cian Quirke,Yvonne Latta,6,,10-5,10.0,0
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Champagne Kid,Patrick M O'Brien,P E Collins,7,,10-11,15.0,0
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Ifiwerearichman,Conor Stone-Walsh,P Nolan,8,,10-8,29.0,0
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,The Passing Wife,Keith Donoghue,G P Cromwell,7,,11-12,10.0,0
+2026-12-29,15:14,Leopardstown,ire,hurdle,Listed,Good to Yielding,1,16,Mister Pessimistic,Jordan Gainford,H De Bromhead,5,,10-10,13.0,0
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Beat The Bat,Bryan Carver,H Fry,8,,12-1,13.0,1
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Sappingirl,Sam Twiston-Davies,P F Nicholls,5,,11-8,2.75,2
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,King Of The Road,Ben Jones,B Pauling,7,,10-5,15.0,3
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Spirits Bay,Toby McCain-Mitchell,N & W Twiston-Davies,8,,11-8,11.0,4
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,El Galactico,R P McLernon,N P Mulholland,6,,10-13,29.0,5
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Court In The Act,James Bowen,Harry Derham,7,,11-7,34.0,6
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Coolnav,Rex Dingle,J Scott,5,,11-2,8.5,7
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Don't Wind Me Up,Sean Houlihan,P Hobbs & J White,7,,11-0,51.0,8
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Glen Road,Jack Tudor,J Parkinson & S Smith,7,,11-0,41.0,9
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Margaret's Legacy,Harry Bannister,W Greatrex,9,,11-8,29.0,10
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Red Acres Max,G Sheehan,Jamie Snowden,5,,11-0,3.5,11
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Green Hope,C Gethings,Miss J S Davis,5,,11-10,81.0,0
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,I'm A Lumberjack,Brendan Powell,A King,7,,11-4,12.0,0
+2026-12-29,15:30,Newbury,uk,hurdle,Handicap,Good to Soft (Soft in Places),3,14,Zillow,Jack O'Neill,Faye Bramley,6,,11-0,41.0,0
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Whispered Verdict,Shane O'Callaghan,R O'Sullivan,4,,11-12,13.0,1
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Nothingtodowithyou,Luke Burke Ott,A Ott,7,,11-12,9.0,2
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Coq Noir,P J O'Hanlon,G Elliott,5,,11-12,4.33,3
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Blueys Unicorse,Ben Harvey,D M Christie,8,,11-12,17.0,4
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Apples Delight,Sam Ewing,G Elliott,4,,11-12,11.0,5
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Cross Of Moanrue,Ross Sugrue,P J Rothwell,6,,11-12,3.0,6
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Tommie K,Phillip Enright,R Tyner,5,,11-12,29.0,7
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Haydens Star,Ricky Doyle,Eamon Courtney,4,,11-12,26.0,8
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Days Go By,Mr R W Barron,E McNamara,4,,11-12,13.0,9
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,King Idaho,Philip Byrnes,C Byrnes,5,,11-12,19.0,10
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Sea Swirl,John Aherne,L Walshe,6,,11-5,126.0,11
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Madison Twist,Mr B Doyle Murphy,Liz Doyle,4,,11-12,23.0,0
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,An Capaill Oir,Dylan O'Connor,J J Hanlon,4,,11-12,201.0,0
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Its My Twist,J J Slevin,Paul Mulligan,4,,11-12,126.0,0
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,Maganey,Philip Donovan,S Neville,7,,11-12,6.0,0
+2026-12-29,15:33,Limerick,ire,hurdle,Maiden,Soft to Heavy,,16,The Poitin Maker,Eoin Staples,D Duggan,7,,11-12,151.0,0
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Ceasar's Ball,Mr P W Mullins,W P Mullins,4,,12-0,1.83,1
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Golden Current,Mr J Dunne,G Elliott,5,,12-0,3.75,2
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Mhi Milani,Mr H C Swan,P T Foley,4,,12-0,15.0,3
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Aruntotheace,Mr J L Gleeson,M Brassil,4,,11-7,8.0,4
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Rockonfamouslee,Mr O T Gilligan,P J Gilligan,4,,12-0,67.0,5
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Montyvango,Mr D G Lavery,E D Delany,4,,11-7,101.0,6
+2026-12-29,15:44,Leopardstown,ire,flat,Conditions/Class,Good to Yielding,,7,Kauto Kid,Mr F Maguire,Colm Ryan,4,,11-7,8.5,0
