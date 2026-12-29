@@ -38970,7 +38970,7 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401910201,2026-12-27,2027,2,5217746,Yang Hansen,22,Portland Trail Blazers,7.0,2,1,0,0
 401910201,2026-12-27,2027,2,5258459,Ebuka Okorie,8,Detroit Pistons,18.0,5,2,4,1
 401910202,2026-12-27,2027,2,6440,Tobias Harris,24,San Antonio Spurs,28.0,11,7,3,2
-401910202,2026-12-27,2027,2,6578,Harrison Barnes,24,San Antonio Spurs,18.0,6,1,2,2
+401910202,2026-12-27,2027,2,6578,Harrison Barnes,24,San Antonio Spurs,18.0,6,2,2,2
 401910202,2026-12-27,2027,2,2578185,Dorian Finney-Smith,1,Atlanta Hawks,9.0,0,0,1,0
 401910202,2026-12-27,2027,2,3064560,Luke Kornet,24,San Antonio Spurs,22.0,2,6,1,0
 401910202,2026-12-27,2027,2,3146557,Jock Landale,1,Atlanta Hawks,19.0,11,6,2,1
@@ -38986,7 +38986,7 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401910202,2026-12-27,2027,2,4845367,Stephon Castle,24,San Antonio Spurs,28.0,24,4,4,3
 401910202,2026-12-27,2027,2,4869342,Dyson Daniels,1,Atlanta Hawks,26.0,13,8,3,1
 401910202,2026-12-27,2027,2,5037871,Dylan Harper,24,San Antonio Spurs,28.0,26,4,8,4
-401910202,2026-12-27,2027,2,5061568,Carter Bryant,24,San Antonio Spurs,25.0,21,3,2,4
+401910202,2026-12-27,2027,2,5061568,Carter Bryant,24,San Antonio Spurs,25.0,21,2,2,4
 401910202,2026-12-27,2027,2,5105809,Tarris Reed Jr.,24,San Antonio Spurs,17.0,7,9,2,0
 401910202,2026-12-27,2027,2,5106262,Zuby Ejiofor,1,Atlanta Hawks,29.0,10,10,1,1
 401910202,2026-12-27,2027,2,5107968,Ja'Kobi Gillespie,24,San Antonio Spurs,18.0,7,5,4,1
@@ -39078,3 +39078,97 @@ game_id,date,season,season_type,athlete_id,player,team_id,team,mins,points,rebou
 401910206,2026-12-27,2027,2,5060631,Adou Thiero,13,Los Angeles Lakers,12.0,3,3,0,1
 401910206,2026-12-27,2027,2,5105817,Carson Cooper,13,Los Angeles Lakers,14.0,0,5,0,0
 401910206,2026-12-27,2027,2,5112087,Jaylen Wells,29,Memphis Grizzlies,22.0,8,3,3,2
+401910207,2026-12-28,2027,2,3442,DeAndre Jordan,3,New Orleans Pelicans,15.0,0,6,0,0
+401910207,2026-12-28,2027,2,2993874,Kyle Anderson,28,Toronto Raptors,3.0,0,0,0,0
+401910207,2026-12-28,2027,2,3134908,Jakob Poeltl,28,Toronto Raptors,29.0,20,9,4,0
+401910207,2026-12-28,2027,2,3907823,Terance Mann,3,New Orleans Pelicans,8.0,6,1,1,2
+401910207,2026-12-28,2027,2,4277813,Herbert Jones,3,New Orleans Pelicans,21.0,4,5,0,0
+401910207,2026-12-28,2027,2,4278104,Michael Porter Jr.,3,New Orleans Pelicans,25.0,10,0,2,2
+401910207,2026-12-28,2027,2,4395625,RJ Barrett,28,Toronto Raptors,36.0,27,4,5,1
+401910207,2026-12-28,2027,2,4395628,Zion Williamson,3,New Orleans Pelicans,30.0,12,3,2,0
+401910207,2026-12-28,2027,2,4395724,Immanuel Quickley,28,Toronto Raptors,30.0,23,4,10,3
+401910207,2026-12-28,2027,2,4397136,Saddiq Bey,3,New Orleans Pelicans,23.0,16,3,2,2
+401910207,2026-12-28,2027,2,4397784,Malachi Smith,28,Toronto Raptors,3.0,0,0,0,0
+401910207,2026-12-28,2027,2,4431675,Trendon Watford,3,New Orleans Pelicans,16.0,3,2,1,1
+401910207,2026-12-28,2027,2,4431893,Jamison Battle,28,Toronto Raptors,22.0,5,5,0,1
+401910207,2026-12-28,2027,2,4432241,Jamal Shead,28,Toronto Raptors,25.0,2,3,5,0
+401910207,2026-12-28,2027,2,4432586,Nate Bittle,28,Toronto Raptors,5.0,0,1,0,0
+401910207,2026-12-28,2027,2,4432737,Jaden Bradley,28,Toronto Raptors,3.0,0,0,0,0
+401910207,2026-12-28,2027,2,4437244,Jalen Green,3,New Orleans Pelicans,27.0,14,1,1,1
+401910207,2026-12-28,2027,2,4576086,Bryce McGowens,3,New Orleans Pelicans,7.0,0,0,0,0
+401910207,2026-12-28,2027,2,4683634,Bennedict Mathurin,3,New Orleans Pelicans,10.0,6,1,1,1
+401910207,2026-12-28,2027,2,4684272,Ja'Kobe Walter,28,Toronto Raptors,21.0,9,1,0,3
+401910207,2026-12-28,2027,2,4702656,Alijah Martin,28,Toronto Raptors,17.0,6,2,1,2
+401910207,2026-12-28,2027,2,4869780,Derik Queen,3,New Orleans Pelicans,20.0,6,9,5,0
+401910207,2026-12-28,2027,2,4997538,Karlo Matkovic,3,New Orleans Pelicans,3.0,2,1,0,0
+401910207,2026-12-28,2027,2,5061589,Yves Missi,3,New Orleans Pelicans,6.0,2,2,0,0
+401910207,2026-12-28,2027,2,5093267,Collin Murray-Boyles,28,Toronto Raptors,30.0,14,13,2,0
+401910207,2026-12-28,2027,2,5144091,Jeremiah Fears,3,New Orleans Pelicans,29.0,14,4,6,0
+401910207,2026-12-28,2027,2,5149115,Allen Graves,28,Toronto Raptors,18.0,2,5,0,0
+401910208,2026-12-28,2027,2,3992,James Harden,5,Cleveland Cavaliers,36.0,24,5,4,3
+401910208,2026-12-28,2027,2,4251,Paul George,2,Boston Celtics,35.0,20,8,6,4
+401910208,2026-12-28,2027,2,3078576,Derrick White,2,Boston Celtics,33.0,12,3,7,2
+401910208,2026-12-28,2027,2,3908809,Donovan Mitchell,5,Cleveland Cavaliers,36.0,24,3,5,2
+401910208,2026-12-28,2027,2,3934723,Thomas Bryant,5,Cleveland Cavaliers,11.0,2,1,0,0
+401910208,2026-12-28,2027,2,4065648,Jayson Tatum,2,Boston Celtics,34.0,22,4,7,2
+401910208,2026-12-28,2027,2,4065804,Sam Hauser,2,Boston Celtics,17.0,6,2,1,2
+401910208,2026-12-28,2027,2,4066328,Jarrett Allen,5,Cleveland Cavaliers,27.0,10,6,4,0
+401910208,2026-12-28,2027,2,4066354,Payton Pritchard,2,Boston Celtics,34.0,28,3,5,7
+401910208,2026-12-28,2027,2,4066757,Sam Merrill,5,Cleveland Cavaliers,32.0,15,6,3,5
+401910208,2026-12-28,2027,2,4277951,Luka Garza,2,Boston Celtics,5.0,3,1,1,1
+401910208,2026-12-28,2027,2,4351852,Mitchell Robinson,2,Boston Celtics,20.0,10,6,0,0
+401910208,2026-12-28,2027,2,4397424,Neemias Queta,2,Boston Celtics,23.0,16,7,1,0
+401910208,2026-12-28,2027,2,4432158,Evan Mobley,5,Cleveland Cavaliers,34.0,21,8,5,2
+401910208,2026-12-28,2027,2,4576087,Peyton Watson,5,Cleveland Cavaliers,30.0,17,5,2,3
+401910208,2026-12-28,2027,2,4593841,Baylor Scheierman,2,Boston Celtics,16.0,7,4,4,1
+401910208,2026-12-28,2027,2,4683689,Jordan Walsh,2,Boston Celtics,18.0,8,3,1,2
+401910208,2026-12-28,2027,2,4701233,Craig Porter Jr.,5,Cleveland Cavaliers,18.0,0,2,1,0
+401910208,2026-12-28,2027,2,5023693,Tyrese Proctor,5,Cleveland Cavaliers,12.0,5,1,0,1
+401910208,2026-12-28,2027,2,5041951,Meleek Thomas,5,Cleveland Cavaliers,6.0,2,2,0,0
+401910208,2026-12-28,2027,2,5175647,Hugo Gonzalez,2,Boston Celtics,5.0,2,1,0,0
+401910209,2026-12-28,2027,2,2990969,Georges Niang,9,Golden State Warriors,24.0,17,5,0,3
+401910209,2026-12-28,2027,2,3134903,Gary Payton II,9,Golden State Warriors,16.0,6,2,1,0
+401910209,2026-12-28,2027,2,3136193,Devin Booker,21,Phoenix Suns,39.0,32,1,4,5
+401910209,2026-12-28,2027,2,3907497,Dejounte Murray,21,Phoenix Suns,30.0,23,2,6,3
+401910209,2026-12-28,2027,2,3913174,Luke Kennard,21,Phoenix Suns,15.0,2,1,2,0
+401910209,2026-12-28,2027,2,4066383,Miles Bridges,21,Phoenix Suns,35.0,21,8,2,1
+401910209,2026-12-28,2027,2,4278402,Jordan Goodwin,21,Phoenix Suns,23.0,1,5,3,0
+401910209,2026-12-28,2027,2,4278585,Collin Gillespie,21,Phoenix Suns,17.0,11,0,2,2
+401910209,2026-12-28,2027,2,4280245,Jamaree Bouyea,21,Phoenix Suns,2.0,0,0,0,0
+401910209,2026-12-28,2027,2,4397040,Brandon Williams,9,Golden State Warriors,22.0,34,5,5,3
+401910209,2026-12-28,2027,2,4397886,Charles Bassey,9,Golden State Warriors,30.0,6,12,3,0
+401910209,2026-12-28,2027,2,4433149,LJ Cryer,9,Golden State Warriors,6.0,0,1,2,0
+401910209,2026-12-28,2027,2,4601023,Oso Ighodaro,21,Phoenix Suns,18.0,4,3,1,0
+401910209,2026-12-28,2027,2,4703396,Graham Ike,9,Golden State Warriors,16.0,4,5,3,0
+401910209,2026-12-28,2027,2,4709138,Brandin Podziemski,9,Golden State Warriors,31.0,15,0,1,3
+401910209,2026-12-28,2027,2,4888725,Ryan Dunn,21,Phoenix Suns,29.0,14,7,3,1
+401910209,2026-12-28,2027,2,4897262,Will Richard,9,Golden State Warriors,15.0,4,2,1,0
+401910209,2026-12-28,2027,2,4897449,Malevy Leons,9,Golden State Warriors,21.0,0,4,0,0
+401910209,2026-12-28,2027,2,4997536,Gui Santos,9,Golden State Warriors,28.0,5,3,8,0
+401910209,2026-12-28,2027,2,5105977,Rasheer Fleming,21,Phoenix Suns,5.0,0,1,0,0
+401910209,2026-12-28,2027,2,5175737,Yaxel Lendeborg,9,Golden State Warriors,32.0,16,4,4,1
+401910209,2026-12-28,2027,2,5203685,Khaman Maluach,21,Phoenix Suns,29.0,2,9,2,0
+401910210,2026-12-28,2027,2,2991139,Kris Dunn,7,Denver Nuggets,30.0,7,4,3,1
+401910210,2026-12-28,2027,2,3032976,Rudy Gobert,16,Minnesota Timberwolves,36.0,17,20,6,0
+401910210,2026-12-28,2027,2,3112335,Nikola Jokic,7,Denver Nuggets,36.0,32,7,2,4
+401910210,2026-12-28,2027,2,3135046,Tyus Jones,7,Denver Nuggets,3.0,0,0,0,0
+401910210,2026-12-28,2027,2,3136196,Trey Lyles,16,Minnesota Timberwolves,24.0,8,4,4,2
+401910210,2026-12-28,2027,2,3138196,Cameron Johnson,7,Denver Nuggets,25.0,0,1,1,0
+401910210,2026-12-28,2027,2,3934673,Donte DiVincenzo,16,Minnesota Timberwolves,21.0,8,5,3,2
+401910210,2026-12-28,2027,2,3936099,Derrick Jones Jr.,7,Denver Nuggets,6.0,3,3,0,0
+401910210,2026-12-28,2027,2,3936299,Jamal Murray,7,Denver Nuggets,37.0,19,4,9,1
+401910210,2026-12-28,2027,2,4065813,Alpha Diallo,7,Denver Nuggets,3.0,3,0,0,1
+401910210,2026-12-28,2027,2,4277848,Marvin Bagley III,7,Denver Nuggets,18.0,8,6,1,0
+401910210,2026-12-28,2027,2,4397002,Ayo Dosunmu,16,Minnesota Timberwolves,33.0,16,9,4,2
+401910210,2026-12-28,2027,2,4431671,Jaden McDaniels,16,Minnesota Timberwolves,34.0,25,4,4,1
+401910210,2026-12-28,2027,2,4431767,Christian Braun,7,Denver Nuggets,35.0,16,4,3,4
+401910210,2026-12-28,2027,2,4432181,Julian Strawther,7,Denver Nuggets,26.0,9,1,3,2
+401910210,2026-12-28,2027,2,4432816,LaMelo Ball,16,Minnesota Timberwolves,27.0,14,3,7,2
+401910210,2026-12-28,2027,2,4433569,Johni Broome,16,Minnesota Timberwolves,12.0,10,3,1,0
+401910210,2026-12-28,2027,2,4433607,DaRon Holmes II,7,Denver Nuggets,3.0,2,1,0,0
+401910210,2026-12-28,2027,2,4433629,Ryan Nembhard,7,Denver Nuggets,3.0,0,0,2,0
+401910210,2026-12-28,2027,2,4565698,Bryce Hopkins,7,Denver Nuggets,15.0,2,6,0,0
+401910210,2026-12-28,2027,2,4592979,Zyon Pullin,16,Minnesota Timberwolves,17.0,5,2,4,1
+401910210,2026-12-28,2027,2,4895758,Cody Williams,16,Minnesota Timberwolves,24.0,7,5,1,0
+401910210,2026-12-28,2027,2,5061585,Isaiah Evans,16,Minnesota Timberwolves,12.0,3,1,2,1
+401910210,2026-12-28,2027,2,5105592,Cam Whitmore,7,Denver Nuggets,3.0,0,0,0,0
