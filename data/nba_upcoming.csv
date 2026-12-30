@@ -1,13 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401910211,30/12/2026,00:00,2026-12-30 00:00,1,Atlanta Hawks,4,Chicago Bulls,2
-401910212,30/12/2026,00:00,2026-12-30 00:00,30,Charlotte Hornets,19,Orlando Magic,2
-401910213,30/12/2026,00:00,2026-12-30 00:00,11,Indiana Pacers,12,LA Clippers,2
-401910214,30/12/2026,01:00,2026-12-30 01:00,6,Dallas Mavericks,14,Miami Heat,2
-401910215,30/12/2026,01:00,2026-12-30 01:00,29,Memphis Grizzlies,24,San Antonio Spurs,2
-401910216,30/12/2026,01:00,2026-12-30 01:00,25,Oklahoma City Thunder,15,Milwaukee Bucks,2
-401910217,30/12/2026,03:00,2026-12-30 03:00,22,Portland Trail Blazers,17,Brooklyn Nets,2
-401910218,30/12/2026,03:00,2026-12-30 03:00,23,Sacramento Kings,20,Philadelphia 76ers,2
-401910219,30/12/2026,03:30,2026-12-30 03:30,13,Los Angeles Lakers,10,Houston Rockets,2
 401910220,31/12/2026,00:00,2026-12-31 00:00,8,Detroit Pistons,3,New Orleans Pelicans,2
 401910221,31/12/2026,00:30,2026-12-31 00:30,28,Toronto Raptors,27,Washington Wizards,2
 401910222,31/12/2026,01:00,2026-12-31 01:00,4,Chicago Bulls,2,Boston Celtics,2
@@ -29,3 +20,13 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910238,02/01/2027,01:00,2027-01-02 01:00,15,Milwaukee Bucks,20,Philadelphia 76ers,2
 401910239,02/01/2027,01:30,2027-01-02 01:30,10,Houston Rockets,6,Dallas Mavericks,2
 401910240,02/01/2027,02:30,2027-01-02 02:30,26,Utah Jazz,2,Boston Celtics,2
+401910241,02/01/2027,18:00,2027-01-02 18:00,30,Charlotte Hornets,5,Cleveland Cavaliers,2
+401910242,02/01/2027,22:00,2027-01-02 22:00,7,Denver Nuggets,18,New York Knicks,2
+401910243,03/01/2027,00:00,2027-01-03 00:00,11,Indiana Pacers,16,Minnesota Timberwolves,2
+401910244,03/01/2027,00:00,2027-01-03 00:00,3,New Orleans Pelicans,14,Miami Heat,2
+401910245,03/01/2027,00:30,2027-01-03 00:30,1,Atlanta Hawks,6,Dallas Mavericks,2
+401910246,03/01/2027,01:00,2027-01-03 01:00,4,Chicago Bulls,13,Los Angeles Lakers,2
+401910247,03/01/2027,01:00,2027-01-03 01:00,25,Oklahoma City Thunder,26,Utah Jazz,2
+401910248,03/01/2027,01:30,2027-01-03 01:30,9,Golden State Warriors,17,Brooklyn Nets,2
+401910249,03/01/2027,02:00,2027-01-03 02:00,21,Phoenix Suns,23,Sacramento Kings,2
+401910250,03/01/2027,03:00,2027-01-03 03:00,22,Portland Trail Blazers,2,Boston Celtics,2

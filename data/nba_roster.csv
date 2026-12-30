@@ -316,12 +316,12 @@ athlete_id,player,team_id,team
 4684682,Jonas Aidoo,26,Utah Jazz
 4873138,Ace Bailey,26,Utah Jazz
 4277919,Mo Bamba,26,Utah Jazz
-4683736,Kobe Bufkin,26,Utah Jazz
 4683766,Isaiah Collier,26,Utah Jazz
 4684793,Kyle Filipowski,26,Utah Jazz
 4433627,Keyonte George,26,Utah Jazz
 4432811,Josh Green,26,Utah Jazz
 4397077,Jaxson Hayes,26,Utah Jazz
+4590360,Chucky Hepburn,26,Utah Jazz
 4433618,Harrison Ingram,26,Utah Jazz
 4277961,Jaren Jackson Jr.,26,Utah Jazz
 4066336,Lauri Markkanen,26,Utah Jazz
@@ -335,14 +335,16 @@ athlete_id,player,team_id,team
 4845374,Bub Carrington,27,Washington Wizards
 4432907,Justin Champagnie,27,Washington Wizards
 5104155,Bilal Coulibaly,27,Washington Wizards
-6583,Anthony Davis,27,Washington Wizards
 5142718,AJ Dybantsa,27,Washington Wizards
 5174563,Kyshawn George,27,Washington Wizards
 2581184,Anthony Gill,27,Washington Wizards
+6589,Draymond Green,27,Washington Wizards
 5238230,Tre Johnson,27,Washington Wizards
 4432819,Tre Mann,27,Washington Wizards
 6609,Khris Middleton,27,Washington Wizards
+4432171,Moses Moody,27,Washington Wizards
 5105841,Felix Okpara,27,Washington Wizards
+3102531,Kristaps Porzingis,27,Washington Wizards
 5144126,Will Riley,27,Washington Wizards
 5160992,Alex Sarr,27,Washington Wizards
 5106708,John Ukomadu,27,Washington Wizards
@@ -433,7 +435,6 @@ athlete_id,player,team_id,team
 4395626,Tre Jones,4,Chicago Bulls
 5044385,Leonard Miller,4,Chicago Bulls
 4432822,Isaac Okoro,4,Chicago Bulls
-4397689,Drew Peterson,4,Chicago Bulls
 2595516,Norman Powell,4,Chicago Bulls
 4898010,Jaylin Sellers,4,Chicago Bulls
 4397189,Jalen Smith,4,Chicago Bulls
@@ -514,17 +515,15 @@ athlete_id,player,team_id,team
 6430,Jimmy Butler III,9,Golden State Warriors
 4433149,LJ Cryer,9,Golden State Warriors
 3975,Stephen Curry,9,Golden State Warriors
-6589,Draymond Green,9,Golden State Warriors
+6583,Anthony Davis,9,Golden State Warriors
 3213,Al Horford,9,Golden State Warriors
 4703396,Graham Ike,9,Golden State Warriors
 5175737,Yaxel Lendeborg,9,Golden State Warriors
 4897449,Malevy Leons,9,Golden State Warriors
 4066436,De'Anthony Melton,9,Golden State Warriors
-4432171,Moses Moody,9,Golden State Warriors
 2990969,Georges Niang,9,Golden State Warriors
 3134903,Gary Payton II,9,Golden State Warriors
 4709138,Brandin Podziemski,9,Golden State Warriors
-3102531,Kristaps Porzingis,9,Golden State Warriors
 4897262,Will Richard,9,Golden State Warriors
 4997536,Gui Santos,9,Golden State Warriors
 4397040,Brandon Williams,9,Golden State Warriors
