@@ -2345,10 +2345,11 @@
   // Picks mode (the default): bets are chosen for how likely they are to WIN, not for how big the edge is.
   // A selection is a pick when the price typed in sits inside the price window AND the model's chance is high enough.
   // Each day keeps the most likely ones first, up to a daily cap and a per-game cap. Value mode is the old edge-first rule.
-  const VF_PICK_DEFAULTS = { mode: "picks", pickMinOdds: 1.30, pickMaxOdds: 1.65, pickMinP: 65, pickMaxDay: 8, pickPerGame: 1 };
+  const VF_PICK_DEFAULTS = { mode: "picks", pickMinOdds: 1.30, pickMaxOdds: 1.65, pickMinP: 65, pickMinEdge: 0, pickMaxDay: 8, pickPerGame: 1 };
   function vfFillDefaults() {
     Object.keys(VF_PICK_DEFAULTS).forEach(k => { if (typeof vf[k] === "undefined" || (k !== "mode" && typeof vf[k] !== "number")) vf[k] = VF_PICK_DEFAULTS[k]; });
     if (vf.mode !== "value") vf.mode = "picks";
+    if (!vf.lines || typeof vf.lines !== "object") vf.lines = {};
   }
   vfFillDefaults();
   const VF_VOID_AFTER_DAYS = 21;
@@ -2368,16 +2369,37 @@
   const vfKickedOff = c => { if (!c.time) return false; const t = new Date(c.iso + "T" + c.time + ":00").getTime(); return !isNaN(t) && Date.now() > t; };
   const vfGroupName = b => (b.scope === "match" ? "Match " : "Team ") + b.metric;
 
+  // NBA lines: the list shows the line where the model is about 70% sure, but a bookmaker's own ladder often starts higher
+  // (bet365's lowest total can be 7+ points above it). Type the line the bookmaker actually offers in the Line box and the
+  // model's chance is read off its probability ladder for that line, with the same calibration shift the pack line carries.
+  const vfLogit = p => Math.log(p / (1 - p));
+  function vfEff(c) {
+    const typed = vf.lines && vf.lines[c.id];
+    if (c.league !== "NBA" || typed == null || Number(typed) === c.line) return c;
+    const L = Number(typed);
+    const fx = ((typeof NBA_STATPACK_DATA !== "undefined" && NBA_STATPACK_DATA.upcoming_fixtures) || []).find(f => String(f.game_id) === String(c.gid));
+    const pr = fx && fx.predictions;
+    const ladder = !pr ? null : c.scope === "match" ? pr.total : pr.team_totals && pr.team_totals[c.scope];
+    const row = ladder && ladder.find(r => Math.abs(r.line - L) < 1e-9);
+    const base = { ...c, line: L, label: c.label.replace(String(c.line), String(L)), lineTyped: true };
+    if (!row || !(c.raw > 0 && c.raw < 1) || !(c.p > 0 && c.p < 1) || !(row.over > 0 && row.over < 1)) return { ...base, p: 0, fair: null, lineMissing: true };
+    const p = 1 / (1 + Math.exp(-(vfLogit(row.over) + vfLogit(c.p) - vfLogit(c.raw))));
+    const pc = Math.min(0.99, Math.max(0.01, Math.round(p * 1000) / 1000));
+    return { ...base, p: pc, raw: row.over, fair: Math.round(100 / pc) / 100 };
+  }
   const vfGameKey = x => x.home + "|" + x.away;
   const pctS = e => (e >= 0 ? "+" : "") + (e * 100).toFixed(0) + "%";
   function vfPicksOk(c, odds) {
-    return odds != null && odds >= vf.pickMinOdds - 1e-9 && odds <= vf.pickMaxOdds + 1e-9 && c.p * 100 >= vf.pickMinP - 1e-9;
+    return !c.lineMissing && odds != null && odds >= vf.pickMinOdds - 1e-9 && odds <= vf.pickMaxOdds + 1e-9 && c.p * 100 >= vf.pickMinP - 1e-9
+      && (c.p * odds - 1) * 100 >= vf.pickMinEdge - 1e-9;
   }
   // Why a priced selection is not a pick (price window or chance), or "" if it qualifies on those
   function vfPickWhy(c, odds) {
+    if (c.lineMissing) return `the model has no chance for line ${c.line}`;
     if (odds < vf.pickMinOdds - 1e-9) return `price ${fmtOdds(odds)} is under ${fmtOdds(vf.pickMinOdds)}`;
     if (odds > vf.pickMaxOdds + 1e-9) return `price ${fmtOdds(odds)} is over ${fmtOdds(vf.pickMaxOdds)}`;
     if (c.p * 100 < vf.pickMinP - 1e-9) return `model ${Math.round(c.p * 100)}% is under ${vf.pickMinP}%`;
+    if ((c.p * odds - 1) * 100 < vf.pickMinEdge - 1e-9) return `price ${fmtOdds(odds)} is worse than the model's fair ${fmtOdds(c.fair)}`;
     return "";
   }
   const vfPaperBase = c => ({ candId: c.id, label: c.label, league: c.league, leagueName: c.league_name, gid: c.gid || null,
@@ -2385,7 +2407,7 @@
   function vfPaperDrop(c) { const i = vf.paper.findIndex(x => x.candId === c.id); if (i >= 0 && vf.paper[i].status === "pending") vf.paper.splice(i, 1); }
   function vfPaperUpsert(c, odds) {
     const x = vf.paper.find(y => y.candId === c.id);
-    if (x) { if (x.status === "pending") { x.odds = odds; x.edge = c.p * odds - 1; } }
+    if (x) { if (x.status === "pending") Object.assign(x, { odds, edge: c.p * odds - 1, line: c.line, label: c.label, p: c.p, fair: c.fair }); }
     else vf.paper.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...vfPaperBase(c), mode: "picks", odds, edge: c.p * odds - 1,
       stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
   }
@@ -2395,7 +2417,7 @@
   function vfPicksApply(iso) {
     const d = vfData(); if (!d) return;
     const inData = new Set(d.candidates.map(c => c.id));
-    const cands = d.candidates.filter(c => c.iso === iso && vf.prices[c.id]);
+    const cands = d.candidates.filter(c => c.iso === iso && vf.prices[c.id]).map(vfEff);
     const mine = vf.bets.filter(b => b.iso === iso && b.mode === "picks");
     const flexible = mine.filter(b => b.status === "pending" && !vfKickedOff(b) && inData.has(b.candId));
     const fixed = mine.filter(b => !flexible.includes(b));
@@ -2416,7 +2438,7 @@
       const odds = parseOdds(vf.prices[c.id]), existing = vf.bets.find(b => b.candId === c.id);
       if (odds == null) { vfPaperDrop(c); return; }
       if (keep.has(c.id)) {
-        if (existing) { existing.odds = odds; existing.edge = c.p * odds - 1; vfPaperDrop(c); return; }
+        if (existing) { Object.assign(existing, { odds, edge: c.p * odds - 1, line: c.line, label: c.label, p: c.p, fair: c.fair }); vfPaperDrop(c); return; }
         if (vfCash() >= vf.stake) {
           vf.bets.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...vfPaperBase(c), mode: "picks", odds, edge: c.p * odds - 1,
             stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
@@ -2432,6 +2454,7 @@
   }
 
   function vfSetPrice(c, text) {
+    c = vfEff(c);
     const clean = String(text || "").trim();
     if (clean) vf.prices[c.id] = clean; else delete vf.prices[c.id];
     if (vf.mode === "picks") { vfPicksApply(c.iso); vfSave(); return; }
@@ -2442,7 +2465,7 @@
       home: c.home, away: c.away, iso: c.iso, time: c.time, metric: c.metric, scope: c.scope, line: c.line, p: c.p, fair: c.fair });
     const dropPaper = () => { if (paperIdx >= 0 && vf.paper[paperIdx].status === "pending") vf.paper.splice(paperIdx, 1); };
     if (odds != null && c.p * odds - 1 >= vfThreshold(c)) {
-      if (existing) { if (existing.status === "pending") { existing.odds = odds; existing.edge = c.p * odds - 1; } }
+      if (existing) { if (existing.status === "pending") Object.assign(existing, { odds, edge: c.p * odds - 1, line: c.line, label: c.label, p: c.p, fair: c.fair }); }
       else if (!vfKickedOff(c) && vfCash() >= vf.stake) {
         vf.bets.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...base(), mode: "value",
           odds, edge: c.p * odds - 1, stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
@@ -2454,7 +2477,7 @@
       else if (!existing || existing.status === "pending") {
         // Priced but not good enough to bet: keep it as a PAPER selection, settled and counted like a bet but with no money
         // behind it, so the results can show whether the near-value prices were worth taking.
-        if (paperIdx >= 0) { const x = vf.paper[paperIdx]; if (x.status === "pending") { x.odds = odds; x.edge = c.p * odds - 1; } }
+        if (paperIdx >= 0) { const x = vf.paper[paperIdx]; if (x.status === "pending") Object.assign(x, { odds, edge: c.p * odds - 1, line: c.line, label: c.label, p: c.p, fair: c.fair }); }
         else if (!vfKickedOff(c)) vf.paper.push({ id: Date.now() + Math.floor(Math.random() * 1000), ...base(), mode: "value", odds, edge: c.p * odds - 1,
           stake: vf.stake, placedAt: new Date().toISOString(), status: "pending", returns: null, settledAt: null });
       }
@@ -2554,7 +2577,9 @@
   }
 
   function vfRowStatus(c) {
+    c = vfEff(c);
     const b = vf.bets.find(x => x.candId === c.id), raw = vf.prices[c.id], odds = parseOdds(raw);
+    if (c.lineMissing && !b) return `<span class="pct-lo">The model has no chance for line ${c.line} (outside its range). Check the Line box.</span>`;
     if (vf.mode === "picks") return vfPickRowStatus(c, b, raw, odds);
     if (b) {
       if (b.status === "won") return `<span class="pct-hi"><b>WON</b> ${gbpSigned(b.returns - b.stake)}</span>`;
@@ -2651,9 +2676,11 @@
           html += `<div class="vf-game"><div class="vf-game-head"><span class="vf-game-name">${escAttr(c.home)} v ${escAttr(c.away)}</span>${c.time ? `<span class="vf-game-time">${c.time}</span>` : ""}</div>`;
           open = true; lastFx = fx;
         }
+        const e = vfEff(c);
+        const lineBox = c.league === "NBA" ? `<input class="slip-odds" inputmode="decimal" placeholder="${c.line}" title="Line the bookmaker offers" data-vf-line="${escAttr(c.id)}" value="${escAttr(vf.lines && vf.lines[c.id] != null ? vf.lines[c.id] : "")}" style="width:78px;flex:none">` : "";
         html += `<div class="vf-row" data-vf-row="${escAttr(c.id)}">
-          <div class="slip-line"><b>${escAttr(c.label)}</b><span class="tr-chip-n">${Math.round(c.p * 100)}% &middot; fair ${fmtOdds(c.fair)}</span></div>
-          <div class="bank-row" style="align-items:center;gap:10px"><input class="slip-odds" inputmode="decimal" placeholder="Price" data-vf-price="${escAttr(c.id)}" value="${escAttr(vf.prices[c.id] || "")}" style="width:90px;flex:none">
+          <div class="slip-line"><b>${escAttr(e.label)}</b><span class="tr-chip-n">${e.lineMissing ? "no model chance" : Math.round(e.p * 100) + "% &middot; fair " + fmtOdds(e.fair)}</span></div>
+          <div class="bank-row" style="align-items:center;gap:10px">${lineBox}<input class="slip-odds" inputmode="decimal" placeholder="Price" data-vf-price="${escAttr(c.id)}" value="${escAttr(vf.prices[c.id] || "")}" style="width:90px;flex:none">
             <span class="vf-status" style="flex:1">${vfRowStatus(c)}</span></div></div>`;
       });
       if (open) html += `</div>`;
@@ -2693,14 +2720,15 @@
         <div class="slip-line"><span>Lowest price to take</span><input class="slip-stake" inputmode="decimal" data-vf-set="pickMinOdds" value="${vf.pickMinOdds}" style="width:80px"></div>
         <div class="slip-line"><span>Highest price to take</span><input class="slip-stake" inputmode="decimal" data-vf-set="pickMaxOdds" value="${vf.pickMaxOdds}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum model chance (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="pickMinP" value="${vf.pickMinP}" style="width:80px"></div>
+        <div class="slip-line"><span>Minimum edge (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="pickMinEdge" value="${vf.pickMinEdge}" style="width:80px"></div>
         <div class="slip-line"><span>Most picks per day</span><input class="slip-stake" inputmode="numeric" data-vf-set="pickMaxDay" value="${vf.pickMaxDay}" style="width:80px"></div>
         <div class="slip-line"><span>Most picks per game</span><input class="slip-stake" inputmode="numeric" data-vf-set="pickPerGame" value="${vf.pickPerGame}" style="width:80px"></div>
-        <div class="slip-note">A selection is a pick when your price is inside the price window and the model gives it at least the minimum chance. Each day keeps the most likely ones first, up to the daily and per-game limits, however many prices you enter, so entering more prices never makes the picks worse. Edge is ignored: in the results so far, the biggest edges lost most often, and prices under about 1.30 were too short to pay. Changing a setting re-checks every price you have already entered.</div></div>`;
+        <div class="slip-note">A selection is a pick when your price is inside the price window and the model gives it at least the minimum chance. Each day keeps the most likely ones first, up to the daily and per-game limits, however many prices you enter, so entering more prices never makes the picks worse. The minimum edge only stops a pick being taken at a price worse than the model's fair odds (0 = never worse than fair); it does not chase big edges, which lost most often in the results so far, and prices under about 1.30 were too short to pay. Changing a setting re-checks every price you have already entered.</div></div>`;
     const valueSettings = `<div class="slip-summary"><div class="slip-line"><span>Stake per bet (£)</span><input class="slip-stake" inputmode="decimal" data-vf-set="stake" value="${vf.stake}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum edge, football (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdge" value="${vf.minEdge}" style="width:80px"></div>
         <div class="slip-line"><span>Minimum edge, NBA (%)</span><input class="slip-stake" inputmode="decimal" data-vf-set="minEdgeNba" value="${vf.minEdgeNba}" style="width:80px"></div>
         <div class="slip-note">Match corners needs ${VF_MATCH_CORNERS_EXTRA_EDGE * 100} points more, because the model has run overconfident there. Lowering an edge also re-checks prices you have already entered that are only being tracked on paper, so any that now qualify become bets. The minimum edge can be 0 or even negative, to place bets at or just below fair odds.</div></div>`;
-    const pickIntro = `<div class="bb-intro">Type the bookmaker's price next to each selection. Picks mode places a virtual bet on the model bankroll when the price is inside your price window and the model rates the selection as likely enough to win, best chance first each day. Prices that are not picks are still tracked on paper, so you can see whether the ones left out would have paid. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them. NBA lists total points and each team's points (Over lines only), at the line where the model is about 70% sure, so look for it as an alternative line.</div>`;
+    const pickIntro = `<div class="bb-intro">Type the bookmaker's price next to each selection. Picks mode places a virtual bet on the model bankroll when the price is inside your price window, the model rates the selection as likely enough to win, and the price is no worse than the model's fair odds, best chance first each day. Prices that are not picks are still tracked on paper, so you can see whether the ones left out would have paid. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them. NBA lists total points and each team's points (Over lines only), at the line where the model is about 70% sure. If the bookmaker's lowest line is higher, type its line in the Line box next to the price and the model's chance is recalculated for that line.</div>`;
     const priceView = `${modeToggle}${vf.mode === "picks" ? pickIntro : ""}${vf.mode === "picks" ? picksSettings : ""}${vf.mode === "picks" ? "" : `<div class="bb-intro">Type the bookmaker's price next to each selection. If it beats the model's fair odds by the minimum edge, a virtual bet is placed on the model bankroll (separate from your own Bankroll) and settled automatically from the results. Corners are listed for the English and Scottish leagues plus Serie A, the Bundesliga, La Liga and Ligue 1; cards only where bookmakers usually offer them (not League One or League Two). Match Over 1.5 Goals is listed only where the model is at least 80% confident. NBA lists total points and each team's points (Over lines only), at the line where the model is about 70% sure, so look for it as an alternative line. Prices that are not good enough to bet are still tracked on paper and shown under Placed bets &amp; results, so you can see whether the near-value prices would have paid.</div>${valueSettings}`}
       ${stale}${chips}
       ${d && d.candidates.length ? dayHtml : `<div class="empty">No selections to price right now. The list is built when the stat pack refreshes.</div>`}`;
@@ -2735,6 +2763,15 @@
       vfSetPrice(c, el.value); refresh();
       buildTabs();
     }));
+    mainEl.querySelectorAll("[data-vf-line]").forEach(el => el.addEventListener("change", () => {
+      const c = byId[el.dataset.vfLine]; if (!c) return;
+      const v = String(el.value).trim().replace(",", ".");
+      if (v === "" || Number(v) === c.line) delete vf.lines[c.id];
+      else if (isFinite(Number(v)) && Number(v) > 0) vf.lines[c.id] = v;
+      else { el.value = vf.lines[c.id] != null ? vf.lines[c.id] : ""; return; }
+      vfSave(); if (vf.prices[c.id]) vfSetPrice(c, vf.prices[c.id]);
+      const y = window.scrollY; renderValueFinder(); window.scrollTo(0, y); buildTabs();
+    }));
     mainEl.querySelectorAll("[data-vf-set]").forEach(el => el.addEventListener("change", () => {
       const v = Number(String(el.value).replace(/[£,%\s]/g, ""));
       if (el.dataset.vfSet === "stake" && v > 0) vf.stake = v;
@@ -2743,6 +2780,7 @@
       if (el.dataset.vfSet === "pickMinOdds" && v >= 1.01 && v <= 20) vf.pickMinOdds = v;
       if (el.dataset.vfSet === "pickMaxOdds" && v >= 1.01 && v <= 20) vf.pickMaxOdds = v;
       if (el.dataset.vfSet === "pickMinP" && v >= 0 && v <= 100) vf.pickMinP = v;
+      if (el.dataset.vfSet === "pickMinEdge" && v >= -30 && v <= 100) vf.pickMinEdge = v;
       if (el.dataset.vfSet === "pickMaxDay" && Number.isInteger(v) && v >= 1 && v <= 50) vf.pickMaxDay = v;
       if (el.dataset.vfSet === "pickPerGame" && Number.isInteger(v) && v >= 1 && v <= 5) vf.pickPerGame = v;
       if (el.dataset.vfSet !== "stake") vfReeval();
@@ -2813,7 +2851,7 @@
       } catch (e) { alert("That doesn't look like a backup."); }
     });
     on("[data-vf-reset]", () => {
-      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view, paper: [], stakeVersion: 2, minEdgeNba: vf.minEdgeNba, mode: vf.mode, pickMinOdds: vf.pickMinOdds, pickMaxOdds: vf.pickMaxOdds, pickMinP: vf.pickMinP, pickMaxDay: vf.pickMaxDay, pickPerGame: vf.pickPerGame }; vfSave(); vfResetArmed = false; }
+      if (vfResetArmed) { vf = { start: 1000, stake: vf.stake, minEdge: vf.minEdge, bets: [], prices: {}, hidden: vf.hidden, view: vf.view, paper: [], stakeVersion: 2, minEdgeNba: vf.minEdgeNba, mode: vf.mode, pickMinOdds: vf.pickMinOdds, pickMaxOdds: vf.pickMaxOdds, pickMinP: vf.pickMinP, pickMinEdge: vf.pickMinEdge, pickMaxDay: vf.pickMaxDay, pickPerGame: vf.pickPerGame }; vfSave(); vfResetArmed = false; }
       else vfResetArmed = true;
       renderValueFinder();
     });
