@@ -1,13 +1,4 @@
 game_id,date,time,start_uk,home_id,home,away_id,away,season_type
-401910226,31/12/2026,18:00,2026-12-31 18:00,30,Charlotte Hornets,24,San Antonio Spurs,2
-401910227,31/12/2026,20:00,2026-12-31 20:00,1,Atlanta Hawks,15,Milwaukee Bucks,2
-401910228,31/12/2026,20:00,2026-12-31 20:00,5,Cleveland Cavaliers,12,LA Clippers,2
-401910229,31/12/2026,20:00,2026-12-31 20:00,11,Indiana Pacers,19,Orlando Magic,2
-401910230,31/12/2026,21:00,2026-12-31 21:00,16,Minnesota Timberwolves,7,Denver Nuggets,2
-401910231,31/12/2026,23:00,2026-12-31 23:00,23,Sacramento Kings,17,Brooklyn Nets,2
-401910232,01/01/2027,01:00,2027-01-01 01:00,3,New Orleans Pelicans,13,Los Angeles Lakers,2
-401910233,01/01/2027,01:00,2027-01-01 01:00,25,Oklahoma City Thunder,14,Miami Heat,2
-401910234,01/01/2027,02:00,2027-01-01 02:00,21,Phoenix Suns,18,New York Knicks,2
 401910235,01/01/2027,22:00,2027-01-01 22:00,27,Washington Wizards,24,San Antonio Spurs,2
 401910236,02/01/2027,00:30,2027-01-02 00:30,8,Detroit Pistons,19,Orlando Magic,2
 401910237,02/01/2027,00:30,2027-01-02 00:30,28,Toronto Raptors,12,LA Clippers,2
@@ -32,3 +23,9 @@ game_id,date,time,start_uk,home_id,home,away_id,away,season_type
 401910256,04/01/2027,00:00,2027-01-04 00:00,10,Houston Rockets,5,Cleveland Cavaliers,2
 401910257,04/01/2027,00:00,2027-01-04 00:00,16,Minnesota Timberwolves,24,San Antonio Spurs,2
 401910258,04/01/2027,01:00,2027-01-04 01:00,25,Oklahoma City Thunder,23,Sacramento Kings,2
+401910259,05/01/2027,00:00,2027-01-05 00:00,11,Indiana Pacers,4,Chicago Bulls,2
+401910260,05/01/2027,00:00,2027-01-05 00:00,20,Philadelphia 76ers,1,Atlanta Hawks,2
+401910261,05/01/2027,01:00,2027-01-05 01:00,3,New Orleans Pelicans,6,Dallas Mavericks,2
+401910262,05/01/2027,02:00,2027-01-05 02:00,21,Phoenix Suns,2,Boston Celtics,2
+401910263,05/01/2027,02:00,2027-01-05 02:00,26,Utah Jazz,17,Brooklyn Nets,2
+401910264,05/01/2027,03:00,2027-01-05 03:00,22,Portland Trail Blazers,18,New York Knicks,2
