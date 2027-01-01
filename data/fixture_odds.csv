@@ -1,53 +1,82 @@
 Div,League,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgOver25,AvgUnder25
-E0,Premier League,29/12/2026,19:30,Hull,Leeds,4.56,3.54,1.79,2.01,1.75
-E0,Premier League,29/12/2026,19:30,Tottenham,Brighton,3.14,3.41,2.23,1.75,2.01
-E0,Premier League,29/12/2026,20:15,Everton,Man City,5.04,4.24,1.59,1.55,2.36
-E0,Premier League,30/12/2026,19:30,Coventry,Brentford,4.19,3.93,1.75,1.57,2.3
-E0,Premier League,30/12/2026,19:30,Crystal Palace,Bournemouth,3.46,3.69,1.98,1.63,2.19
-E0,Premier League,30/12/2026,19:30,Fulham,Arsenal,6.32,4.36,1.47,1.72,2.04
-E0,Premier League,30/12/2026,19:30,Man United,Sunderland,1.55,4.29,5.36,1.64,2.18
-E0,Premier League,30/12/2026,19:30,Newcastle,Nott'm Forest,2.07,3.49,3.38,1.79,1.95
-E0,Premier League,30/12/2026,20:15,Aston Villa,Liverpool,2.52,3.79,2.47,1.42,2.72
-E0,Premier League,30/12/2026,20:15,Ipswich,Chelsea,4.96,4.18,1.61,1.59,2.27
-E1,Championship,29/12/2026,18:00,Wrexham,Blackburn,1.81,3.49,4.42,2.03,1.74
-E1,Championship,29/12/2026,19:45,Bristol City,Stoke,3.07,3.29,2.29,2.03,1.73
-E1,Championship,29/12/2026,19:45,Burnley,Lincoln,2.2,3.36,3.16,1.87,1.86
-E1,Championship,29/12/2026,19:45,Derby,Sheffield United,3.21,3.29,2.21,1.99,1.77
-E1,Championship,29/12/2026,19:45,Middlesbrough,Bolton,1.39,5.06,6.68,1.44,2.68
-E1,Championship,29/12/2026,19:45,Millwall,Portsmouth,1.89,3.42,4.05,2.02,1.73
-E1,Championship,29/12/2026,19:45,Norwich,Charlton,1.55,4.29,5.39,1.61,2.24
-E1,Championship,29/12/2026,19:45,Swansea,QPR,2.02,3.66,3.34,1.62,2.21
-E1,Championship,29/12/2026,19:45,Watford,Wolves,4.74,4.03,1.65,1.64,2.18
-E1,Championship,29/12/2026,19:45,West Brom,Preston,1.43,4.55,6.79,1.69,2.1
-E1,Championship,29/12/2026,20:00,Birmingham,Cardiff,1.87,4.14,3.47,1.33,3.16
-E1,Championship,29/12/2026,20:15,Southampton,West Ham,2.51,3.69,2.52,1.54,2.39
-E2,League One,29/12/2026,19:45,AFC Wimbledon,Luton,5.95,4.69,1.45,1.5,2.46
-E2,League One,29/12/2026,19:45,Barnsley,Burton,1.64,4.17,4.5,1.53,2.38
-E2,League One,29/12/2026,19:45,Blackpool,Bradford,3.54,3.53,1.98,1.81,1.93
-E2,League One,29/12/2026,19:45,Bromley,Oxford,4.57,3.95,1.67,1.67,2.1
-E2,League One,29/12/2026,19:45,Cambridge,Doncaster,2.07,3.34,3.46,1.94,1.79
-E2,League One,29/12/2026,19:45,Leyton Orient,Leicester,3.91,3.97,1.77,1.46,2.58
-E2,League One,29/12/2026,19:45,Plymouth,Milton Keynes Dons,2.38,3.6,2.67,1.63,2.18
-E2,League One,29/12/2026,19:45,Sheffield Weds,Mansfield,2.32,3.64,2.73,1.54,2.36
-E2,League One,29/12/2026,19:45,Stockport,Huddersfield,2.08,3.39,3.35,1.81,1.92
-E2,League One,29/12/2026,19:45,Wigan,Notts County,2.92,3.33,2.33,2.01,1.74
-E2,League One,29/12/2026,19:45,Wycombe,Stevenage,1.85,3.56,3.99,1.87,1.85
-E2,League One,29/12/2026,20:00,Reading,Peterboro,1.52,4.34,5.36,1.54,2.36
-E3,League Two,29/12/2026,19:45,Accrington,Rotherham,1.98,3.43,3.52,1.86,1.85
-E3,League Two,29/12/2026,19:45,Colchester,Crawley Town,1.95,3.46,3.62,1.81,1.9
-E3,League Two,29/12/2026,19:45,Crewe,Tranmere,2.65,3.5,2.4,1.71,2.03
-E3,League Two,29/12/2026,19:45,Gillingham,Barnet,3.45,3.6,1.96,1.73,2
-E3,League Two,29/12/2026,19:45,Grimsby,Oldham,1.72,3.93,4.14,1.56,2.28
-E3,League Two,29/12/2026,19:45,Newport County,Shrewsbury,1.91,3.42,3.81,1.99,1.75
-E3,League Two,29/12/2026,19:45,Northampton,Cheltenham,1.95,3.45,3.62,1.86,1.84
-E3,League Two,29/12/2026,19:45,Port Vale,Bristol Rvs,1.79,3.5,4.3,2,1.74
-E3,League Two,29/12/2026,19:45,Rochdale,Salford,3.44,3.81,1.9,1.57,2.27
-E3,League Two,29/12/2026,19:45,Swindon,Exeter,2.57,3.19,2.67,2.01,1.72
-E3,League Two,29/12/2026,19:45,Walsall,Chesterfield,2.53,3.65,2.46,1.51,2.42
-E3,League Two,29/12/2026,19:45,York,Fleetwood Town,2.05,3.63,3.19,1.56,2.28
-SC0,Scottish Premiership,30/12/2026,19:45,Aberdeen,Motherwell,2.17,3.54,2.99,1.67,2.11
-SC0,Scottish Premiership,30/12/2026,19:45,Dundee United,Celtic,5.26,4.68,1.5,1.34,3.08
-SC0,Scottish Premiership,30/12/2026,19:45,Hibernian,St Mirren,1.67,3.92,4.49,1.65,2.14
-SC0,Scottish Premiership,30/12/2026,19:45,Kilmarnock,Falkirk,2.1,3.6,3.1,1.62,2.19
-SC0,Scottish Premiership,30/12/2026,19:45,Rangers,Dundee,1.13,8.34,14.75,1.3,3.31
-SC0,Scottish Premiership,30/12/2026,19:45,St Johnstone,Hearts,4.89,4.3,1.57,1.49,2.5
+E0,Premier League,01/01/2027,20:00,Leeds,Everton,1.79,3.5,4.5,2.01,1.75
+E0,Premier League,02/01/2027,12:30,Brighton,Man United,1.8,3.97,3.87,1.5,2.49
+E0,Premier League,02/01/2027,15:00,Arsenal,Ipswich,1.16,7.61,14.19,1.41,2.79
+E0,Premier League,02/01/2027,15:00,Brentford,Crystal Palace,1.58,4.29,5.06,1.54,2.36
+E0,Premier League,02/01/2027,15:00,Liverpool,Coventry,1.22,6.6,10.23,1.33,3.21
+E0,Premier League,02/01/2027,15:00,Nott'm Forest,Fulham,1.88,3.49,4.06,1.95,1.79
+E0,Premier League,02/01/2027,15:00,Sunderland,Hull,1.99,3.28,3.84,2.18,1.64
+E0,Premier League,02/01/2027,17:30,Bournemouth,Aston Villa,2.26,3.63,2.88,1.58,2.3
+E0,Premier League,03/01/2027,14:00,Chelsea,Newcastle,1.76,3.96,4.11,1.54,2.38
+E0,Premier League,03/01/2027,16:30,Man City,Tottenham,1.65,4.14,4.59,1.55,2.36
+E1,Championship,01/01/2027,12:30,Millwall,Wolves,3.38,3.5,2.06,1.81,1.93
+E1,Championship,01/01/2027,15:00,Birmingham,Portsmouth,1.75,3.62,4.51,1.96,1.78
+E1,Championship,01/01/2027,15:00,Bristol City,West Ham,4.94,3.92,1.64,1.77,1.97
+E1,Championship,01/01/2027,15:00,Derby,Blackburn,2.31,3.4,2.93,1.85,1.88
+E1,Championship,01/01/2027,15:00,Middlesbrough,Preston,1.29,5.7,8.92,1.47,2.56
+E1,Championship,01/01/2027,15:00,Norwich,Lincoln,1.62,4.06,4.89,1.7,2.08
+E1,Championship,01/01/2027,15:00,Southampton,Cardiff,1.94,4.04,3.27,1.3,3.37
+E1,Championship,01/01/2027,15:00,Swansea,Charlton,1.54,4.26,5.44,1.64,2.18
+E1,Championship,01/01/2027,15:00,Watford,QPR,2.84,3.44,2.35,1.77,1.97
+E1,Championship,01/01/2027,15:00,West Brom,Stoke,2.21,3.28,3.23,2.06,1.72
+E1,Championship,01/01/2027,15:00,Wrexham,Bolton,1.92,3.48,3.85,1.94,1.8
+E1,Championship,01/01/2027,17:30,Burnley,Sheffield United,3.1,3.41,2.22,1.83,1.91
+E2,League One,01/01/2027,15:00,AFC Wimbledon,Peterboro,2.93,3.55,2.21,1.67,2.11
+E2,League One,01/01/2027,15:00,Barnsley,Notts County,2.58,3.5,2.5,1.67,2.11
+E2,League One,01/01/2027,15:00,Blackpool,Doncaster,2.91,3.51,2.25,1.68,2.09
+E2,League One,01/01/2027,15:00,Bromley,Stevenage,3.03,3.3,2.27,2.03,1.72
+E2,League One,01/01/2027,15:00,Leyton Orient,Oxford,2.62,3.48,2.47,1.69,2.07
+E2,League One,01/01/2027,15:00,Reading,Milton Keynes Dons,1.83,3.73,3.87,1.64,2.16
+E2,League One,01/01/2027,15:00,Sheffield Weds,Huddersfield,3.16,3.61,2.08,1.68,2.09
+E2,League One,01/01/2027,15:00,Wigan,Bradford,3.14,3.29,2.23,2.09,1.68
+E2,League One,01/01/2027,15:00,Wycombe,Leicester,2.92,3.59,2.21,1.56,2.31
+E2,League One,02/01/2027,15:00,Cambridge,Mansfield,2.19,3.38,3.1,1.83,1.9
+E2,League One,02/01/2027,15:00,Plymouth,Luton,3.46,3.78,1.91,1.55,2.33
+E2,League One,02/01/2027,15:00,Stockport,Burton,1.25,5.88,9.39,1.45,2.61
+E3,League Two,01/01/2027,15:00,Accrington,Shrewsbury,2,3.38,3.51,1.96,1.76
+E3,League Two,01/01/2027,15:00,Colchester,Rotherham,2.33,3.24,2.93,1.95,1.77
+E3,League Two,01/01/2027,15:00,Crewe,Oldham,2.34,3.38,2.81,1.76,1.97
+E3,League Two,01/01/2027,15:00,Grimsby,Tranmere,1.72,3.91,4.13,1.54,2.34
+E3,League Two,01/01/2027,15:00,Newport County,Barnet,2.82,3.41,2.33,1.81,1.91
+E3,League Two,01/01/2027,15:00,Port Vale,Fleetwood Town,2.02,3.33,3.49,2.03,1.71
+E3,League Two,01/01/2027,15:00,Rochdale,Chesterfield,4.9,4.16,1.57,1.58,2.26
+E3,League Two,01/01/2027,15:00,Swindon,Crawley Town,1.94,3.54,3.55,1.73,2.01
+E3,League Two,01/01/2027,15:00,Walsall,Cheltenham,1.52,4.39,5.14,1.53,2.38
+E3,League Two,01/01/2027,15:00,York,Salford,2.12,3.7,2.96,1.53,2.37
+E3,League Two,02/01/2027,15:00,Gillingham,Exeter,2.21,3.29,3.09,1.99,1.74
+E3,League Two,02/01/2027,15:00,Northampton,Bristol Rvs,2.6,3.14,2.63,2.15,1.63
+F1,Ligue 1,02/01/2027,16:00,Brest,Marseille,2.68,3.54,2.43,1.65,2.16
+F1,Ligue 1,02/01/2027,20:00,Lorient,Auxerre,1.69,3.65,5.03,2.01,1.75
+F1,Ligue 1,02/01/2027,20:00,Monaco,Nice,1.92,3.7,3.59,1.62,2.21
+F1,Ligue 1,02/01/2027,20:00,Toulouse,Angers,1.46,4.44,6.17,1.58,2.27
+F1,Ligue 1,02/01/2027,20:00,Troyes,Rennes,3.43,3.75,1.96,1.57,2.29
+F1,Ligue 1,03/01/2027,14:00,Le Mans,Lyon,3.7,3.46,1.96,1.88,1.85
+F1,Ligue 1,03/01/2027,16:15,Lille,Strasbourg,1.91,3.49,3.84,1.85,1.88
+F1,Ligue 1,03/01/2027,16:15,Paris FC,Le Havre,1.33,5.22,8.11,1.52,2.43
+F1,Ligue 1,03/01/2027,19:45,Lens,Paris SG,4.75,4.4,1.58,1.41,2.73
+I1,Serie A,02/01/2027,11:30,Cagliari,Genoa,2.68,2.95,2.83,2.48,1.51
+I1,Serie A,02/01/2027,14:00,Fiorentina,Lazio,3.51,3.85,1.93,1.56,2.35
+I1,Serie A,02/01/2027,14:00,Torino,Venezia,2.25,3.25,3.21,1.97,1.78
+I1,Serie A,02/01/2027,17:00,Roma,Frosinone,1.43,5.31,5.57,1.2,4.3
+I1,Serie A,02/01/2027,19:45,Monza,Milan,4.53,3.77,1.73,1.73,2.05
+I1,Serie A,03/01/2027,11:30,Inter,Sassuolo,1.22,6.79,10.45,1.3,3.35
+I1,Serie A,03/01/2027,14:00,Como,Lecce,1.25,6.1,10.03,1.46,2.61
+I1,Serie A,03/01/2027,14:00,Udinese,Atalanta,3.29,3.63,2.06,1.62,2.23
+I1,Serie A,03/01/2027,17:00,Parma,Napoli,7.22,4.8,1.39,1.63,2.21
+I1,Serie A,03/01/2027,19:45,Bologna,Juventus,3.82,3.37,1.97,2.09,1.69
+SC0,Scottish Premiership,02/01/2027,12:30,Dundee,Dundee United,2.87,3.54,2.24,1.63,2.19
+SC0,Scottish Premiership,02/01/2027,15:00,Falkirk,Hibernian,3.02,3.44,2.2,1.75,2
+SC0,Scottish Premiership,02/01/2027,15:00,Hearts,Kilmarnock,1.33,5.39,7.25,1.35,2.98
+SC0,Scottish Premiership,02/01/2027,15:00,Motherwell,St Johnstone,1.97,3.5,3.53,1.77,1.97
+SC0,Scottish Premiership,03/01/2027,12:00,Rangers,Celtic,1.75,3.91,4.01,1.54,2.37
+SC0,Scottish Premiership,03/01/2027,14:30,St Mirren,Aberdeen,2.4,3.4,2.72,1.69,2.07
+SP1,La Liga,02/01/2027,13:00,Vallecano,Ath Madrid,4.7,3.93,1.67,1.68,2.1
+SP1,La Liga,02/01/2027,15:15,Levante,Valencia,2.57,3.28,2.69,1.94,1.8
+SP1,La Liga,02/01/2027,17:30,Sociedad,Osasuna,1.62,4.13,4.87,1.59,2.25
+SP1,La Liga,02/01/2027,20:00,Espanol,Barcelona,12.63,7.93,1.16,1.26,3.67
+SP1,La Liga,03/01/2027,13:00,Villarreal,Sevilla,1.9,3.78,3.63,1.57,2.29
+SP1,La Liga,03/01/2027,15:15,Real Madrid,Getafe,1.08,11.25,20.44,1.3,3.36
+SP1,La Liga,03/01/2027,17:30,Malaga,Elche,2.48,3.48,2.64,1.69,2.08
+SP1,La Liga,03/01/2027,17:30,Santander,Ath Bilbao,4.23,4.21,1.69,1.42,2.69
+SP1,La Liga,03/01/2027,20:00,Celta,La Coruna,1.9,3.44,3.96,2,1.75
+SP1,La Liga,04/01/2027,20:00,Betis,Alaves,1.67,4.02,4.59,1.6,2.24
