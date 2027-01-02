@@ -8555,3 +8555,83 @@ nba|Utah Jazz|Boston Celtics|02/01/2027|points|away|Over,2027-01-01,02/01/2027,N
 nba|Utah Jazz|Boston Celtics|02/01/2027|points|p:Jayson Tatum|Over,2027-01-01,02/01/2027,NBA,NBA,Utah Jazz,Boston Celtics,nba,points,p:Jayson Tatum,Boston Celtics,Over,14.5,0.948,Jayson Tatum - Over 14.5 Points (if plays),pending,,,,0,
 nba|Utah Jazz|Boston Celtics|02/01/2027|points|p:Keyonte George|Over,2027-01-01,02/01/2027,NBA,NBA,Utah Jazz,Boston Celtics,nba,points,p:Keyonte George,Utah Jazz,Over,9.5,0.942,Keyonte George - Over 9.5 Points (if plays),pending,,,,0,
 nba|Utah Jazz|Boston Celtics|02/01/2027|points|p:Lauri Markkanen|Over,2027-01-01,02/01/2027,NBA,NBA,Utah Jazz,Boston Celtics,nba,points,p:Lauri Markkanen,Utah Jazz,Over,9.5,0.922,Lauri Markkanen - Over 9.5 Points (if plays),pending,,,,0,
+football|Sunderland|Hull|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Sunderland,Hull,football,cards,away,Hull,Over,0.5,0.93,Hull - Over 0.5 Cards,pending,,,,1,v2
+football|Arsenal|Ipswich|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Arsenal,Ipswich,football,cards,away,Ipswich,Over,0.5,0.921,Ipswich - Over 0.5 Cards,pending,,,,1,v2
+football|Brighton|Man United|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Brighton,Man United,football,cards,away,Man United,Over,0.5,0.908,Man United - Over 0.5 Cards,pending,,,,1,v2
+football|Falkirk|Hibernian|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Falkirk,Hibernian,football,cards,away,Hibernian,Over,0.5,0.908,Hibernian - Over 0.5 Cards,pending,,,,1,v2
+football|Brentford|Crystal Palace|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Brentford,Crystal Palace,football,cards,away,Crystal Palace,Over,0.5,0.903,Crystal Palace - Over 0.5 Cards,pending,,,,1,v2
+football|Roma|Frosinone|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Roma,Frosinone,football,cards,away,Frosinone,Over,0.5,0.895,Frosinone - Over 0.5 Cards,pending,,,,1,v2
+football|Motherwell|St Johnstone|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Motherwell,St Johnstone,football,cards,away,St Johnstone,Over,0.5,0.894,St Johnstone - Over 0.5 Cards,pending,,,,1,v2
+football|Northampton|Bristol Rvs|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E3,League Two,Northampton,Bristol Rvs,football,cards,away,Bristol Rvs,Over,0.5,0.892,Bristol Rvs - Over 0.5 Cards,pending,,,,1,v2
+football|Bournemouth|Aston Villa|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Bournemouth,Aston Villa,football,cards,away,Aston Villa,Over,0.5,0.89,Aston Villa - Over 0.5 Cards,pending,,,,1,v2
+football|Dundee|Dundee United|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Dundee,Dundee United,football,cards,away,Dundee United,Over,0.5,0.89,Dundee United - Over 0.5 Cards,pending,,,,1,v2
+football|Fiorentina|Lazio|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Fiorentina,Lazio,football,cards,home,Fiorentina,Over,0.5,0.883,Fiorentina - Over 0.5 Cards,pending,,,,1,v2
+football|Roma|Frosinone|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,I1,Serie A,Roma,Frosinone,football,goals,home,Roma,Over,0.5,0.885,Roma - Over 0.5 Goals,pending,,,,1,v2
+football|Gillingham|Exeter|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E3,League Two,Gillingham,Exeter,football,cards,away,Exeter,Over,0.5,0.881,Exeter - Over 0.5 Cards,pending,,,,1,v2
+football|Como|Lecce|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Como,Lecce,football,cards,away,Lecce,Over,0.5,0.881,Lecce - Over 0.5 Cards,pending,,,,1,v2
+football|Nott'm Forest|Fulham|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Nott'm Forest,Fulham,football,cards,away,Fulham,Over,0.5,0.879,Fulham - Over 0.5 Cards,pending,,,,1,v2
+football|Fiorentina|Lazio|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Fiorentina,Lazio,football,cards,away,Lazio,Over,0.5,0.877,Lazio - Over 0.5 Cards,pending,,,,1,v2
+football|Inter|Sassuolo|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,I1,Serie A,Inter,Sassuolo,football,goals,home,Inter,Over,0.5,0.878,Inter - Over 0.5 Goals,pending,,,,1,v2
+football|Liverpool|Coventry|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E0,Premier League,Liverpool,Coventry,football,cards,away,Coventry,Over,0.5,0.872,Coventry - Over 0.5 Cards,pending,,,,1,v2
+football|Stockport|Burton|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E2,League One,Stockport,Burton,football,cards,away,Burton,Over,0.5,0.871,Burton - Over 0.5 Cards,pending,,,,1,v2
+football|Udinese|Atalanta|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Udinese,Atalanta,football,cards,away,Atalanta,Over,0.5,0.871,Atalanta - Over 0.5 Cards,pending,,,,1,v2
+football|Cambridge|Mansfield|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E2,League One,Cambridge,Mansfield,football,cards,away,Mansfield,Over,0.5,0.87,Mansfield - Over 0.5 Cards,pending,,,,1,v2
+football|Arsenal|Ipswich|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,E0,Premier League,Arsenal,Ipswich,football,goals,home,Arsenal,Over,0.5,0.872,Arsenal - Over 0.5 Goals,pending,,,,1,v2
+football|Inter|Sassuolo|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Inter,Sassuolo,football,cards,away,Sassuolo,Over,0.5,0.866,Sassuolo - Over 0.5 Cards,pending,,,,1,v2
+football|Bologna|Juventus|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Bologna,Juventus,football,cards,away,Juventus,Over,0.5,0.863,Juventus - Over 0.5 Cards,pending,,,,1,v2
+football|Plymouth|Luton|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,E2,League One,Plymouth,Luton,football,cards,away,Luton,Over,0.5,0.856,Luton - Over 0.5 Cards,pending,,,,1,v2
+football|Bournemouth|Aston Villa|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E0,Premier League,Bournemouth,Aston Villa,football,cards,home,Bournemouth,Over,0.5,0.855,Bournemouth - Over 0.5 Cards,pending,,,,1,v2
+football|Parma|Napoli|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Parma,Napoli,football,cards,home,Parma,Over,0.5,0.854,Parma - Over 0.5 Cards,pending,,,,1,v2
+football|Parma|Napoli|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Parma,Napoli,football,cards,away,Napoli,Over,0.5,0.851,Napoli - Over 0.5 Cards,pending,,,,1,v2
+football|Roma|Frosinone|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Roma,Frosinone,football,cards,home,Roma,Over,0.5,0.851,Roma - Over 0.5 Cards,pending,,,,1,v2
+football|Plymouth|Luton|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E2,League One,Plymouth,Luton,football,cards,home,Plymouth,Over,0.5,0.85,Plymouth - Over 0.5 Cards,pending,,,,1,v2
+football|Northampton|Bristol Rvs|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E3,League Two,Northampton,Bristol Rvs,football,cards,home,Northampton,Over,0.5,0.85,Northampton - Over 0.5 Cards,pending,,,,1,v2
+football|Brighton|Man United|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E0,Premier League,Brighton,Man United,football,cards,home,Brighton,Over,0.5,0.848,Brighton - Over 0.5 Cards,pending,,,,1,v2
+football|Stockport|Burton|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E2,League One,Stockport,Burton,football,cards,home,Stockport,Over,0.5,0.844,Stockport - Over 0.5 Cards,pending,,,,1,v2
+football|Gillingham|Exeter|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E3,League Two,Gillingham,Exeter,football,cards,home,Gillingham,Over,0.5,0.844,Gillingham - Over 0.5 Cards,pending,,,,1,v2
+football|Sunderland|Hull|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E0,Premier League,Sunderland,Hull,football,cards,home,Sunderland,Over,0.5,0.841,Sunderland - Over 0.5 Cards,pending,,,,1,v2
+football|Hearts|Kilmarnock|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Hearts,Kilmarnock,football,goals,home,Hearts,Over,0.5,0.844,Hearts - Over 0.5 Goals,pending,,,,1,v2
+football|Udinese|Atalanta|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Udinese,Atalanta,football,cards,home,Udinese,Over,0.5,0.841,Udinese - Over 0.5 Cards,pending,,,,1,v2
+football|Arsenal|Ipswich|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Arsenal,Ipswich,football,corners,home,Arsenal,Over,2.5,0.86,Arsenal - Over 2.5 Corners,pending,,,,1,v2
+football|Sunderland|Hull|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Sunderland,Hull,football,corners,home,Sunderland,Over,2.5,0.86,Sunderland - Over 2.5 Corners,pending,,,,1,v2
+football|Torino|Venezia|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Torino,Venezia,football,cards,away,Venezia,Over,0.5,0.836,Venezia - Over 0.5 Cards,pending,,,,1,v2
+football|Brighton|Man United|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,E0,Premier League,Brighton,Man United,football,goals,home,Brighton,Over,0.5,0.838,Brighton - Over 0.5 Goals,pending,,,,1,v2
+football|Brentford|Crystal Palace|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,E0,Premier League,Brentford,Crystal Palace,football,goals,home,Brentford,Over,0.5,0.838,Brentford - Over 0.5 Goals,pending,,,,1,v2
+football|Bologna|Juventus|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Bologna,Juventus,football,cards,home,Bologna,Over,0.5,0.835,Bologna - Over 0.5 Cards,pending,,,,1,v2
+football|Roma|Frosinone|02/01/2027|goals|match|Over,2027-01-02,02/01/2027,I1,Serie A,Roma,Frosinone,football,goals,match,,Over,1.5,0.861,Roma v Frosinone - Over 1.5 Goals,pending,,,,1,v2
+football|Gillingham|Exeter|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E3,League Two,Gillingham,Exeter,football,corners,home,Gillingham,Over,2.5,0.857,Gillingham - Over 2.5 Corners,pending,,,,1,v2
+football|Falkirk|Hibernian|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Falkirk,Hibernian,football,cards,home,Falkirk,Over,0.5,0.832,Falkirk - Over 0.5 Cards,pending,,,,1,v2
+football|Monza|Milan|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Monza,Milan,football,cards,home,Monza,Over,0.5,0.832,Monza - Over 0.5 Cards,pending,,,,1,v2
+football|Hearts|Kilmarnock|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Hearts,Kilmarnock,football,cards,home,Hearts,Over,0.5,0.831,Hearts - Over 0.5 Cards,pending,,,,1,v2
+football|Dundee|Dundee United|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Dundee,Dundee United,football,corners,home,Dundee,Over,2.5,0.853,Dundee - Over 2.5 Corners,pending,,,,1,v2
+football|Liverpool|Coventry|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E0,Premier League,Liverpool,Coventry,football,cards,home,Liverpool,Over,0.5,0.828,Liverpool - Over 0.5 Cards,pending,,,,1,v2
+football|Cagliari|Genoa|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,I1,Serie A,Cagliari,Genoa,football,cards,home,Cagliari,Over,0.5,0.823,Cagliari - Over 0.5 Cards,pending,,,,1,v2
+football|Fiorentina|Lazio|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,I1,Serie A,Fiorentina,Lazio,football,corners,home,Fiorentina,Over,2.5,0.845,Fiorentina - Over 2.5 Corners,pending,,,,1,v2
+football|Monza|Milan|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,I1,Serie A,Monza,Milan,football,cards,away,Milan,Over,0.5,0.822,Milan - Over 0.5 Cards,pending,,,,1,v2
+football|Udinese|Atalanta|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,I1,Serie A,Udinese,Atalanta,football,corners,home,Udinese,Over,2.5,0.845,Udinese - Over 2.5 Corners,pending,,,,1,v2
+football|Arsenal|Ipswich|02/01/2027|cards|home|Over,2027-01-02,02/01/2027,E0,Premier League,Arsenal,Ipswich,football,cards,home,Arsenal,Over,0.5,0.821,Arsenal - Over 0.5 Cards,pending,,,,1,v2
+football|Brighton|Man United|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Brighton,Man United,football,corners,home,Brighton,Over,2.5,0.842,Brighton - Over 2.5 Corners,pending,,,,1,v2
+football|Northampton|Bristol Rvs|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E3,League Two,Northampton,Bristol Rvs,football,corners,home,Northampton,Over,2.5,0.841,Northampton - Over 2.5 Corners,pending,,,,1,v2
+football|Liverpool|Coventry|02/01/2027|goals|home|Over,2027-01-02,02/01/2027,E0,Premier League,Liverpool,Coventry,football,goals,home,Liverpool,Over,0.5,0.82,Liverpool - Over 0.5 Goals,pending,,,,1,v2
+football|Nott'm Forest|Fulham|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Nott'm Forest,Fulham,football,corners,home,Nott'm Forest,Over,2.5,0.836,Nott'm Forest - Over 2.5 Corners,pending,,,,1,v2
+football|Inter|Sassuolo|02/01/2027|goals|match|Over,2027-01-02,02/01/2027,I1,Serie A,Inter,Sassuolo,football,goals,match,,Over,1.5,0.838,Inter v Sassuolo - Over 1.5 Goals,pending,,,,1,v2
+football|Falkirk|Hibernian|02/01/2027|corners|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Falkirk,Hibernian,football,corners,away,Hibernian,Over,2.5,0.834,Hibernian - Over 2.5 Corners,pending,,,,1,v2
+football|Falkirk|Hibernian|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Falkirk,Hibernian,football,corners,home,Falkirk,Over,2.5,0.832,Falkirk - Over 2.5 Corners,pending,,,,1,v2
+football|Como|Lecce|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,I1,Serie A,Como,Lecce,football,corners,home,Como,Over,3.5,0.786,Como - Over 3.5 Corners,pending,,,,1,v2
+football|Liverpool|Coventry|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Liverpool,Coventry,football,corners,home,Liverpool,Over,3.5,0.785,Liverpool - Over 3.5 Corners,pending,,,,1,v2
+football|Arsenal|Ipswich|02/01/2027|goals|match|Over,2027-01-02,02/01/2027,E0,Premier League,Arsenal,Ipswich,football,goals,match,,Over,1.5,0.83,Arsenal v Ipswich - Over 1.5 Goals,pending,,,,1,v2
+football|Dundee|Dundee United|02/01/2027|corners|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Dundee,Dundee United,football,corners,away,Dundee United,Over,2.5,0.827,Dundee United - Over 2.5 Corners,pending,,,,1,v2
+football|Plymouth|Luton|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E2,League One,Plymouth,Luton,football,corners,home,Plymouth,Over,2.5,0.826,Plymouth - Over 2.5 Corners,pending,,,,1,v2
+football|Bologna|Juventus|02/01/2027|corners|away|Over,2027-01-02,02/01/2027,I1,Serie A,Bologna,Juventus,football,corners,away,Juventus,Over,2.5,0.826,Juventus - Over 2.5 Corners,pending,,,,1,v2
+football|Motherwell|St Johnstone|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Motherwell,St Johnstone,football,corners,home,Motherwell,Over,3.5,0.778,Motherwell - Over 3.5 Corners,pending,,,,1,v2
+football|Hearts|Kilmarnock|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Hearts,Kilmarnock,football,corners,home,Hearts,Over,3.5,0.775,Hearts - Over 3.5 Corners,pending,,,,1,v2
+football|Inter|Sassuolo|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,I1,Serie A,Inter,Sassuolo,football,corners,home,Inter,Over,3.5,0.77,Inter - Over 3.5 Corners,pending,,,,1,v2
+football|Bournemouth|Aston Villa|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Bournemouth,Aston Villa,football,corners,home,Bournemouth,Over,3.5,0.768,Bournemouth - Over 3.5 Corners,pending,,,,1,v2
+football|Cambridge|Mansfield|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E2,League One,Cambridge,Mansfield,football,corners,home,Cambridge,Over,3.5,0.766,Cambridge - Over 3.5 Corners,pending,,,,1,v2
+football|Brentford|Crystal Palace|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E0,Premier League,Brentford,Crystal Palace,football,corners,home,Brentford,Over,3.5,0.764,Brentford - Over 3.5 Corners,pending,,,,1,v2
+football|Roma|Frosinone|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,I1,Serie A,Roma,Frosinone,football,corners,home,Roma,Over,3.5,0.759,Roma - Over 3.5 Corners,pending,,,,1,v2
+football|Stockport|Burton|02/01/2027|corners|home|Over,2027-01-02,02/01/2027,E2,League One,Stockport,Burton,football,corners,home,Stockport,Over,3.5,0.75,Stockport - Over 3.5 Corners,pending,,,,1,v2
+football|Plymouth|Luton|02/01/2027|corners|away|Over,2027-01-02,02/01/2027,E2,League One,Plymouth,Luton,football,corners,away,Luton,Over,2.5,0.821,Luton - Over 2.5 Corners,pending,,,,0,v2
+football|Dundee|Dundee United|02/01/2027|goals|match|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Dundee,Dundee United,football,goals,match,,Over,1.5,0.822,Dundee v Dundee United - Over 1.5 Goals,pending,,,,0,v2
+football|Dundee|Dundee United|02/01/2027|corners|match|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Dundee,Dundee United,football,corners,match,,Over,7.5,0.801,Dundee v Dundee United - Over 7.5 Corners,pending,,,,0,v2
+football|Hearts|Kilmarnock|02/01/2027|cards|away|Over,2027-01-02,02/01/2027,SC0,Scottish Premiership,Hearts,Kilmarnock,football,cards,away,Kilmarnock,Over,1.5,0.764,Kilmarnock - Over 1.5 Cards,pending,,,,0,v2
