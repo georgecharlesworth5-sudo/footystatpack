@@ -1,61 +1,44 @@
-Probe for 2026-12-31, run 2027-01-01 16:32 UK
-UK races found: 6; probing up to 3
+Probe for 2027-01-01, run 2027-01-02 01:08 UK
+UK races found: 14; probing up to 3
 List-level keys on a race: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, verdict, winning_time
 
-=== race 955915: 12:05 Warwick M&T's Race To Midnight Conditional Jockeys' Handicap Chase (GBB Race)
+=== race 955893: 11:55 Windsor Hollywoodbets Wishes You A Happy New Year Novices' Hurdle (GBB Race)
+top-level keys: betting_forecast, deductions, exacta_win, last_years_winners, number_of_placed_rides, on_course_book_percentage, place_pot, prizes, quad_pot, race_summary, rides, stewards, straight_forecast, tote_win, trifecta, videos
+race_summary keys: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, verdict, winning_time
+race_stage=WEIGHEDIN going='Good to Soft' class='3' winning_time=None result=None
+ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, medication, owner, previous_silk_filename, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
+horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 693, 'external_reference': []}, 'name': 'Sam Twiston-Davies'} | trainer={'business_reference': {'id': 115, 'external_reference': []}, 'name': 'P F Nicholls', 'slug': 'p-f-nicholls/115'}
+  pos=1 status=RUNNER New Rules betting={"favourite": {}, "current_odds": "13/8", "historical_odds": ["6/4"]}
+  pos=2 status=RUNNER Spare The Voice betting={"favourite": {}, "current_odds": "13/2", "historical_odds": []}
+  pos=3 status=RUNNER Mon Inconnue betting={"favourite": {}, "current_odds": "11/1", "historical_odds": ["10/1"]}
+  pos=0 status=RUNNER Loughmourne betting={"favourite": {"betting_favourite": "f"}, "current_odds": "1/1", "historical_odds": ["11/10"]}
+  pos=0 status=NONRUNNER Port Glen One betting={"favourite": {}, "current_odds": "15/8", "historical_odds": []}
+
+=== race 955894: 12:30 Windsor Hollywoodbets Daily Mission Rewards Novices' Handicap Chase
 top-level keys: betting_forecast, deductions, exacta_win, last_years_winners, number_of_placed_rides, on_course_book_percentage, place_pot, place_win, prizes, quad_pot, race_summary, rides, stewards, straight_forecast, swingers, tote_win, tricast, trifecta, videos
 race_summary keys: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, verdict, winning_time
-race_stage=WEIGHEDIN going='Good to Soft (Soft in places)' class='4' winning_time=None result=None
-ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, jockey_claim, medication, official_rating, owner, previous_silk_filename, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
-horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 32816, 'external_reference': []}, 'name': 'Elliott England'} | trainer={'business_reference': {'id': 130, 'external_reference': []}, 'name': 'H D Daly', 'slug': 'h-d-daly/130'}
-  pos=1 status=RUNNER Rockinastorm betting={"favourite": {}, "current_odds": "4/1", "historical_odds": ["9/2"]}
-  pos=2 status=RUNNER In The Age betting={"favourite": {"betting_favourite": "f"}, "current_odds": "15/8", "historical_odds": ["2/1"]}
-  pos=3 status=RUNNER Guchen betting={"favourite": {}, "current_odds": "7/1", "historical_odds": ["7/1", "13/2"]}
-  pos=4 status=RUNNER Camulus betting={"favourite": {}, "current_odds": "12/1", "historical_odds": ["10/1", "11/1", "10/1", "12/1", "11/1", "12/1", "11/1"]}
-  pos=5 status=RUNNER Chasing Glance betting={"favourite": {}, "current_odds": "5/1", "historical_odds": ["4/1", "7/2", "4/1", "9/2"]}
-  pos=6 status=RUNNER Awaythelad betting={"favourite": {}, "current_odds": "13/2", "historical_odds": ["15/2", "8/1", "15/2", "7/1", "13/2", "6/1"]}
-  pos=7 status=RUNNER Montgomery betting={"favourite": {}, "current_odds": "25/1", "historical_odds": ["25/1", "28/1", "25/1", "28/1", "33/1", "28/1", "33/1"]}
-  pos=8 status=RUNNER Planned Paradise betting={"favourite": {}, "current_odds": "33/1", "historical_odds": ["28/1", "33/1", "28/1", "33/1", "28/1"]}
-  pos=0 status=RUNNER Gris Majeur betting={"favourite": {}, "current_odds": "28/1", "historical_odds": ["25/1", "22/1", "25/1", "28/1", "25/1"]}
-  pos=0 status=NONRUNNER Mon Champion betting={"favourite": {}, "current_odds": "7/1", "historical_odds": []}
+race_stage=WEIGHEDIN going='Good to Soft (Good in places)' class='4' winning_time=None result=None
+ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, medication, official_rating, owner, previous_silk_filename, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
+horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 727, 'external_reference': []}, 'name': 'Jack Andrews'} | trainer={'business_reference': {'id': 6034, 'external_reference': []}, 'name': 'T Ellis', 'slug': 't-ellis/6034'}
+  pos=1 status=RUNNER Soldier's Leap betting={"favourite": {}, "current_odds": "7/2", "historical_odds": ["4/1", "7/2", "4/1"]}
+  pos=2 status=RUNNER Jhentong Enki betting={"favourite": {}, "current_odds": "18/1", "historical_odds": ["16/1", "18/1", "16/1"]}
+  pos=3 status=RUNNER Across Earth betting={"favourite": {"betting_favourite": "f"}, "current_odds": "10/3", "historical_odds": ["7/2", "10/3", "3/1"]}
+  pos=4 status=RUNNER Minella Marathon betting={"favourite": {}, "current_odds": "18/1", "historical_odds": ["14/1", "16/1"]}
+  pos=5 status=RUNNER Air Apparent betting={"favourite": {}, "current_odds": "13/2", "historical_odds": ["13/2", "7/1", "15/2", "8/1", "15/2", "8/1", "15/2", "8/1", "15/2", "7/1", "13/2", "7/1"]}
+  pos=6 status=RUNNER Kel Du Large betting={"favourite": {}, "current_odds": "4/1", "historical_odds": ["10/3", "3/1", "10/3", "7/2"]}
+  pos=7 status=RUNNER Jamada betting={"favourite": {}, "current_odds": "7/2", "historical_odds": ["10/3", "7/2", "10/3", "3/1", "10/3"]}
+  pos=0 status=NONRUNNER Handmedownastar betting={"favourite": {}, "current_odds": "12/1", "historical_odds": []}
 
-=== race 955916: 12:40 Warwick Moore & Tibbits, Solicitors Of Warwick EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)
+=== race 955867: 12:25 Musselburgh BetGoodwin Rated Great On Trustpilot Juvenile Hurdle (GBB Race)
 top-level keys: betting_forecast, deductions, exacta_win, last_years_winners, number_of_placed_rides, on_course_book_percentage, place_pot, place_win, prizes, quad_pot, race_summary, rides, stewards, straight_forecast, swingers, tote_win, trifecta, videos
 race_summary keys: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, verdict, winning_time
-race_stage=WEIGHEDIN going='Good to Soft' class='4' winning_time=None result=None
-ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, medication, owner, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
-horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 5256, 'external_reference': []}, 'name': 'N de Boinville'} | trainer={'business_reference': {'id': 109, 'external_reference': []}, 'name': 'N J Henderson', 'slug': 'n-j-henderson/109'}
-  pos=1 status=RUNNER Maxios Des Champs betting={"favourite": {}, "current_odds": "3/1", "historical_odds": ["10/3"]}
-  pos=2 status=RUNNER Div Ine Glance betting={"favourite": {}, "current_odds": "33/1", "historical_odds": ["25/1", "33/1", "40/1"]}
-  pos=3 status=RUNNER Ladies Day betting={"favourite": {}, "current_odds": "8/1", "historical_odds": ["15/2"]}
-  pos=4 status=RUNNER Emiko betting={"favourite": {}, "current_odds": "10/3", "historical_odds": ["10/3", "7/2"]}
-  pos=5 status=RUNNER Orderandout betting={"favourite": {}, "current_odds": "150/1", "historical_odds": ["125/1"]}
-  pos=6 status=RUNNER Vrheligonne betting={"favourite": {"betting_favourite": "f"}, "current_odds": "6/4", "historical_odds": ["13/8"]}
-  pos=7 status=RUNNER Queens Glance betting={"favourite": {}, "current_odds": "300/1", "historical_odds": ["200/1", "250/1"]}
-  pos=8 status=RUNNER Madethempay betting={"favourite": {}, "current_odds": "200/1", "historical_odds": ["200/1", "250/1", "300/1", "500/1", "250/1", "300/1", "250/1", "300/1", "250/1"]}
-  pos=0 status=RUNNER Hotter Than Dubai betting={"favourite": {}, "current_odds": "40/1", "historical_odds": ["50/1"]}
-  pos=0 status=RUNNER No Hidden Agenda betting={"favourite": {}, "current_odds": "33/1", "historical_odds": ["33/1", "40/1", "33/1", "40/1", "33/1", "28/1"]}
-  pos=0 status=RUNNER Sunshine Sally betting={"favourite": {}, "current_odds": "300/1", "historical_odds": ["200/1", "250/1"]}
-  pos=0 status=RUNNER Madeforlovingyou betting={"favourite": {}, "current_odds": "9/2", "historical_odds": ["4/1"]}
-  pos=0 status=RUNNER Lunar Lily betting={"favourite": {}, "current_odds": "500/1", "historical_odds": ["200/1", "250/1", "300/1"]}
-  pos=0 status=RUNNER The Last Promise betting={"favourite": {}, "current_odds": "500/1", "historical_odds": ["200/1", "250/1", "300/1"]}
-  pos=0 status=RUNNER Rue De Lota betting={"favourite": {}, "current_odds": "250/1", "historical_odds": ["200/1"]}
-  pos=0 status=RUNNER Miss Roc On Sal betting={"favourite": {}, "current_odds": "250/1", "historical_odds": ["150/1", "250/1", "200/1"]}
-  pos=0 status=RUNNER Carrigeen Karenga betting={"favourite": {}, "current_odds": "150/1", "historical_odds": ["66/1", "80/1", "125/1"]}
-  pos=0 status=RUNNER Belle Star Outlaw betting={"favourite": {}, "current_odds": "80/1", "historical_odds": ["66/1", "80/1", "66/1", "66/1"]}
-
-=== race 955922: 11:55 Uttoxeter Employ Recruitment Novices' Handicap Chase (GBB Race)
-top-level keys: betting_forecast, deductions, exacta_win, last_years_winners, number_of_placed_rides, on_course_book_percentage, place_pot, place_win, prizes, quad_pot, race_summary, rides, stewards, straight_forecast, swingers, tote_win, tricast, trifecta, videos
-race_summary keys: age, course_name, course_shortcode, course_surface, date, distance, going, going_shortcode, has_handicap, has_video, hidden, meeting_summary_reference, name, off_time, race_class, race_stage, race_summary_reference, ride_count, time, verdict, winning_time
-race_stage=WEIGHEDIN going='Heavy (Soft in places)' class='4' winning_time=None result=None
-ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, medication, official_rating, owner, previous_silk_filename, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
-horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 750, 'external_reference': []}, 'name': 'Charlie Hammond'} | trainer={'business_reference': {'id': 275, 'external_reference': []}, 'name': 'S Edmunds', 'slug': 's-edmunds/275'}
-  pos=1 status=RUNNER Kelijoe betting={"favourite": {"betting_favourite": "f"}, "current_odds": "11/4", "historical_odds": ["5/2"]}
-  pos=2 status=RUNNER St Michael's Well betting={"favourite": {}, "current_odds": "50/1", "historical_odds": ["40/1"]}
-  pos=3 status=RUNNER Wolf Moon betting={"favourite": {}, "current_odds": "6/1", "historical_odds": ["17/2", "8/1", "15/2", "7/1", "13/2"]}
-  pos=4 status=RUNNER Tales Of Bravery betting={"favourite": {}, "current_odds": "7/1", "historical_odds": ["8/1", "15/2"]}
-  pos=0 status=RUNNER Inishnabro betting={"favourite": {}, "current_odds": "8/1", "historical_odds": ["7/1", "15/2"]}
-  pos=0 status=RUNNER Cedar Row betting={"favourite": {}, "current_odds": "33/1", "historical_odds": ["28/1"]}
-  pos=0 status=RUNNER Sole Solution betting={"favourite": {}, "current_odds": "3/1", "historical_odds": ["10/3", "3/1", "10/3"]}
-  pos=0 status=RUNNER Apollon Forlonge betting={"favourite": {}, "current_odds": "4/1", "historical_odds": []}
-  pos=0 status=RUNNER Springs A Girl betting={"favourite": {}, "current_odds": "28/1", "historical_odds": ["20/1", "22/1", "25/1", "22/1"]}
+race_stage=WEIGHEDIN going='Soft (Good to Soft in places)' class='4' winning_time=None result=None
+ride keys: bet_movements, betting, casualty, cloth_number, commentary, finish_position, handicap, headgear, horse, horse_lifetime_stats, insights, jockey, medication, owner, previous_silk_filename, race_history_stats, ride_description, ride_reference, ride_status, silk_filename, trainer
+horse keys: age, foaled, formsummary, future_entries, horse_reference, last_ran_days, name, previous_results, sex, slug | jockey={'person_reference': {'id': 754, 'external_reference': []}, 'name': 'D R Fox'} | trainer={'business_reference': {'id': 38145, 'external_reference': []}, 'name': 'L Russell & M Scudamore', 'slug': 'l-russell-m-
+  pos=1 status=RUNNER Chico Dorado betting={"favourite": {}, "current_odds": "10/1", "historical_odds": ["11/1", "10/1", "11/1"]}
+  pos=2 status=RUNNER Northern Man betting={"favourite": {}, "current_odds": "33/1", "historical_odds": ["28/1"]}
+  pos=3 status=RUNNER Guevara betting={"favourite": {"betting_favourite": "f"}, "current_odds": "2/5", "historical_odds": ["4/7", "8/15", "1/2", "4/9", "2/5", "4/9"]}
+  pos=4 status=RUNNER Rochfortbridge betting={"favourite": {}, "current_odds": "11/2", "historical_odds": ["7/2", "4/1", "9/2", "5/1"]}
+  pos=5 status=RUNNER Jambearee betting={"favourite": {}, "current_odds": "14/1", "historical_odds": ["12/1", "11/1", "12/1", "11/1", "12/1"]}
+  pos=6 status=RUNNER Bokei betting={"favourite": {}, "current_odds": "16/1", "historical_odds": ["14/1", "16/1", "18/1", "18/1"]}
+  pos=7 status=RUNNER King Of Roses betting={"favourite": {}, "current_odds": "66/1", "historical_odds": ["66/1", "50/1", "66/1", "80/1"]}
